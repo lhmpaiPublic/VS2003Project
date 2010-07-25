@@ -1,0 +1,455 @@
+// Microsoft Visual C++ generated resource script.
+//
+#include "resource.h"
+
+#define APSTUDIO_READONLY_SYMBOLS
+/////////////////////////////////////////////////////////////////////////////
+//
+// Generated from the TEXTINCLUDE 2 resource.
+//
+#include "afxres.h"
+
+/////////////////////////////////////////////////////////////////////////////
+#undef APSTUDIO_READONLY_SYMBOLS
+
+/////////////////////////////////////////////////////////////////////////////
+// 한국어 resources
+
+#if !defined(AFX_RESOURCE_DLL) || defined(AFX_TARG_KOR)
+#ifdef _WIN32
+LANGUAGE LANG_KOREAN, SUBLANG_DEFAULT
+#pragma code_page(949)
+#endif //_WIN32
+
+#ifdef APSTUDIO_INVOKED
+/////////////////////////////////////////////////////////////////////////////
+//
+// TEXTINCLUDE
+//
+
+1 TEXTINCLUDE 
+BEGIN
+    "resource.h\0"
+END
+
+2 TEXTINCLUDE 
+BEGIN
+    "#include ""afxres.h""\r\n"
+    "\0"
+END
+
+3 TEXTINCLUDE 
+BEGIN
+    "\r\n"
+    "\0"
+END
+
+#endif    // APSTUDIO_INVOKED
+
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// IMAGE
+//
+
+IDR_ANYMAIN_1           IMAGE                   "res\\main_ani\\1.png"
+IDR_ANYMAIN_2           IMAGE                   "res\\main_ani\\2.png"
+IDR_ANYMAIN_3           IMAGE                   "res\\main_ani\\3.png"
+IDR_ANYMAIN_4           IMAGE                   "res\\main_ani\\4.png"
+IDR_ANYMAIN_5           IMAGE                   "res\\main_ani\\5.png"
+IDR_ANYMAIN_6           IMAGE                   "res\\main_ani\\6.png"
+IDR_ANYMAIN_7           IMAGE                   "res\\main_ani\\7.png"
+IDR_ANYMAIN_8           IMAGE                   "res\\main_ani\\8.png"
+IDR_ANYMAIN_9           IMAGE                   "res\\main_ani\\9.png"
+IDR_ANYMAIN_10          IMAGE                   "res\\main_ani\\10.png"
+IDR_ANYMAIN_11          IMAGE                   "res\\main_ani\\11.png"
+IDR_ANYMAIN_12          IMAGE                   "res\\main_ani\\12.png"
+IDR_ANYMAIN_13          IMAGE                   "res\\main_ani\\13.png"
+IDR_ANYMAIN_14          IMAGE                   "res\\main_ani\\14.png"
+IDR_ANYMAIN_15          IMAGE                   "res\\main_ani\\15.png"
+IDR_ANYMAIN_16          IMAGE                   "res\\main_ani\\16.png"
+IDR_WINMASK_1           IMAGE                   "res\\win_mask\\mask_1.png"
+IDR_WINMASK_2           IMAGE                   "res\\win_mask\\mask_2.png"
+IDR_WINMASK_3           IMAGE                   "res\\win_mask\\mask_3.png"
+IDR_DLGONEMASK_1        IMAGE                   "res\\win_mask\\dlgonemask_1.png"
+IDR_DLGONEMASK_2        IMAGE                   "res\\win_mask\\dlgonemask_2.png"
+IDR_MAINBUT0_1          IMAGE                   "res\\main_but\\but0\\1.png"
+IDR_MAINBUT1_1          IMAGE                   "res\\main_but\\but1\\1.png"
+IDR_MAINBUT1_2          IMAGE                   "res\\main_but\\but1\\2.png"
+IDR_MAINBUT1_3          IMAGE                   "res\\main_but\\but1\\3.png"
+IDR_MAINBUT1_4          IMAGE                   "res\\main_but\\but1\\4.png"
+IDR_MAINBUT2_1          IMAGE                   "res\\main_but\\but2\\1.png"
+IDR_MAINBUT2_2          IMAGE                   "res\\main_but\\but2\\2.png"
+IDR_MAINBUT2_3          IMAGE                   "res\\main_but\\but2\\3.png"
+IDR_MAINBUT2_4          IMAGE                   "res\\main_but\\but2\\4.png"
+IDR_MAINBUT3_1          IMAGE                   "res\\main_but\\but3\\1.png"
+IDR_MAINBUT3_2          IMAGE                   "res\\main_but\\but3\\2.png"
+IDR_MAINBUT3_3          IMAGE                   "res\\main_but\\but3\\3.png"
+IDR_MAINBUT3_4          IMAGE                   "res\\main_but\\but3\\4.png"
+IDR_MAINBUT4_1          IMAGE                   "res\\main_but\\but4\\1.png"
+IDR_MAINBUT4_2          IMAGE                   "res\\main_but\\but4\\2.png"
+IDR_MAINBUT4_3          IMAGE                   "res\\main_but\\but4\\3.png"
+IDR_MAINBUT4_4          IMAGE                   "res\\main_but\\but4\\4.png"
+IDR_MAINBUT5_1          IMAGE                   "res\\main_but\\but5\\1.png"
+IDR_MAINBUT5_2          IMAGE                   "res\\main_but\\but5\\2.png"
+IDR_MAINBUT5_3          IMAGE                   "res\\main_but\\but5\\3.png"
+IDR_MAINBUT5_4          IMAGE                   "res\\main_but\\but5\\4.png"
+IDR_DLGSKIN1_1          IMAGE                   "res\\dlg_skin\\1.png"
+IDR_DLGSKIN1_2          IMAGE                   "res\\dlg_skin\\2.png"
+IDR_DLGONEBUT1_1        IMAGE                   "res\\dlgone_but\\One\\1.png"
+IDR_DLGONEBUT1_2        IMAGE                   "res\\dlgone_but\\One\\2.png"
+IDR_DLGONEBUT1_3        IMAGE                   "res\\dlgone_but\\One\\3.png"
+IDR_DLGONEBUT1_4        IMAGE                   "res\\dlgone_but\\One\\4.png"
+IDR_DLGONEBUT1_5        IMAGE                   "res\\dlgone_but\\One\\5.png"
+IDR_DLGONEBUT1_6        IMAGE                   "res\\dlgone_but\\One\\6.png"
+IDR_DLGONEBUT1_7        IMAGE                   "res\\dlgone_but\\One\\7.png"
+IDR_DLGONEBUT1_8        IMAGE                   "res\\dlgone_but\\One\\8.png"
+IDR_DLGONEBUT1_9        IMAGE                   "res\\dlgone_but\\One\\9.png"
+IDR_DLGONEBUT1_10       IMAGE                   "res\\dlgone_but\\One\\10.png"
+IDR_DLGONEBUT1_11       IMAGE                   "res\\dlgone_but\\One\\11.png"
+IDR_DLGONEBUT1_12       IMAGE                   "res\\dlgone_but\\One\\12.png"
+IDR_DLGONEBUT2_1        IMAGE                   "res\\dlgone_but\\Two\\1.png"
+IDR_DLGONEBUT2_2        IMAGE                   "res\\dlgone_but\\Two\\2.png"
+IDR_DLGONEBUT2_3        IMAGE                   "res\\dlgone_but\\Two\\3.png"
+IDR_DLGONEBUT2_4        IMAGE                   "res\\dlgone_but\\Two\\4.png"
+IDR_DLGONEBUT2_5        IMAGE                   "res\\dlgone_but\\Two\\5.png"
+IDR_DLGONEBUT2_6        IMAGE                   "res\\dlgone_but\\Two\\6.png"
+IDR_DLGONEBUT2_7        IMAGE                   "res\\dlgone_but\\Two\\7.png"
+IDR_DLGONEBUT2_8        IMAGE                   "res\\dlgone_but\\Two\\8.png"
+IDR_DLGONEBUT2_9        IMAGE                   "res\\dlgone_but\\Two\\9.png"
+IDR_DLGONEBUT2_10       IMAGE                   "res\\dlgone_but\\Two\\10.png"
+IDR_DLGONEBUT2_11       IMAGE                   "res\\dlgone_but\\Two\\11.png"
+IDR_DLGONEBUT2_12       IMAGE                   "res\\dlgone_but\\Two\\12.png"
+IDR_MANUALDLGBUT_X      IMAGE                   "res\\dlgmanual_item\\x.png"
+IDR_MANUALDLGBUT_1      IMAGE                   "res\\dlgmanual_item\\but\\but_1.png"
+IDR_MANUALDLG_MASK      IMAGE                   "res\\dlgmanual_item\\mask\\mask_1.png"
+IDR_MANUALDLG_SKIN      IMAGE                   "res\\dlgmanual_item\\skin\\skin_1.png"
+IDR_AUTOLOGIN_SKIN      IMAGE                   "res\\dlgauto_item\\skin.png"
+IDR_AUTOLOGIN_MASK      IMAGE                   "res\\dlgauto_item\\mask.png"
+IDR_AUTOLOGINBUT_X      IMAGE                   "res\\dlgauto_item\\x.png"
+IDR_AUTOLOGINBUT_CANCEL IMAGE                   "res\\dlgauto_item\\cancel.png"
+IDR_AUTOLOGINBUT_OK     IMAGE                   "res\\dlgauto_item\\ok.png"
+IDR_DLGONEBUT_EXIT      IMAGE                   "res\\dlgone_but\\x.png"
+IDR_SECURITYSETTING_SKIN IMAGE                   "res\\dlgssetting_item\\skin.png"
+IDR_SECURITYSETTING_MASK IMAGE                   "res\\dlgssetting_item\\mask.png"
+IDR_SECURITYSETTING_X   IMAGE                   "res\\dlgssetting_item\\x.png"
+IDR_SECURITYSETTING_OK  IMAGE                   "res\\dlgssetting_item\\ok.png"
+IDR_SECURITYSETTING_FIND IMAGE                   "res\\dlgssetting_item\\find.png"
+IDR_LOGINMAIN_MASK      IMAGE                   "res\\dlglogin_item\\mask_1.png"
+IDR_LOGINSECURITY_MASK  IMAGE                   "res\\dlglogin_item\\mask_2.png"
+IDR_LOGINMAIN_SKIN      IMAGE                   "res\\dlglogin_item\\skin_1.png"
+IDR_LOGINSECURITY_SKIN  IMAGE                   "res\\dlglogin_item\\skin_2.png"
+IDR_LOGIN_X             IMAGE                   "res\\dlglogin_item\\x.png"
+IDR_LOGIN_OK            IMAGE                   "res\\dlglogin_item\\ok.png"
+IDR_LOGIN_MODIFY        IMAGE                   "res\\dlglogin_item\\modify.png"
+IDR_MODIFYRE_MASK       IMAGE                   "res\\dlgmodify_item\\mask_re.png"
+IDR_MODIFYMO_MASK       IMAGE                   "res\\dlgmodify_item\\mask_mo.png"
+IDR_MODIFYRE_SKIN       IMAGE                   "res\\dlgmodify_item\\skin_re.png"
+IDR_MODIFYMO_SKIN       IMAGE                   "res\\dlgmodify_item\\skin_mo.png"
+IDR_MODIFY_X            IMAGE                   "res\\dlgmodify_item\\x.png"
+IDR_MODIFYRE_OK         IMAGE                   "res\\dlgmodify_item\\butok_re.png"
+IDR_MODIFYMO_OK         IMAGE                   "res\\dlgmodify_item\\butok_mo.png"
+IDR_SWINDOWDLG_MONITOR  IMAGE                   "res\\dlgswindow_item\\Screensaver.jpg"
+IDR_DLGMEMORYCONTROLBUT_EXIT IMAGE                   "res\\dlg_memory_item\\x.png"
+IDR_DLGMEMORYCONTROLBUT_1 IMAGE                   "res\\dlg_memory_item\\1.png"
+IDR_DLGMEMORYCONTROLBUT_2 IMAGE                   "res\\dlg_memory_item\\2.png"
+IDR_DLGMEMORYCONTROLBUT_3 IMAGE                   "res\\dlg_memory_item\\3.png"
+IDR_DLGMEMORYCONTROLBUT_4 IMAGE                   "res\\dlg_memory_item\\4.png"
+IDR_DLGMEMORYCONTROLBUT_5 IMAGE                   "res\\dlg_memory_item\\5.png"
+IDR_DLGMEMORYCONTROLBUT_6 IMAGE                   "res\\dlg_memory_item\\6.png"
+IDR_DLGMEMORYCONTROLBUT_7 IMAGE                   "res\\dlg_memory_item\\7.png"
+IDR_DLGMEMORYCONTROLBUT_8 IMAGE                   "res\\dlg_memory_item\\8.png"
+IDR_DLGMEMORYCONTROL_MASK IMAGE                   "res\\dlg_memory_item\\mask.png"
+IDR_DLGMEMORYCONTROL_SKIN IMAGE                   "res\\dlg_memory_item\\skin.png"
+IDR_MEMSECDLGBUT_EXIT   IMAGE                   "res\\dlgmemsec_item\\x.png"
+IDR_MEMSECDLGBUT_OK     IMAGE                   "res\\dlgmemsec_item\\ok.png"
+IDR_MEMSECDLGBUT_CANCEL IMAGE                   "res\\dlgmemsec_item\\cancel.png"
+IDR_MEMSECDLGL_MASK     IMAGE                   "res\\dlgmemsec_item\\mask.png"
+IDR_MEMSECDLG_SKIN      IMAGE                   "res\\dlgmemsec_item\\skin.png"
+IDR_TWOMENUDLG_MASK     IMAGE                   "res\\dlgtwomenu_item\\mask.png"
+IDR_TWOMENUDLG_SKIN     IMAGE                   "res\\dlgtwomenu_item\\skin.png"
+IDR_TWOMENUDLG_X        IMAGE                   "res\\dlgtwomenu_item\\x.png"
+IDR_TWOMENUDLG_INSERT   IMAGE                   "res\\dlgtwomenu_item\\add.png"
+IDR_TWOMENUDLG_DELETE   IMAGE                   "res\\dlgtwomenu_item\\del.png"
+IDR_TWOMENUDLG_GO       IMAGE                   "res\\dlgtwomenu_item\\go.png"
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// Icon
+//
+
+// Icon with lowest ID value placed first to ensure application icon
+// remains consistent on all systems.
+IDI_TOWDLG_1            ICON                    "res\\ico\\towdlg\\web.ico"
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// Version
+//
+
+VS_VERSION_INFO VERSIONINFO
+ FILEVERSION 1,0,0,2
+ PRODUCTVERSION 1,0,0,2
+ FILEFLAGSMASK 0x17L
+#ifdef _DEBUG
+ FILEFLAGS 0x1L
+#else
+ FILEFLAGS 0x0L
+#endif
+ FILEOS 0x4L
+ FILETYPE 0x2L
+ FILESUBTYPE 0x0L
+BEGIN
+    BLOCK "StringFileInfo"
+    BEGIN
+        BLOCK "041204b0"
+        BEGIN
+            VALUE "CompanyName", "AnyQuitous"
+            VALUE "FileDescription", "미래에셋"
+            VALUE "FileVersion", "1, 0, 0, 2"
+            VALUE "InternalName", "MyQDll"
+            VALUE "LegalCopyright", "Copyright (c) - 2009"
+            VALUE "OriginalFilename", "MyQDll.dll"
+            VALUE "ProductName", "미래에셋"
+            VALUE "ProductVersion", "1, 0, 0, 2"
+        END
+    END
+    BLOCK "VarFileInfo"
+    BEGIN
+        VALUE "Translation", 0x412, 1200
+    END
+END
+
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// String Table
+//
+
+STRINGTABLE 
+BEGIN
+    IDS_STRING_1            "미래에셋증권 위젯"
+    IDS_VERSION             "S9020_000001"
+END
+
+STRINGTABLE 
+BEGIN
+    IDS_STRING_SAMPLE       "한글 영문  비교 상장장"
+    IDS_MAINBUT_0           "1,194,33,0,0,0,0"
+    IDS_MAINUI              "1,90,73,1,1350,0,0"
+    IDS_MAINBUT_1           "1,140,10,68,1,0,0"
+    IDS_MAINBUT_2           "1,82,10,4,2,0,0"
+    IDS_MAINBUT_3           "1,29,41,68,21,0,0"
+    IDS_MAINBUT_4           "1,11,98,4,27,0,0"
+    IDS_MAINBUT_5           "1,29,161,68,33,0,0"
+END
+
+STRINGTABLE 
+BEGIN
+    IDS_TOOLTIP_0           "종료"
+    IDS_TOOLTIP_1           "MYQ서비스"
+    IDS_TOOLTIP_2           "    미래에셋증권      인터넷서비스"
+    IDS_TOOLTIP_3           "컴퓨터보안"
+    IDS_TOOLTIP_4           "공인인증서"
+    IDS_TOOLTIP_5           "보안메모리"
+    IDS_TOOLTIP_MAIN_DEFINE "미래에셋증권"
+    IDS_TOOLTIP_MAIN        "미래에셋증권"
+    IDS_DLGONEBUTPOS1_0     "1,0,0,234,8,0,0"
+    IDS_DLGONEBUTPOS1_1     "1,7,31,17,1351,0,0"
+    IDS_DLGONEBUTPOS1_2     "1,7,76,17,1352,0,0"
+    IDS_DLGONEBUTPOS1_3     "1,7,121,17,1353,0,0"
+    IDS_DLGONEBUTPOS1_4     "1,7,167,17,1354,0,0"
+    IDS_DLGONEBUTPOS1_5     "1,7,212,17,1355,0,0"
+END
+
+STRINGTABLE 
+BEGIN
+    IDS_DLGONEBUTPOS1_6     "1,7,257,17,1356,0,0"
+    IDS_DLGONEBUTPOS1_7     "1,7,302,17,1357,0,0"
+    IDS_DLGONEBUTPOS1_8     "1,7,348,4,8,0,0"
+    IDS_DLGONEBUTPOS1_9     "0"
+    IDS_DLGONEBUTPOS1_10    "0"
+    IDS_DLGONEBUTPOS1_11    "0"
+    IDS_DLGONEBUTPOS1_12    "0"
+    IDS_DLGONEBUTPOS1_EXIT  "1,212,6,0,0,0,0"
+    IDS_DLGONEBUTPOS2_0     "1,0,0,234,8,0,0"
+    IDS_DLGONEBUTPOS2_1     "1,7,31,1,1301,0,0"
+END
+
+STRINGTABLE 
+BEGIN
+    IDS_DLGONEBUTPOS2_2     "1,7,76,1,1302,0,0"
+    IDS_DLGONEBUTPOS2_3     "1,7,121,1,1303,0,0"
+    IDS_DLGONEBUTPOS2_4     "1,7,167,1,1304,0,0"
+    IDS_DLGONEBUTPOS2_5     "1,7,212,1,1305,0,0"
+    IDS_DLGONEBUTPOS2_6     "1,7,257,1,1306,0,0"
+    IDS_DLGONEBUTPOS2_7     "1,7,302,1,1307,0,0"
+    IDS_DLGONEBUTPOS2_8     "1,7,348,1,1308,0,0"
+    IDS_DLGONEBUTPOS2_9     "0"
+    IDS_DLGONEBUTPOS2_10    "0"
+    IDS_DLGONEBUTPOS2_11    "0"
+    IDS_DLGONEBUTPOS2_12    "0"
+END
+
+STRINGTABLE 
+BEGIN
+    IDS_DLGONEBUTPOS2_EXIT  "1,212,6,0,0,0,0"
+    IDS_AUTOLOGINDLGPOS_0   "1,0,0,234,8,0,0"
+    IDS_AUTOLOGINDLGPOS_X   "1,212,11,0,0,0,0"
+    IDS_AUTOLOGINDLGPOS_CANCEL "1,88,201,0,0,0,0"
+    IDS_AUTOLOGINDLGPOS_OK  "1,7,201,0,0,0,0"
+    IDS_AUTOLOGINDLGPOS_ID  "1,106,118,112,18,0,0"
+    IDS_AUTOLOGINDLGPOS_PASS "1,106,142,112,16,0,0"
+    IDS_AUTOLOGINDLGPOS_REPASS "1,106,164,112,16,0,0"
+    IDS_SECRITYSTTINGPOS_0  "1,0,0,234,36,0,0"
+    IDS_SECRITYSTTINGPOS_X  "1,212,11,0,0,0,0"
+    IDS_SECRITYSTTINGPOS_OK "1,7,201,0,0,0,0"
+    IDS_SECRITYSTTINGPOS_FIND "1,145,153,0,0,0,0"
+END
+
+STRINGTABLE 
+BEGIN
+    IDS_LINK_1              "http://www.fundro.com/jsp/online/common/i_finance_main.jsp"
+    IDS_LINK_2              "http://www.fundro.com/jsp/online/common/stock_main.jsp"
+    IDS_LINK_3              "http://www.fundro.com/jsp/online/common/research_main.jsp?topActNum=0500"
+    IDS_LINK_4              "http://www.fundro.com/jsp/online/common/framper.jsp?furl=/jsp/online/academy/media_new_info.jsp&mnuId=A0A00000&xecureYN=Y&titleYn=N"
+    IDS_LINK_5              "http://www.fundro.com/jsp/online/common/framper.jsp?furl=/jsp/login.jsp&mnuId=X1A00000&titleYn=N"
+    IDS_LINK_6              "http://www.fundro.com/stock.jsp"
+    IDS_LINK_7              "http://www.fundro.com/stock.jsp"
+    IDS_LINK_8              "http://www.fundro.com/stock.jsp"
+    IDS_LINK_9              "http://www.signgate.com/individual/indi05.htm"
+END
+
+STRINGTABLE 
+BEGIN
+    IDS_EXE_1               "1,83,61,81,10,0,0"
+END
+
+STRINGTABLE 
+BEGIN
+    IDS_SECRITYSTTINGPOS_RIDIOS "1,58,70,0,0,0,0"
+    IDS_SECRITYSTTINGPOS_RIDIOC "1,160,70,0,0,0,0"
+    IDS_SECRITYSTTINGPOS_EDITFIND "1,92,128,130,16,0,0"
+    IDS_LOGINMAINPOS_0      "1,0,0,234,8,0,0"
+    IDS_LOGINMAINPOS_X      "1,213,7,0,0,0,0"
+    IDS_LOGINMAINPOS_OK     "1,89,98,8,11,0,0"
+    IDS_LOGINMAINPOS_MODIFY "1,6,98,4,1,0,0"
+    IDS_LOGINMAINPOS_PASS   "1,106,48,110,16,0,0"
+END
+
+STRINGTABLE 
+BEGIN
+    IDS_LOGINSECURITYPOS_0  "1,0,0,0,0,0,0"
+    IDS_LOGINSECURITYPOS_X  "1,213,7,0,0,0,0"
+    IDS_LOGINSECURITYPOS_OK "1,89,98,8,11,0,0"
+    IDS_LOGINSECURITYPOS_MODIFY "0"
+    IDS_LOGINSECURITYPOS_PASS "1,106,48,110,16,0,0"
+    IDS_MODIFYREPOS_0       "1,0,0,0,0,0,0"
+    IDS_MODIFYREPOS_X       "1,212,11,0,0,0,0"
+    IDS_MODIFYREPOS_OK      "1,7,201,0,0,0,0"
+    IDS_MODIFYREPOS_PASS    "0"
+    IDS_MODIFYREPOS_NEWPASS "1,107,83,116,16,0,0"
+    IDS_MODIFYREPOS_REPASS  "1,107,132,116,16,0,0"
+END
+
+STRINGTABLE 
+BEGIN
+    IDS_MODIFYMOPOS_0       "1,0,0,0,8,0,0"
+    IDS_MODIFYMOPOS_X       "1,212,11,0,0,0,0"
+    IDS_MODIFYMOPOS_OK      "1,7,201,0,0,0,0"
+    IDS_MODIFYMOPOS_PASS    "1,107,65,116,16,0,0"
+    IDS_MODIFYMOPOS_NEWPASS "1,107,108,116,16,0,0"
+    IDS_MODIFYMOPOS_REPASS  "1,107,150,116,16,0,0"
+END
+
+STRINGTABLE 
+BEGIN
+    IDS_SWINDOWDLGPOS_0     "1,7,201,0,0,0,0"
+END
+
+STRINGTABLE 
+BEGIN
+    IDS_DLGMEMORYCONTROLPOS_0 "1,5,13,0,0,0,0"
+    IDS_DLGMEMORYCONTROLPOS_1 "1,13,45,1,1301,0,0"
+    IDS_DLGMEMORYCONTROLPOS_2 "1,13,66,1,1302,0,0"
+    IDS_DLGMEMORYCONTROLPOS_3 "1,13,87,1,1303,0,0"
+    IDS_DLGMEMORYCONTROLPOS_4 "1,13,110,1,1304,0,0"
+    IDS_DLGMEMORYCONTROLPOS_5 "1,13,131,1,1305,0,0"
+    IDS_DLGMEMORYCONTROLPOS_6 "1,13,153,1,1306,0,0"
+    IDS_DLGMEMORYCONTROLPOS_7 "0"
+END
+
+STRINGTABLE 
+BEGIN
+    IDS_DLGMEMORYCONTROLPOS_8 "0"
+    IDS_DLGMEMORYCONTROLPOS_EXIT "1,117,16,0,0,0,0"
+    IDS_MANUALDLGPOS_00     "1,1261,655,656,651,1262"
+    IDS_MANUALDLGPOS_0      "2,0,0,240,92,0,0"
+    IDS_MANUALDLGPOS_X      "1,212,11,0,0,0,0"
+    IDS_MANUALDLGPOS_BUT1   "1,9,214,1,1309,0,0"
+END
+
+STRINGTABLE 
+BEGIN
+    IDS_MYQLINK_0           "http://www.fundro.com/stock.jsp"
+    IDS_MYQLINK_1           "/s03_01.php?category=005"
+    IDS_MYQLINK_2           "/s03_01.php?category=004"
+    IDS_MYQLINK_3           "/s03_01.php?category=010"
+    IDS_MYQLINK_4           "/s01_03.php?category=011"
+    IDS_MYQLINK_5           "/mypage_member.php"
+    IDS_MYQLINK_6           "/goods_list.php?Index=212"
+    IDS_MYQLINK_7           "/notice_list.php?part=notice"
+    IDS_MYQLINK_8           "0"
+    IDS_MYQLINK_MAIN        "http://www.imyq.co.kr"
+END
+
+STRINGTABLE 
+BEGIN
+    IDS_MYQAUTOLINK_0       "0"
+    IDS_MYQAUTOLINK_1       "0"
+    IDS_MYQAUTOLINK_2       "0"
+    IDS_MYQAUTOLINK_3       "0"
+    IDS_MYQAUTOLINK_4       "0"
+    IDS_MYQAUTOLINK_5       "0"
+    IDS_MYQAUTOLINK_6       "0"
+    IDS_MYQAUTOLINK_7       "0"
+    IDS_MYQAUTOLINK_8       "0"
+END
+
+STRINGTABLE 
+BEGIN
+    IDS_MEMSECDLGPOS_0      "1,0,0,240,154,0,0"
+    IDS_MEMSECDLGPOS_X      "1,212,11,0,0,0,0"
+    IDS_MEMSECDLGPOS_OK     "1,7,201,0,0,0,0"
+    IDS_MEMSECDLGPOS_CANCEL "0,27,201,0,0,0,0"
+    IDS_MEMSECDLGPOS_RIDIOS "1,58,70,0,0,0,0"
+    IDS_MEMSECDLGPOS_RIDIOC "1,160,70,0,0,0,0"
+END
+
+STRINGTABLE 
+BEGIN
+    IDS_TWOMENUDLGPOS_0     "1,0,0,240,154,0,0"
+    IDS_TWOMENUDLGPOS_X     "1,212,6,0,0,0,0"
+    IDS_TWOMENUDLGPOS_IN    "1,31,126,0,0,0,0"
+    IDS_TWOMENUDLGPOS_DE    "1,129,126,0,0,0,0"
+    IDS_TWOMENUDLGPOS_GO    "1,184,96,0,0,0,0"
+    IDS_TWOMENUDLGPOS_NAME  "1,72,57,108,18,0,0"
+    IDS_TWOMENUDLGPOS_URL   "1,72,96,108,18,0,0"
+    IDS_TWOMENUDLGPOS_LIST  "1,12,194,212,161,0,0"
+END
+
+#endif    // 한국어 resources
+/////////////////////////////////////////////////////////////////////////////
+
+
+
+#ifndef APSTUDIO_INVOKED
+/////////////////////////////////////////////////////////////////////////////
+//
+// Generated from the TEXTINCLUDE 3 resource.
+//
+
+
+/////////////////////////////////////////////////////////////////////////////
+#endif    // not APSTUDIO_INVOKED
+

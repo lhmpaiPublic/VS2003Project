@@ -1,0 +1,495 @@
+// Microsoft Visual C++ generated resource script.
+//
+#include "resource.h"
+
+#define APSTUDIO_READONLY_SYMBOLS
+/////////////////////////////////////////////////////////////////////////////
+//
+// Generated from the TEXTINCLUDE 2 resource.
+//
+#include "afxres.h"
+
+/////////////////////////////////////////////////////////////////////////////
+#undef APSTUDIO_READONLY_SYMBOLS
+
+/////////////////////////////////////////////////////////////////////////////
+// 한국어 resources
+
+#if !defined(AFX_RESOURCE_DLL) || defined(AFX_TARG_KOR)
+#ifdef _WIN32
+LANGUAGE LANG_KOREAN, SUBLANG_DEFAULT
+#pragma code_page(949)
+#endif //_WIN32
+
+#ifdef APSTUDIO_INVOKED
+/////////////////////////////////////////////////////////////////////////////
+//
+// TEXTINCLUDE
+//
+
+1 TEXTINCLUDE 
+BEGIN
+    "resource.h\0"
+END
+
+2 TEXTINCLUDE 
+BEGIN
+    "#include ""afxres.h""\r\n"
+    "\0"
+END
+
+3 TEXTINCLUDE 
+BEGIN
+    "#define _AFX_NO_SPLITTER_RESOURCES\r\n"
+    "#define _AFX_NO_OLE_RESOURCES\r\n"
+    "#define _AFX_NO_TRACKER_RESOURCES\r\n"
+    "#define _AFX_NO_PROPERTY_RESOURCES\r\n"
+    "\r\n"
+    "#if !defined(AFX_RESOURCE_DLL) || defined(AFX_TARG_KOR)\r\n"
+    "LANGUAGE 18, 1\r\n"
+    "#pragma code_page(949)\r\n"
+    "#include ""res\\MyQWidget.rc2""  // Microsoft Visual C++에서 편집되지 않은 리소스\r\n"
+    "#include ""afxres.rc""         // 표준 구성 요소\r\n"
+    "#endif\r\n"
+    "\0"
+END
+
+#endif    // APSTUDIO_INVOKED
+
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// Icon
+//
+
+// Icon with lowest ID value placed first to ensure application icon
+// remains consistent on all systems.
+IDR_MAINFRAME           ICON                    "res\\MyQWidget.ico"
+IDI_ICON_TRAY           ICON                    "res\\tray.ico"
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// Dialog
+//
+
+IDD_MYQWIDGET_DIALOG DIALOGEX 0, 0, 155, 151
+STYLE DS_SETFONT | DS_FIXEDSYS | WS_POPUP | WS_VISIBLE | WS_SYSMENU
+CLASS "MyQ"
+FONT 9, "MS Shell Dlg", 0, 0, 0x1
+BEGIN
+    CONTROL         "",IDCST_MAINANIMATION,"Static",SS_OWNERDRAW | SS_NOTIFY,
+                    63,51,13,12
+    CONTROL         "",IDCST_BUTANI_3,"Static",SS_OWNERDRAW | SS_NOTIFY,29,
+                    60,13,12
+    CONTROL         "",IDCST_BUTANI_5,"Static",SS_OWNERDRAW | SS_NOTIFY,74,
+                    95,13,12
+    CONTROL         "",IDCST_BUTANI_1,"Static",SS_OWNERDRAW | SS_NOTIFY,58,
+                    20,13,12
+    CONTROL         "",IDCST_BUTANI_2,"Static",SS_OWNERDRAW | SS_NOTIFY,30,
+                    31,13,12
+    CONTROL         "",IDCST_BUTANI_4,"Static",SS_OWNERDRAW | SS_NOTIFY,45,
+                    89,13,12
+    CONTROL         "",IDC_BUTHIDE,"Button",BS_OWNERDRAW | WS_TABSTOP,130,8,
+                    12,10
+END
+
+IDD_ONEMENUDLG DIALOGEX 0, 0, 84, 218
+STYLE DS_SETFONT | DS_FIXEDSYS | WS_POPUP | WS_SYSMENU
+FONT 9, "MS Shell Dlg", 0, 0, 0x0
+BEGIN
+    CONTROL         "종료",IDC_DLGONEBUTEXIT,"Button",BS_OWNERDRAW | 
+                    WS_TABSTOP,49,5,27,14
+    CONTROL         "",IDC_BUTDLGONE_1,"Button",BS_OWNERDRAW | WS_TABSTOP,7,
+                    55,53,10
+    CONTROL         "",IDC_BUTDLGONE_2,"Button",BS_OWNERDRAW | WS_TABSTOP,7,
+                    66,52,11
+    CONTROL         "",IDC_BUTDLGONE_3,"Button",BS_OWNERDRAW | WS_TABSTOP,7,
+                    81,49,10
+    CONTROL         "",IDC_BUTDLGONE_4,"Button",BS_OWNERDRAW | WS_TABSTOP,7,
+                    94,48,10
+    CONTROL         "",IDC_BUTDLGONE_5,"Button",BS_OWNERDRAW | WS_TABSTOP,7,
+                    110,46,10
+    CONTROL         "",IDC_BUTDLGONE_6,"Button",BS_OWNERDRAW | WS_TABSTOP,7,
+                    121,46,10
+    CONTROL         "",IDC_BUTDLGONE_7,"Button",BS_OWNERDRAW | WS_TABSTOP,7,
+                    135,43,11
+    CONTROL         "",IDC_BUTDLGONE_8,"Button",BS_OWNERDRAW | WS_TABSTOP,7,
+                    148,44,10
+    CONTROL         "",IDC_BUTDLGONE_9,"Button",BS_OWNERDRAW | WS_TABSTOP,7,
+                    161,43,11
+    CONTROL         "",IDC_BUTDLGONE_10,"Button",BS_OWNERDRAW | WS_TABSTOP,7,
+                    175,43,10
+    CONTROL         "",IDC_BUTDLGONE_11,"Button",BS_OWNERDRAW | WS_TABSTOP,7,
+                    187,47,9
+    CONTROL         "",IDC_BUTDLGONE_12,"Button",BS_OWNERDRAW | WS_TABSTOP,7,
+                    201,49,10
+END
+
+IDD_TOWMENUDLG DIALOGEX 0, 0, 145, 222
+STYLE DS_SETFONT | DS_FIXEDSYS | WS_POPUP | WS_SYSMENU
+FONT 9, "MS Shell Dlg", 0, 0, 0x0
+BEGIN
+    CONTROL         "",IDCTOW_BUT_0,"Button",BS_OWNERDRAW | WS_TABSTOP,117,1,
+                    26,14
+    LISTBOX         IDCLIST_MENUTOW,11,83,117,122,LBS_OWNERDRAWFIXED | 
+                    LBS_NOINTEGRALHEIGHT | NOT WS_BORDER | WS_VSCROLL | 
+                    WS_TABSTOP
+    EDITTEXT        IDCTOW_EDIT_URL,15,42,107,14,ES_AUTOHSCROLL
+    CONTROL         "",IDCTOW_BUT_INSERT,"Button",BS_OWNERDRAW | WS_TABSTOP,
+                    13,60,36,14
+    CONTROL         "",IDCTOW_BUT_DELETE,"Button",BS_OWNERDRAW | WS_TABSTOP,
+                    57,60,37,14
+    CONTROL         "",IDCTOW_BUT_GO,"Button",BS_OWNERDRAW | WS_TABSTOP,127,
+                    42,16,14
+    EDITTEXT        IDCTOW_EDIT_URLNAME,40,19,79,14,ES_AUTOHSCROLL
+END
+
+IDD_PROGREESSDLG DIALOGEX 0, 0, 231, 19
+STYLE DS_SYSMODAL | DS_SETFONT | DS_FIXEDSYS | WS_POPUP | WS_CAPTION
+CAPTION "Download..."
+FONT 9, "MS Shell Dlg", 0, 0, 0x0
+BEGIN
+    LTEXT           "Static",IDCSTATIC_PROGREESS,7,1,217,11,0,
+                    WS_EX_STATICEDGE
+END
+
+IDD_AUTOLOGIN DIALOGEX 0, 0, 149, 95
+STYLE DS_SETFONT | DS_FIXEDSYS | WS_POPUP | WS_SYSMENU
+FONT 9, "MS Shell Dlg", 0, 0, 0x0
+BEGIN
+    CONTROL         "",IDCBUT_AUTOLOGIN_0,"Button",BS_OWNERDRAW | WS_TABSTOP,
+                    103,7,17,10
+    CONTROL         "",IDCBUT_AUTOLOGIN_1,"Button",BS_OWNERDRAW | WS_TABSTOP,
+                    36,74,46,14
+    CONTROL         "",IDCBUT_AUTOLOGIN_2,"Button",BS_OWNERDRAW | WS_TABSTOP,
+                    92,74,50,14
+    EDITTEXT        IDCEDIT_AUTOLOGIN_4,31,20,70,12,ES_CENTER | 
+                    ES_AUTOHSCROLL
+    EDITTEXT        IDCEDIT_AUTOLOGIN_5,30,34,70,12,ES_CENTER | ES_PASSWORD | 
+                    ES_AUTOHSCROLL
+    EDITTEXT        IDCEDIT_AUTOLOGIN_6,29,48,69,12,ES_CENTER | ES_PASSWORD | 
+                    ES_AUTOHSCROLL
+END
+
+IDD_SECURITYSETTINGDLG DIALOGEX 0, 0, 140, 95
+STYLE DS_SETFONT | DS_FIXEDSYS | WS_POPUP | WS_SYSMENU
+FONT 9, "MS Shell Dlg", 0, 0, 0x0
+BEGIN
+    CONTROL         "",IDCBUT_SSTTING_0,"Button",BS_OWNERDRAW | WS_TABSTOP,
+                    111,7,20,12
+    CONTROL         "",IDCBUT_SSTTING_1,"Button",BS_OWNERDRAW | WS_TABSTOP,
+                    83,74,50,14
+    CONTROL         "",IDCRADIO_SSTTING_3,"Button",BS_AUTORADIOBUTTON | 
+                    WS_GROUP,31,32,8,8
+    CONTROL         "",IDCRADIO_SSTTING_4,"Button",BS_AUTORADIOBUTTON,79,31,
+                    8,8
+    EDITTEXT        IDCEDIT_SSTTING_6,46,51,49,14,ES_CENTER
+    CONTROL         "..",IDCBUT_SSTTING_2,"Button",BS_OWNERDRAW | WS_TABSTOP,
+                    118,53,15,14
+END
+
+IDD_LOGINDLG DIALOGEX 0, 0, 160, 95
+STYLE DS_SYSMODAL | DS_SETFONT | DS_SETFOREGROUND | DS_FIXEDSYS | WS_POPUP | 
+    WS_SYSMENU
+FONT 9, "MS Shell Dlg", 0, 0, 0x0
+BEGIN
+    CONTROL         "",IDCBUT_LOGINDLG_0,"Button",BS_OWNERDRAW | WS_TABSTOP,
+                    131,7,14,12
+    CONTROL         "",IDCBUT_LOGINDLG_1,"Button",BS_OWNERDRAW | WS_TABSTOP,
+                    47,66,50,14
+    CONTROL         "",IDCBUT_LOGINDLG_2,"Button",BS_OWNERDRAW | WS_TABSTOP,
+                    103,66,50,14
+    EDITTEXT        IDCEDIT_LOGINDLG_4,56,30,63,12,ES_CENTER | ES_PASSWORD
+END
+
+IDD_MODIFYDLG DIALOGEX 0, 0, 146, 79
+STYLE DS_SYSMODAL | DS_SETFONT | DS_FIXEDSYS | WS_POPUP | WS_VISIBLE
+FONT 9, "MS Shell Dlg", 0, 0, 0x0
+BEGIN
+    CONTROL         "",IDCBUT_MODIFY_0,"Button",BS_OWNERDRAW | WS_TABSTOP,
+                    121,7,18,14
+    CONTROL         "",IDCBUT_MODIFY_1,"Button",BS_OWNERDRAW | WS_TABSTOP,81,
+                    58,52,14
+    EDITTEXT        IDCEDIT_MODIFY_1,47,14,49,12,ES_CENTER | ES_PASSWORD
+    EDITTEXT        IDCEDIT_MODIFY_2,46,27,49,12,ES_CENTER | ES_PASSWORD
+    EDITTEXT        IDCEDIT_MODIFY_3,45,38,49,12,ES_CENTER | ES_PASSWORD
+END
+
+IDD_SECURITYWINDOWDLG DIALOGEX 0, 0, 534, 313
+STYLE DS_SYSMODAL | DS_SETFONT | DS_FIXEDSYS | WS_POPUP | WS_VISIBLE
+EXSTYLE WS_EX_TOPMOST
+FONT 9, "MS Shell Dlg", 0, 0, 0x0
+BEGIN
+END
+
+IDD_MEMORYCONTROLDLG DIALOGEX 0, 0, 76, 99
+STYLE DS_SETFONT | DS_FIXEDSYS | WS_POPUP | WS_SYSMENU
+FONT 9, "MS Shell Dlg", 0, 0, 0x0
+BEGIN
+    CONTROL         "종료",IDC_MEMCONDLGBUT_EXIT,"Button",BS_OWNERDRAW | 
+                    WS_TABSTOP,54,7,15,12
+    CONTROL         "",IDC_MEMCONDLGBUT_1,"Button",BS_OWNERDRAW | WS_TABSTOP,
+                    7,19,50,10
+    CONTROL         "",IDC_MEMCONDLGBUT_2,"Button",BS_OWNERDRAW | WS_TABSTOP,
+                    7,30,50,9
+    CONTROL         "",IDC_MEMCONDLGBUT_3,"Button",BS_OWNERDRAW | WS_TABSTOP,
+                    7,39,50,8
+    CONTROL         "",IDC_MEMCONDLGBUT_4,"Button",BS_OWNERDRAW | WS_TABSTOP,
+                    7,47,50,9
+    CONTROL         "",IDC_MEMCONDLGBUT_5,"Button",BS_OWNERDRAW | WS_TABSTOP,
+                    7,57,50,8
+    CONTROL         "",IDC_MEMCONDLGBUT_6,"Button",BS_OWNERDRAW | WS_TABSTOP,
+                    7,66,50,8
+    CONTROL         "",IDC_MEMCONDLGBUT_7,"Button",BS_OWNERDRAW | WS_TABSTOP,
+                    7,75,50,8
+    CONTROL         "",IDC_MEMCONDLGBUT_8,"Button",BS_OWNERDRAW | WS_TABSTOP,
+                    7,84,50,8
+END
+
+IDD_MANUALDLG DIALOGEX 0, 0, 114, 95
+STYLE DS_SETFONT | DS_FIXEDSYS | WS_POPUP | WS_SYSMENU
+FONT 9, "MS Shell Dlg", 0, 0, 0x0
+BEGIN
+    CONTROL         "종료",IDC_MANUALBUT_EXIT,"Button",BS_OWNERDRAW | 
+                    WS_TABSTOP,87,7,20,11
+    CONTROL         "",IDC_MANUALBUT_1,"Button",BS_OWNERDRAW | WS_TABSTOP,7,
+                    71,44,17
+END
+
+IDD_MEMSECDLG DIALOGEX 0, 0, 152, 108
+STYLE DS_SETFONT | DS_FIXEDSYS | WS_POPUP | WS_SYSMENU
+FONT 9, "MS Shell Dlg", 0, 0, 0x0
+BEGIN
+    CONTROL         "",IDCRADIO_MEMSEC_2,"Button",BS_AUTORADIOBUTTON,43,25,9,
+                    8
+    CONTROL         "",IDCRADIO_MEMSEC_3,"Button",BS_AUTORADIOBUTTON,87,25,9,
+                    8
+    CONTROL         "",IDCBUT_MEMSEC_0,"Button",BS_OWNERDRAW | WS_TABSTOP,
+                    126,7,19,14
+    CONTROL         "",IDCBUT_MEMSEC_1,"Button",BS_OWNERDRAW | WS_TABSTOP,7,
+                    87,50,14
+END
+
+IDD_TRAYOPTIONDLG DIALOGEX 0, 0, 125, 26
+STYLE DS_SETFONT | DS_MODALFRAME | DS_FIXEDSYS | WS_POPUP | WS_CAPTION | 
+    WS_SYSMENU
+FONT 9, "MS Shell Dlg", 0, 0, 0x0
+BEGIN
+    CONTROL         "최상위 윈도우 선택",IDC_CHECK_TOPMOST,"Button",
+                    BS_AUTOCHECKBOX | WS_TABSTOP,14,13,74,10
+    LTEXT           "위젯의 옵션을 선택 부분입니다",IDC_STATIC,14,0,101,12
+END
+
+IDD_ANYQUITOUSNOTIC DIALOGEX 0, 0, 273, 288
+STYLE DS_SETFONT | DS_FIXEDSYS | WS_POPUP | WS_SYSMENU
+FONT 8, "MS Shell Dlg", 400, 0, 0x1
+BEGIN
+    CONTROL         "하루동안 이창을 띠우지 않음",IDC_CHECK1,"Button",
+                    BS_AUTOCHECKBOX | WS_TABSTOP,0,277,118,10
+    PUSHBUTTON      "close",IDC_BUTTON1,222,273,50,14
+END
+
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// Version
+//
+
+VS_VERSION_INFO VERSIONINFO
+ FILEVERSION 1,0,0,6
+ PRODUCTVERSION 1,0,0,6
+ FILEFLAGSMASK 0x3fL
+#ifdef _DEBUG
+ FILEFLAGS 0x1L
+#else
+ FILEFLAGS 0x0L
+#endif
+ FILEOS 0x4L
+ FILETYPE 0x1L
+ FILESUBTYPE 0x0L
+BEGIN
+    BLOCK "StringFileInfo"
+    BEGIN
+        BLOCK "041203b5"
+        BEGIN
+            VALUE "CompanyName", "AnyQuitous"
+            VALUE "FileDescription", "WidgetTray(Port6001Type2)"
+            VALUE "FileVersion", "1, 0, 0, 6"
+            VALUE "InternalName", "MYQWidget"
+            VALUE "LegalCopyright", "(주)애니쿼터스"
+            VALUE "OriginalFilename", "MyQ.exe"
+            VALUE "ProductName", "Tray"
+            VALUE "ProductVersion", "1, 0, 0, 6"
+        END
+    END
+    BLOCK "VarFileInfo"
+    BEGIN
+        VALUE "Translation", 0x412, 949
+    END
+END
+
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// REGISTRY
+//
+
+IDR_REGISTRY            REGISTRY                "MyQWidget.rgs"
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// Menu
+//
+
+IDR_MENU_TRYICON MENU 
+BEGIN
+    POPUP "Menu"
+    BEGIN
+        MENUITEM "열기",                        ID_MENU_OPEN
+        MENUITEM SEPARATOR
+        MENUITEM "옵션",                        ID_MENU_OPTION
+        MENUITEM SEPARATOR
+        MENUITEM "종료",                        ID_MENU_END
+    END
+END
+
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// DESIGNINFO
+//
+
+#ifdef APSTUDIO_INVOKED
+GUIDELINES DESIGNINFO 
+BEGIN
+    IDD_MYQWIDGET_DIALOG, DIALOG
+    BEGIN
+        BOTTOMMARGIN, 149
+    END
+
+    IDD_ONEMENUDLG, DIALOG
+    BEGIN
+        LEFTMARGIN, 7
+        RIGHTMARGIN, 77
+        TOPMARGIN, 5
+        BOTTOMMARGIN, 211
+    END
+
+    IDD_TOWMENUDLG, DIALOG
+    BEGIN
+        RIGHTMARGIN, 143
+        BOTTOMMARGIN, 221
+    END
+
+    IDD_PROGREESSDLG, DIALOG
+    BEGIN
+        LEFTMARGIN, 7
+        RIGHTMARGIN, 224
+        TOPMARGIN, 1
+        BOTTOMMARGIN, 12
+    END
+
+    IDD_AUTOLOGIN, DIALOG
+    BEGIN
+        LEFTMARGIN, 7
+        RIGHTMARGIN, 142
+        TOPMARGIN, 7
+        BOTTOMMARGIN, 88
+    END
+
+    IDD_SECURITYSETTINGDLG, DIALOG
+    BEGIN
+        LEFTMARGIN, 7
+        RIGHTMARGIN, 133
+        TOPMARGIN, 7
+        BOTTOMMARGIN, 88
+    END
+
+    IDD_LOGINDLG, DIALOG
+    BEGIN
+        LEFTMARGIN, 7
+        RIGHTMARGIN, 153
+        TOPMARGIN, 7
+        BOTTOMMARGIN, 88
+    END
+
+    IDD_MODIFYDLG, DIALOG
+    BEGIN
+        LEFTMARGIN, 7
+        RIGHTMARGIN, 139
+        TOPMARGIN, 7
+        BOTTOMMARGIN, 72
+    END
+
+    IDD_SECURITYWINDOWDLG, DIALOG
+    BEGIN
+        LEFTMARGIN, 7
+        RIGHTMARGIN, 527
+        TOPMARGIN, 7
+        BOTTOMMARGIN, 306
+    END
+
+    IDD_MEMORYCONTROLDLG, DIALOG
+    BEGIN
+        LEFTMARGIN, 7
+        RIGHTMARGIN, 69
+        TOPMARGIN, 7
+        BOTTOMMARGIN, 92
+    END
+
+    IDD_MANUALDLG, DIALOG
+    BEGIN
+        LEFTMARGIN, 7
+        RIGHTMARGIN, 107
+        TOPMARGIN, 7
+        BOTTOMMARGIN, 88
+    END
+
+    IDD_MEMSECDLG, DIALOG
+    BEGIN
+        LEFTMARGIN, 7
+        RIGHTMARGIN, 145
+        TOPMARGIN, 7
+        BOTTOMMARGIN, 101
+    END
+
+    IDD_ANYQUITOUSNOTIC, DIALOG
+    BEGIN
+        RIGHTMARGIN, 272
+        BOTTOMMARGIN, 287
+    END
+END
+#endif    // APSTUDIO_INVOKED
+
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// Bitmap
+//
+
+IDB_PROGREESSBAR        BITMAP                  "res\\ProgressBar.bmp"
+#endif    // 한국어 resources
+/////////////////////////////////////////////////////////////////////////////
+
+
+
+#ifndef APSTUDIO_INVOKED
+/////////////////////////////////////////////////////////////////////////////
+//
+// Generated from the TEXTINCLUDE 3 resource.
+//
+#define _AFX_NO_SPLITTER_RESOURCES
+#define _AFX_NO_OLE_RESOURCES
+#define _AFX_NO_TRACKER_RESOURCES
+#define _AFX_NO_PROPERTY_RESOURCES
+
+#if !defined(AFX_RESOURCE_DLL) || defined(AFX_TARG_KOR)
+LANGUAGE 18, 1
+#pragma code_page(949)
+#include "res\MyQWidget.rc2"  // Microsoft Visual C++에서 편집되지 않은 리소스
+#include "afxres.rc"         // 표준 구성 요소
+#endif
+
+/////////////////////////////////////////////////////////////////////////////
+#endif    // not APSTUDIO_INVOKED
+

@@ -1,0 +1,11 @@
+HKCR
+{
+	NoRemove AppID
+	{
+		{BD653E5D-6867-43d3-BEC1-B71EEF631930} = s 'MyQWidget'
+		'MyQWidget.EXE.EXE'
+		{
+			val AppID = s {BD653E5D-6867-43d3-BEC1-B71EEF631930}
+		}
+	}
+}

@@ -1,0 +1,280 @@
+// Microsoft Visual C++ generated resource script.
+//
+#include "Resource.h"
+
+#define APSTUDIO_READONLY_SYMBOLS
+/////////////////////////////////////////////////////////////////////////////
+//
+// Generated from the TEXTINCLUDE 2 resource.
+//
+#include "afxres.h"
+
+/////////////////////////////////////////////////////////////////////////////
+#undef APSTUDIO_READONLY_SYMBOLS
+
+/////////////////////////////////////////////////////////////////////////////
+// 한국어 resources
+
+#if !defined(AFX_RESOURCE_DLL) || defined(AFX_TARG_KOR)
+#ifdef _WIN32
+LANGUAGE LANG_KOREAN, SUBLANG_DEFAULT
+#pragma code_page(949)
+#endif //_WIN32
+
+#ifdef APSTUDIO_INVOKED
+/////////////////////////////////////////////////////////////////////////////
+//
+// TEXTINCLUDE
+//
+
+1 TEXTINCLUDE 
+BEGIN
+    "Resource.h\0"
+END
+
+2 TEXTINCLUDE 
+BEGIN
+    "#include ""afxres.h""\r\n"
+    "\0"
+END
+
+3 TEXTINCLUDE 
+BEGIN
+    "#define _AFX_NO_SPLITTER_RESOURCES\r\n"
+    "#define _AFX_NO_OLE_RESOURCES\r\n"
+    "#define _AFX_NO_TRACKER_RESOURCES\r\n"
+    "#define _AFX_NO_PROPERTY_RESOURCES\r\n"
+    "\r\n"
+    "#if !defined(AFX_RESOURCE_DLL) || defined(AFX_TARG_KOR)\r\n"
+    "LANGUAGE 18, 1\r\n"
+    "#pragma code_page(949)\r\n"
+    "#include ""res\\Setup.rc2""  // Microsoft Visual C++에서 편집되지 않은 리소스\r\n"
+    "#include ""afxres.rc""         // 표준 구성 요소\r\n"
+    "#endif\r\n"
+    "\0"
+END
+
+#endif    // APSTUDIO_INVOKED
+
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// Icon
+//
+
+// Icon with lowest ID value placed first to ensure application icon
+// remains consistent on all systems.
+IDR_MAINFRAME           ICON                    "res\\Setup.ico"
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// Dialog
+//
+
+IDD_SETUP_DIALOG DIALOGEX 0, 0, 243, 123
+STYLE DS_SETFONT | DS_MODALFRAME | DS_FIXEDSYS | WS_POPUP | WS_VISIBLE | 
+    WS_CAPTION
+EXSTYLE WS_EX_APPWINDOW
+CAPTION "Setup"
+FONT 9, "MS Shell Dlg", 0, 0, 0x1
+BEGIN
+END
+
+IDD_WIDGETUPDATE DIALOGEX 0, 0, 172, 90
+STYLE DS_SYSMODAL | DS_SETFONT | DS_FIXEDSYS | WS_POPUP | WS_SYSMENU
+FONT 8, "MS Shell Dlg", 400, 0, 0x1
+BEGIN
+END
+
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// Version
+//
+
+VS_VERSION_INFO VERSIONINFO
+ FILEVERSION 1,0,0,3
+ PRODUCTVERSION 1,0,0,3
+ FILEFLAGSMASK 0x3fL
+#ifdef _DEBUG
+ FILEFLAGS 0x1L
+#else
+ FILEFLAGS 0x0L
+#endif
+ FILEOS 0x4L
+ FILETYPE 0x1L
+ FILESUBTYPE 0x0L
+BEGIN
+    BLOCK "StringFileInfo"
+    BEGIN
+        BLOCK "041203b5"
+        BEGIN
+            VALUE "CompanyName", "AnyQuitous"
+            VALUE "FileDescription", "UpdateFile"
+            VALUE "FileVersion", "1.0.0.3"
+            VALUE "InternalName", "Setup.exe"
+            VALUE "LegalCopyright", "(주)애니쿼터스"
+            VALUE "OriginalFilename", "Setup.exe"
+            VALUE "ProductName", "서버업데이트파일"
+            VALUE "ProductVersion", "1.0.0.3"
+        END
+    END
+    BLOCK "VarFileInfo"
+    BEGIN
+        VALUE "Translation", 0x412, 949
+    END
+END
+
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// DESIGNINFO
+//
+
+#ifdef APSTUDIO_INVOKED
+GUIDELINES DESIGNINFO 
+BEGIN
+    IDD_SETUP_DIALOG, DIALOG
+    BEGIN
+        LEFTMARGIN, 7
+        RIGHTMARGIN, 236
+        TOPMARGIN, 7
+        BOTTOMMARGIN, 116
+    END
+
+    IDD_WIDGETUPDATE, DIALOG
+    BEGIN
+        LEFTMARGIN, 7
+        RIGHTMARGIN, 165
+        TOPMARGIN, 7
+        BOTTOMMARGIN, 83
+    END
+END
+#endif    // APSTUDIO_INVOKED
+
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// ANYQWIDGET
+//
+
+IDR_MYQDLL_WIDGET       ANYQWIDGET              "res\\AQWidget\\MyQDll.dll"
+IDR_MYQ_WIDGET          ANYQWIDGET              "res\\AQWidget\\MyQ.exe"
+IDR_MYQDB_WIDGET        ANYQWIDGET              "res\\AQWidget\\MyQDB.mdb"
+IDR_ENCODEWEB_WIDGET    ANYQWIDGET              "res\\AQWidget\\EncodeWeb.dll"
+IDR_UDLL_WIDGET         ANYQWIDGET              "res\\AQWidget\\UDLL.dll"
+IDR_WINLOCKDLL_WIDGET   ANYQWIDGET              "res\\AQWidget\\WinLockDll.dll"
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// WIDGETINSTALLIMAGE
+//
+
+IDR_WIDGETINSTALLMASK1_1 WIDGETINSTALLIMAGE      "res\\widgetinstallimage\\mask\\1.png"
+IDR_WIDGETINSTALLSKIN1_1 WIDGETINSTALLIMAGE      "res\\widgetinstallimage\\skin\\1.png"
+IDR_WIDGETINSTALLIMAGE1_1 WIDGETINSTALLIMAGE      "res\\widgetinstallimage\\updateanimation\\1.png"
+IDR_WIDGETINSTALLIMAGE1_2 WIDGETINSTALLIMAGE      "res\\widgetinstallimage\\updateanimation\\2.png"
+IDR_WIDGETINSTALLIMAGE1_3 WIDGETINSTALLIMAGE      "res\\widgetinstallimage\\updateanimation\\3.png"
+IDR_WIDGETINSTALLIMAGE1_4 WIDGETINSTALLIMAGE      "res\\widgetinstallimage\\updateanimation\\4.png"
+IDR_WIDGETINSTALLIMAGE1_5 WIDGETINSTALLIMAGE      "res\\widgetinstallimage\\updateanimation\\5.png"
+IDR_WIDGETINSTALLIMAGE1_6 WIDGETINSTALLIMAGE      "res\\widgetinstallimage\\updateanimation\\6.png"
+IDR_WIDGETINSTALLIMAGE1_7 WIDGETINSTALLIMAGE      "res\\widgetinstallimage\\updateanimation\\7.png"
+IDR_WIDGETINSTALLIMAGE1_8 WIDGETINSTALLIMAGE      "res\\widgetinstallimage\\updateanimation\\8.png"
+IDR_WIDGETINSTALLIMAGE1_9 WIDGETINSTALLIMAGE      "res\\widgetinstallimage\\updateanimation\\9.png"
+IDR_WIDGETINSTALLIMAGE1_10 WIDGETINSTALLIMAGE      "res\\widgetinstallimage\\updateanimation\\10.png"
+IDR_WIDGETINSTALLIMAGE1_11 WIDGETINSTALLIMAGE      "res\\widgetinstallimage\\updateanimation\\11.png"
+IDR_WIDGETINSTALLIMAGE1_12 WIDGETINSTALLIMAGE      "res\\widgetinstallimage\\updateanimation\\12.png"
+IDR_WIDGETINSTALLIMAGE1_13 WIDGETINSTALLIMAGE      "res\\widgetinstallimage\\updateanimation\\13.png"
+IDR_WIDGETINSTALLIMAGE1_14 WIDGETINSTALLIMAGE      "res\\widgetinstallimage\\updateanimation\\14.png"
+IDR_WIDGETINSTALLIMAGE1_15 WIDGETINSTALLIMAGE      "res\\widgetinstallimage\\updateanimation\\15.png"
+IDR_WIDGETINSTALLIMAGE1_16 WIDGETINSTALLIMAGE      "res\\widgetinstallimage\\updateanimation\\16.png"
+IDR_WIDGETINSTALLIMAGE1_17 WIDGETINSTALLIMAGE      "res\\widgetinstallimage\\updateanimation\\17.png"
+IDR_WIDGETINSTALLIMAGE1_18 WIDGETINSTALLIMAGE      "res\\widgetinstallimage\\updateanimation\\1.png"
+IDR_WIDGETINSTALLIMAGE1_19 WIDGETINSTALLIMAGE      "res\\widgetinstallimage\\updateanimation\\19.png"
+IDR_WIDGETINSTALLIMAGE1_20 WIDGETINSTALLIMAGE      "res\\widgetinstallimage\\updateanimation\\20.png"
+IDR_WIDGETINSTALLIMAGE1_21 WIDGETINSTALLIMAGE      "res\\widgetinstallimage\\updateanimation\\21.png"
+IDR_WIDGETINSTALLIMAGE1_22 WIDGETINSTALLIMAGE      "res\\widgetinstallimage\\updateanimation\\22.png"
+IDR_WIDGETINSTALLIMAGE1_23 WIDGETINSTALLIMAGE      "res\\widgetinstallimage\\updateanimation\\23.png"
+IDR_WIDGETINSTALLIMAGE1_24 WIDGETINSTALLIMAGE      "res\\widgetinstallimage\\updateanimation\\24.png"
+IDR_WIDGETINSTALLIMAGE1_25 WIDGETINSTALLIMAGE      "res\\widgetinstallimage\\updateanimation\\25.png"
+IDR_WIDGETINSTALLIMAGE1_26 WIDGETINSTALLIMAGE      "res\\widgetinstallimage\\updateanimation\\26.png"
+IDR_WIDGETINSTALLIMAGE1_27 WIDGETINSTALLIMAGE      "res\\widgetinstallimage\\updateanimation\\27.png"
+IDR_WIDGETINSTALLIMAGE1_28 WIDGETINSTALLIMAGE      "res\\widgetinstallimage\\updateanimation\\28.png"
+IDR_WIDGETINSTALLIMAGE1_29 WIDGETINSTALLIMAGE      "res\\widgetinstallimage\\updateanimation\\29.png"
+IDR_WIDGETINSTALLIMAGE1_30 WIDGETINSTALLIMAGE      "res\\widgetinstallimage\\updateanimation\\30.png"
+IDR_WIDGETINSTALLIMAGE1_31 WIDGETINSTALLIMAGE      "res\\widgetinstallimage\\updateanimation\\31.png"
+IDR_WIDGETINSTALLIMAGE1_32 WIDGETINSTALLIMAGE      "res\\widgetinstallimage\\updateanimation\\32.png"
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// String Table
+//
+
+STRINGTABLE 
+BEGIN
+    IDS_WIDGETINSTALLSETUPDLG_POS_0 "1,0,0"
+END
+
+STRINGTABLE 
+BEGIN
+    IDS_WIDGETIMAGELOCAL_POS_1 "1,0,0"
+    IDS_WIDGETIMAGELOCAL_POS_2 "1,0,0"
+END
+
+STRINGTABLE 
+BEGIN
+    IDS_MYQDLL_WIDGET       "5004MyQDll.dll"
+    IDS_MYQ_WIDGET          "MyQ.exe"
+    IDS_MYQDB_WIDGET        "MyQDB.mdb"
+END
+
+STRINGTABLE 
+BEGIN
+    IDS_ENCODEWEB_WIDGET    "EncodeWeb.dll"
+    IDS_UDLL_WIDGET         "UDLL.dll"
+    IDS_WINLOCKDLL_WIDGET   "WinLockDll.dll"
+    IDS_MYQDLL_VERSION      "1"
+    IDS_MYQ_VERSION         "1"
+    IDS_MYQDB_VERSION       "0"
+    IDS_ENCODEWEB_VERSION   "0"
+    IDS_UDLL_VERSION        "3.0.11.0"
+    IDS_WINLOCKDLL_VERSION  "1.0.0.1"
+END
+
+STRINGTABLE 
+BEGIN
+    IDS_MYQDLL_UPDATEVERSION "S5004_000005"
+END
+
+STRINGTABLE 
+BEGIN
+    IDS_WIDGETACTIVEEXE     "C:\\Program Files\\AnyMyQWidget\\MyQ.exe"
+    IDS_WIDGETCOOPER        "5004"
+    IDS_WIDGETFIND_DLL      "AnyMyQWidget\\5004MyQDll.dll"
+END
+
+#endif    // 한국어 resources
+/////////////////////////////////////////////////////////////////////////////
+
+
+
+#ifndef APSTUDIO_INVOKED
+/////////////////////////////////////////////////////////////////////////////
+//
+// Generated from the TEXTINCLUDE 3 resource.
+//
+#define _AFX_NO_SPLITTER_RESOURCES
+#define _AFX_NO_OLE_RESOURCES
+#define _AFX_NO_TRACKER_RESOURCES
+#define _AFX_NO_PROPERTY_RESOURCES
+
+#if !defined(AFX_RESOURCE_DLL) || defined(AFX_TARG_KOR)
+LANGUAGE 18, 1
+#pragma code_page(949)
+#include "res\Setup.rc2"  // Microsoft Visual C++에서 편집되지 않은 리소스
+#include "afxres.rc"         // 표준 구성 요소
+#endif
+
+/////////////////////////////////////////////////////////////////////////////
+#endif    // not APSTUDIO_INVOKED
+

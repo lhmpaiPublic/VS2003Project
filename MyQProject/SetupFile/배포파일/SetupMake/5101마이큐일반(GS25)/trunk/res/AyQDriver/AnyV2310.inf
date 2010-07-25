@@ -1,0 +1,61 @@
+;
+; Installation inf for IANYQ Corporation USB Driver
+;
+; (c) Copyright 2007 IANYQ
+;
+
+[Version]
+Signature="$CHICAGO$"
+Class=SmartCardReader
+ClassGUID={50DD5230-BA8A-11D1-BF5D-0000F805F530}
+provider=%MFG%
+DriverVer=03/03/2008,1.2.0.1
+CatalogFile = AnyV2310.cat
+
+[SourceDisksNames]
+1=%DISK%,,,
+
+[SourceDisksFiles]
+AnyV2310.sys = 1
+
+[Manufacturer]
+%MFG%=IANYQ, NTAMD64
+
+[IANYQ]
+%DeviceDesc%=IANYQ.Dev, USB\VID_0471&PID_040F
+
+[IANYQ.NTAMD64]
+%DeviceDesc%=IANYQ.Dev, USB\VID_0471&PID_040F
+
+[DestinationDirs]
+IANYQ.Files.Ext = 10,System32\Drivers
+
+
+[IANYQ.Dev.NT]
+CopyFiles=IANYQ.Files.Ext
+AddReg=IANYQ.AddReg
+
+[IANYQ.Dev.NT.Services]
+Addservice = IANYQ, 0x00000002, IANYQ.AddService
+
+[IANYQ.AddService]
+DisplayName    = %IANYQ.SvcDesc%
+ServiceType    = 1                  ; SERVICE_KERNEL_DRIVER
+StartType      = 3                  ; SERVICE_AUTO_START
+ErrorControl   = 1                  ; SERVICE_ERROR_NORMAL
+ServiceBinary  = %10%\System32\Drivers\AnyV2310.sys
+
+[IANYQ.AddReg]
+HKR,, AdapterType, 0, "0100"
+HKR,,LocationInformationOverride,,"USB Smart Card Reader"
+
+[IANYQ.Files.Ext]
+AnyV2310.sys
+
+;---------------------------------------------------------------;
+
+[Strings]
+MFG="AnyQuitous Co.,Ltd."
+DeviceDesc="USB Smart Card Reader(AnyQuitous Co.,Ltd.)"
+IANYQ.SvcDesc="USB Smart Card Reader(AnyQuitous Co.,Ltd.)"
+DISK="IANYQ Corporation USB Driver Installation Disk"

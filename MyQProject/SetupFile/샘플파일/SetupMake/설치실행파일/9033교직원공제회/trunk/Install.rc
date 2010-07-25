@@ -1,0 +1,516 @@
+// Microsoft Visual C++ generated resource script.
+//
+#include "resource.h"
+
+#define APSTUDIO_READONLY_SYMBOLS
+/////////////////////////////////////////////////////////////////////////////
+//
+// Generated from the TEXTINCLUDE 2 resource.
+//
+#include "afxres.h"
+
+/////////////////////////////////////////////////////////////////////////////
+#undef APSTUDIO_READONLY_SYMBOLS
+
+/////////////////////////////////////////////////////////////////////////////
+// 한국어 resources
+
+#if !defined(AFX_RESOURCE_DLL) || defined(AFX_TARG_KOR)
+#ifdef _WIN32
+LANGUAGE LANG_KOREAN, SUBLANG_DEFAULT
+#pragma code_page(949)
+#endif //_WIN32
+
+#ifdef APSTUDIO_INVOKED
+/////////////////////////////////////////////////////////////////////////////
+//
+// TEXTINCLUDE
+//
+
+1 TEXTINCLUDE 
+BEGIN
+    "resource.h\0"
+END
+
+2 TEXTINCLUDE 
+BEGIN
+    "#include ""afxres.h""\r\n"
+    "\0"
+END
+
+3 TEXTINCLUDE 
+BEGIN
+    "#define _AFX_NO_SPLITTER_RESOURCES\r\n"
+    "#define _AFX_NO_OLE_RESOURCES\r\n"
+    "#define _AFX_NO_TRACKER_RESOURCES\r\n"
+    "#define _AFX_NO_PROPERTY_RESOURCES\r\n"
+    "\r\n"
+    "#if !defined(AFX_RESOURCE_DLL) || defined(AFX_TARG_KOR)\r\n"
+    "LANGUAGE 18, 1\r\n"
+    "#pragma code_page(949)\r\n"
+    "#include ""res\\Install.rc2""  // Microsoft Visual C++에서 편집되지 않은 리소스\r\n"
+    "#include ""afxres.rc""         // 표준 구성 요소\r\n"
+    "#endif\r\n"
+    "\0"
+END
+
+#endif    // APSTUDIO_INVOKED
+
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// Icon
+//
+
+// Icon with lowest ID value placed first to ensure application icon
+// remains consistent on all systems.
+IDR_MAINFRAME           ICON                    "res\\Install.ico"
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// Dialog
+//
+
+IDD_INSTALL_DIALOG DIALOGEX 0, 0, 210, 73
+STYLE DS_SETFONT | DS_MODALFRAME | DS_FIXEDSYS | WS_POPUP | WS_VISIBLE | 
+    WS_CAPTION | WS_SYSMENU
+EXSTYLE WS_EX_APPWINDOW
+CAPTION "Install"
+CLASS "WIDGETDRIVER"
+FONT 9, "MS Shell Dlg", 0, 0, 0x1
+BEGIN
+END
+
+IDD_INSTALLSETUP DIALOGEX 0, 0, 174, 57
+STYLE DS_SYSMODAL | DS_SETFONT | DS_FIXEDSYS | WS_POPUP | WS_SYSMENU
+FONT 8, "MS Shell Dlg", 400, 0, 0x1
+BEGIN
+END
+
+IDD_UNINSTALLSETUP DIALOGEX 0, 0, 176, 90
+STYLE DS_SYSMODAL | DS_SETFONT | DS_FIXEDSYS | WS_POPUP | WS_SYSMENU
+FONT 8, "MS Shell Dlg", 400, 0, 0x1
+BEGIN
+END
+
+IDD_WIDGETSETUP DIALOGEX 0, 0, 186, 90
+STYLE DS_SYSMODAL | DS_SETFONT | DS_FIXEDSYS | WS_POPUP | WS_SYSMENU
+FONT 8, "MS Shell Dlg", 400, 0, 0x1
+BEGIN
+END
+
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// Version
+//
+
+VS_VERSION_INFO VERSIONINFO
+ FILEVERSION 1,0,0,2
+ PRODUCTVERSION 1,0,0,2
+ FILEFLAGSMASK 0x3fL
+#ifdef _DEBUG
+ FILEFLAGS 0x1L
+#else
+ FILEFLAGS 0x0L
+#endif
+ FILEOS 0x4L
+ FILETYPE 0x1L
+ FILESUBTYPE 0x0L
+BEGIN
+    BLOCK "StringFileInfo"
+    BEGIN
+        BLOCK "041203b5"
+        BEGIN
+            VALUE "CompanyName", "애니쿼터스"
+            VALUE "FileDescription", "인스톨러"
+            VALUE "FileVersion", "1, 0, 0, 2"
+            VALUE "InternalName", "Install.exe"
+            VALUE "LegalCopyright", "(주)애니쿼터스"
+            VALUE "OriginalFilename", "Install.exe"
+            VALUE "ProductName", "위젯 설치"
+            VALUE "ProductVersion", "1, 0, 0, 2"
+        END
+    END
+    BLOCK "VarFileInfo"
+    BEGIN
+        VALUE "Translation", 0x412, 949
+    END
+END
+
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// RT_MANIFEST
+//
+
+MANIFEST_RESOURCE_ID    RT_MANIFEST             "Install.exe.manifest"
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// DESIGNINFO
+//
+
+#ifdef APSTUDIO_INVOKED
+GUIDELINES DESIGNINFO 
+BEGIN
+    IDD_INSTALL_DIALOG, DIALOG
+    BEGIN
+        LEFTMARGIN, 7
+        RIGHTMARGIN, 203
+        TOPMARGIN, 7
+        BOTTOMMARGIN, 66
+    END
+
+    IDD_INSTALLSETUP, DIALOG
+    BEGIN
+        LEFTMARGIN, 7
+        RIGHTMARGIN, 167
+        TOPMARGIN, 7
+        BOTTOMMARGIN, 50
+    END
+
+    IDD_UNINSTALLSETUP, DIALOG
+    BEGIN
+        LEFTMARGIN, 7
+        RIGHTMARGIN, 169
+        TOPMARGIN, 7
+        BOTTOMMARGIN, 83
+    END
+
+    IDD_WIDGETSETUP, DIALOG
+    BEGIN
+        LEFTMARGIN, 7
+        RIGHTMARGIN, 179
+        TOPMARGIN, 7
+        BOTTOMMARGIN, 83
+    END
+END
+#endif    // APSTUDIO_INVOKED
+
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// ANYQDRIVER
+//
+
+IDR_DLL_ANYDLL          ANYQDRIVER              "res\\AyQDriver\\AnyDll.dll"
+IDR_CAT_ANYV2310        ANYQDRIVER              "res\\AyQDriver\\anyv2310.cat"
+IDR_INF_ANYV2310        ANYQDRIVER              "res\\AyQDriver\\AnyV2310.inf"
+IDR_SYS_ANYV2310        ANYQDRIVER              "res\\AyQDriver\\ANYV2310.sys"
+IDR_DLL_DIFXAPI         ANYQDRIVER              "res\\AyQDriver\\difxapi.dll"
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// ANYQWIDGET
+//
+
+IDR_MYQDLL_WIDGET       ANYQWIDGET              "res\\AQWidget\\MyQDll.dll"
+IDR_MYQ_WIDGET          ANYQWIDGET              "res\\AQWidget\\MyQ.exe"
+IDR_MYQDB_WIDGET        ANYQWIDGET              "res\\AQWidget\\MyQDB.mdb"
+IDR_ENCODEWEB_WIDGET    ANYQWIDGET              "res\\AQWidget\\EncodeWeb.dll"
+IDR_UDLL_WIDGET         ANYQWIDGET              "res\\AQWidget\\UDLL.dll"
+IDR_WINLOCKDLL_WIDGET   ANYQWIDGET              "res\\AQWidget\\WinLockDll.dll"
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// WIDGETINSTALLIMAGE
+//
+
+IDR_WIDGETINSTALLMASK1_1 WIDGETINSTALLIMAGE      "res\\widgetinstallimage\\mask\\1.png"
+IDR_WIDGETINSTALLSKIN1_1 WIDGETINSTALLIMAGE      "res\\widgetinstallimage\\skin\\1.png"
+IDR_WIDGETINSTALLIMAGE1_1 WIDGETINSTALLIMAGE      "res\\widgetinstallimage\\progress1\\1.png"
+IDR_WIDGETINSTALLIMAGE1_2 WIDGETINSTALLIMAGE      "res\\widgetinstallimage\\progress1\\2.png"
+IDR_WIDGETINSTALLIMAGE1_3 WIDGETINSTALLIMAGE      "res\\widgetinstallimage\\progress1\\3.png"
+IDR_WIDGETINSTALLIMAGE1_4 WIDGETINSTALLIMAGE      "res\\widgetinstallimage\\progress1\\4.png"
+IDR_WIDGETINSTALLIMAGE1_5 WIDGETINSTALLIMAGE      "res\\widgetinstallimage\\progress1\\5.png"
+IDR_WIDGETINSTALLIMAGE1_6 WIDGETINSTALLIMAGE      "res\\widgetinstallimage\\progress1\\6.png"
+IDR_WIDGETINSTALLIMAGE1_7 WIDGETINSTALLIMAGE      "res\\widgetinstallimage\\progress1\\7.png"
+IDR_WIDGETINSTALLIMAGE1_8 WIDGETINSTALLIMAGE      "res\\widgetinstallimage\\progress1\\8.png"
+IDR_WIDGETINSTALLIMAGE1_9 WIDGETINSTALLIMAGE      "res\\widgetinstallimage\\progress1\\9.png"
+IDR_WIDGETINSTALLIMAGE2_1 WIDGETINSTALLIMAGE      "res\\widgetinstallimage\\progress2\\1.png"
+IDR_WIDGETINSTALLIMAGE2_2 WIDGETINSTALLIMAGE      "res\\widgetinstallimage\\progress2\\2.png"
+IDR_WIDGETINSTALLIMAGE2_3 WIDGETINSTALLIMAGE      "res\\widgetinstallimage\\progress2\\3.png"
+IDR_WIDGETINSTALLIMAGE2_4 WIDGETINSTALLIMAGE      "res\\widgetinstallimage\\progress2\\4.png"
+IDR_WIDGETINSTALLIMAGE2_5 WIDGETINSTALLIMAGE      "res\\widgetinstallimage\\progress2\\5.png"
+IDR_WIDGETINSTALLIMAGE2_6 WIDGETINSTALLIMAGE      "res\\widgetinstallimage\\progress2\\6.png"
+IDR_WIDGETINSTALLIMAGE2_7 WIDGETINSTALLIMAGE      "res\\widgetinstallimage\\progress2\\7.png"
+IDR_WIDGETINSTALLIMAGE2_8 WIDGETINSTALLIMAGE      "res\\widgetinstallimage\\progress2\\8.png"
+IDR_WIDGETINSTALLIMAGE2_9 WIDGETINSTALLIMAGE      "res\\widgetinstallimage\\progress2\\9.png"
+IDR_WIDGETINSTALLIMAGE3_1 WIDGETINSTALLIMAGE      "res\\widgetinstallimage\\progress3\\1.png"
+IDR_WIDGETINSTALLIMAGE3_2 WIDGETINSTALLIMAGE      "res\\widgetinstallimage\\progress3\\2.png"
+IDR_WIDGETINSTALLIMAGE3_3 WIDGETINSTALLIMAGE      "res\\widgetinstallimage\\progress3\\3.png"
+IDR_WIDGETINSTALLIMAGE3_4 WIDGETINSTALLIMAGE      "res\\widgetinstallimage\\progress3\\4.png"
+IDR_WIDGETINSTALLIMAGE3_5 WIDGETINSTALLIMAGE      "res\\widgetinstallimage\\progress3\\5.png"
+IDR_WIDGETINSTALLIMAGE3_6 WIDGETINSTALLIMAGE      "res\\widgetinstallimage\\progress3\\6.png"
+IDR_WIDGETINSTALLIMAGE3_7 WIDGETINSTALLIMAGE      "res\\widgetinstallimage\\progress3\\7.png"
+IDR_WIDGETINSTALLIMAGE3_8 WIDGETINSTALLIMAGE      "res\\widgetinstallimage\\progress3\\8.png"
+IDR_WIDGETINSTALLIMAGE3_9 WIDGETINSTALLIMAGE      "res\\widgetinstallimage\\progress3\\9.png"
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// INSTALLIMAGE
+//
+
+IDR_INSTALLMASK1_1      INSTALLIMAGE            "res\\installimage\\mask\\1.png"
+IDR_INSTALLSKIN1_1      INSTALLIMAGE            "res\\installimage\\skin\\1.png"
+IDR_INSTALLIMAGE1_1     INSTALLIMAGE            "res\\installimage\\progress1\\1.png"
+IDR_INSTALLIMAGE1_2     INSTALLIMAGE            "res\\installimage\\progress1\\2.png"
+IDR_INSTALLIMAGE1_3     INSTALLIMAGE            "res\\installimage\\progress1\\3.png"
+IDR_INSTALLIMAGE1_4     INSTALLIMAGE            "res\\installimage\\progress1\\4.png"
+IDR_INSTALLIMAGE1_5     INSTALLIMAGE            "res\\installimage\\progress1\\5.png"
+IDR_INSTALLIMAGE1_6     INSTALLIMAGE            "res\\installimage\\progress1\\6.png"
+IDR_INSTALLIMAGE1_7     INSTALLIMAGE            "res\\installimage\\progress1\\7.png"
+IDR_INSTALLIMAGE1_8     INSTALLIMAGE            "res\\installimage\\progress1\\8.png"
+IDR_INSTALLIMAGE1_9     INSTALLIMAGE            "res\\installimage\\progress1\\9.png"
+IDR_INSTALLIMAGE2_1     INSTALLIMAGE            "res\\installimage\\progress2\\1.png"
+IDR_INSTALLIMAGE2_2     INSTALLIMAGE            "res\\installimage\\progress2\\2.png"
+IDR_INSTALLIMAGE2_3     INSTALLIMAGE            "res\\installimage\\progress2\\3.png"
+IDR_INSTALLIMAGE2_4     INSTALLIMAGE            "res\\installimage\\progress2\\4.png"
+IDR_INSTALLIMAGE2_5     INSTALLIMAGE            "res\\installimage\\progress2\\5.png"
+IDR_INSTALLIMAGE2_6     INSTALLIMAGE            "res\\installimage\\progress2\\6.png"
+IDR_INSTALLIMAGE2_7     INSTALLIMAGE            "res\\installimage\\progress2\\7.png"
+IDR_INSTALLIMAGE2_8     INSTALLIMAGE            "res\\installimage\\progress2\\8.png"
+IDR_INSTALLIMAGE2_9     INSTALLIMAGE            "res\\installimage\\progress2\\9.png"
+IDR_INSTALLIMAGE3_1     INSTALLIMAGE            "res\\installimage\\progress3\\1.png"
+IDR_INSTALLIMAGE3_2     INSTALLIMAGE            "res\\installimage\\progress3\\2.png"
+IDR_INSTALLIMAGE3_3     INSTALLIMAGE            "res\\installimage\\progress3\\3.png"
+IDR_INSTALLIMAGE3_4     INSTALLIMAGE            "res\\installimage\\progress3\\4.png"
+IDR_INSTALLIMAGE3_5     INSTALLIMAGE            "res\\installimage\\progress3\\5.png"
+IDR_INSTALLIMAGE3_6     INSTALLIMAGE            "res\\installimage\\progress3\\6.png"
+IDR_INSTALLIMAGE3_7     INSTALLIMAGE            "res\\installimage\\progress3\\7.png"
+IDR_INSTALLIMAGE3_8     INSTALLIMAGE            "res\\installimage\\progress3\\8.png"
+IDR_INSTALLIMAGE3_9     INSTALLIMAGE            "res\\installimage\\progress3\\9.png"
+IDR_INSTALLIMAGE4_1     INSTALLIMAGE            "res\\installimage\\progress4\\1.png"
+IDR_INSTALLIMAGE4_2     INSTALLIMAGE            "res\\installimage\\progress4\\2.png"
+IDR_INSTALLIMAGE4_3     INSTALLIMAGE            "res\\installimage\\progress4\\3.png"
+IDR_INSTALLIMAGE4_4     INSTALLIMAGE            "res\\installimage\\progress4\\4.png"
+IDR_INSTALLIMAGE4_5     INSTALLIMAGE            "res\\installimage\\progress4\\5.png"
+IDR_INSTALLIMAGE4_6     INSTALLIMAGE            "res\\installimage\\progress4\\6.png"
+IDR_INSTALLIMAGE4_7     INSTALLIMAGE            "res\\installimage\\progress4\\7.png"
+IDR_INSTALLIMAGE4_8     INSTALLIMAGE            "res\\installimage\\progress4\\8.png"
+IDR_INSTALLIMAGE4_9     INSTALLIMAGE            "res\\installimage\\progress4\\9.png"
+IDR_INSTALLIMAGE5_1     INSTALLIMAGE            "res\\installimage\\progress5\\1.png"
+IDR_INSTALLIMAGE5_2     INSTALLIMAGE            "res\\installimage\\progress5\\2.png"
+IDR_INSTALLIMAGE5_3     INSTALLIMAGE            "res\\installimage\\progress5\\3.png"
+IDR_INSTALLIMAGE5_4     INSTALLIMAGE            "res\\installimage\\progress5\\4.png"
+IDR_INSTALLIMAGE5_5     INSTALLIMAGE            "res\\installimage\\progress5\\5.png"
+IDR_INSTALLIMAGE5_6     INSTALLIMAGE            "res\\installimage\\progress5\\6.png"
+IDR_INSTALLIMAGE5_7     INSTALLIMAGE            "res\\installimage\\progress5\\7.png"
+IDR_INSTALLIMAGE5_8     INSTALLIMAGE            "res\\installimage\\progress5\\8.png"
+IDR_INSTALLIMAGE5_9     INSTALLIMAGE            "res\\installimage\\progress5\\9.png"
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// UNINSTALLIMAGE
+//
+
+IDR_UNINSTALLMASK1_1    UNINSTALLIMAGE          "res\\uninstallimage\\mask\\1.png"
+IDR_UNINSTALLSKIN1_1    UNINSTALLIMAGE          "res\\uninstallimage\\skin\\1.png"
+IDR_UNINSTALLIMAGE1_1   UNINSTALLIMAGE          "res\\uninstallimage\\progress1\\1.png"
+IDR_UNINSTALLIMAGE1_2   UNINSTALLIMAGE          "res\\uninstallimage\\progress1\\2.png"
+IDR_UNINSTALLIMAGE1_3   UNINSTALLIMAGE          "res\\uninstallimage\\progress1\\3.png"
+IDR_UNINSTALLIMAGE1_4   UNINSTALLIMAGE          "res\\uninstallimage\\progress1\\4.png"
+IDR_UNINSTALLIMAGE1_5   UNINSTALLIMAGE          "res\\uninstallimage\\progress1\\5.png"
+IDR_UNINSTALLIMAGE1_6   UNINSTALLIMAGE          "res\\uninstallimage\\progress1\\6.png"
+IDR_UNINSTALLIMAGE1_7   UNINSTALLIMAGE          "res\\uninstallimage\\progress1\\7.png"
+IDR_UNINSTALLIMAGE1_8   UNINSTALLIMAGE          "res\\uninstallimage\\progress1\\8.png"
+IDR_UNINSTALLIMAGE1_9   UNINSTALLIMAGE          "res\\uninstallimage\\progress1\\9.png"
+IDR_UNINSTALLIMAGE2_1   UNINSTALLIMAGE          "res\\uninstallimage\\progress2\\1.png"
+IDR_UNINSTALLIMAGE2_2   UNINSTALLIMAGE          "res\\uninstallimage\\progress2\\2.png"
+IDR_UNINSTALLIMAGE2_3   UNINSTALLIMAGE          "res\\uninstallimage\\progress2\\3.png"
+IDR_UNINSTALLIMAGE2_4   UNINSTALLIMAGE          "res\\uninstallimage\\progress2\\4.png"
+IDR_UNINSTALLIMAGE2_5   UNINSTALLIMAGE          "res\\uninstallimage\\progress2\\5.png"
+IDR_UNINSTALLIMAGE2_6   UNINSTALLIMAGE          "res\\uninstallimage\\progress2\\6.png"
+IDR_UNINSTALLIMAGE2_7   UNINSTALLIMAGE          "res\\uninstallimage\\progress2\\7.png"
+IDR_UNINSTALLIMAGE2_8   UNINSTALLIMAGE          "res\\uninstallimage\\progress2\\8.png"
+IDR_UNINSTALLIMAGE2_9   UNINSTALLIMAGE          "res\\uninstallimage\\progress2\\9.png"
+IDR_UNINSTALLIMAGE3_1   UNINSTALLIMAGE          "res\\uninstallimage\\progress3\\1.png"
+IDR_UNINSTALLIMAGE3_2   UNINSTALLIMAGE          "res\\uninstallimage\\progress3\\2.png"
+IDR_UNINSTALLIMAGE3_3   UNINSTALLIMAGE          "res\\uninstallimage\\progress3\\3.png"
+IDR_UNINSTALLIMAGE3_4   UNINSTALLIMAGE          "res\\uninstallimage\\progress3\\4.png"
+IDR_UNINSTALLIMAGE3_5   UNINSTALLIMAGE          "res\\uninstallimage\\progress3\\5.png"
+IDR_UNINSTALLIMAGE3_6   UNINSTALLIMAGE          "res\\uninstallimage\\progress3\\6.png"
+IDR_UNINSTALLIMAGE3_7   UNINSTALLIMAGE          "res\\uninstallimage\\progress3\\7.png"
+IDR_UNINSTALLIMAGE3_8   UNINSTALLIMAGE          "res\\uninstallimage\\progress3\\8.png"
+IDR_UNINSTALLIMAGE3_9   UNINSTALLIMAGE          "res\\uninstallimage\\progress3\\9.png"
+IDR_UNINSTALLIMAGE4_1   UNINSTALLIMAGE          "res\\uninstallimage\\progress4\\1.png"
+IDR_UNINSTALLIMAGE4_2   UNINSTALLIMAGE          "res\\uninstallimage\\progress4\\2.png"
+IDR_UNINSTALLIMAGE4_3   UNINSTALLIMAGE          "res\\uninstallimage\\progress4\\3.png"
+IDR_UNINSTALLIMAGE4_4   UNINSTALLIMAGE          "res\\uninstallimage\\progress4\\4.png"
+IDR_UNINSTALLIMAGE4_5   UNINSTALLIMAGE          "res\\uninstallimage\\progress4\\5.png"
+IDR_UNINSTALLIMAGE4_6   UNINSTALLIMAGE          "res\\uninstallimage\\progress4\\6.png"
+IDR_UNINSTALLIMAGE4_7   UNINSTALLIMAGE          "res\\uninstallimage\\progress4\\7.png"
+IDR_UNINSTALLIMAGE4_8   UNINSTALLIMAGE          "res\\uninstallimage\\progress4\\8.png"
+IDR_UNINSTALLIMAGE4_9   UNINSTALLIMAGE          "res\\uninstallimage\\progress4\\9.png"
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// ANYIMAGE
+//
+
+IDR_ANYIMAGE1           ANYIMAGE                "res\\anyimage\\1.png"
+IDR_ANYIMAGE2           ANYIMAGE                "res\\anyimage\\2.png"
+IDR_ANYIMAGE3           ANYIMAGE                "res\\anyimage\\3.png"
+IDR_ANYIMAGE4           ANYIMAGE                "res\\anyimage\\4.png"
+IDR_ANYIMAGE5           ANYIMAGE                "res\\anyimage\\5.png"
+IDR_ANYIMAGE6           ANYIMAGE                "res\\anyimage\\6.png"
+IDR_ANYIMAGE7           ANYIMAGE                "res\\anyimage\\7.png"
+IDR_ANYIMAGE8           ANYIMAGE                "res\\anyimage\\8.png"
+IDR_ANYIMAGE9           ANYIMAGE                "res\\anyimage\\9.png"
+IDR_ANYIMAGE10          ANYIMAGE                "res\\anyimage\\10.png"
+IDR_ANYIMAGE11          ANYIMAGE                "res\\anyimage\\11.png"
+IDR_ANYIMAGE12          ANYIMAGE                "res\\anyimage\\12.png"
+IDR_ANYIMAGE13          ANYIMAGE                "res\\anyimage\\13.png"
+IDR_ANYIMAGE14          ANYIMAGE                "res\\anyimage\\14.png"
+IDR_ANYIMAGE15          ANYIMAGE                "res\\anyimage\\15.png"
+IDR_ANYIMAGE16          ANYIMAGE                "res\\anyimage\\16.png"
+IDR_ANYIMAGE17          ANYIMAGE                "res\\anyimage\\17.png"
+IDR_ANYIMAGE18          ANYIMAGE                "res\\anyimage\\18.png"
+IDR_ANYIMAGE19          ANYIMAGE                "res\\anyimage\\19.png"
+IDR_ANYIMAGE20          ANYIMAGE                "res\\anyimage\\20.png"
+IDR_ANYIMAGE21          ANYIMAGE                "res\\anyimage\\21.png"
+IDR_ANYIMAGE22          ANYIMAGE                "res\\anyimage\\22.png"
+IDR_ANYIMAGE23          ANYIMAGE                "res\\anyimage\\23.png"
+IDR_ANYIMAGE24          ANYIMAGE                "res\\anyimage\\24.png"
+IDR_ANYIMAGE25          ANYIMAGE                "res\\anyimage\\25.png"
+IDR_ANYIMAGE26          ANYIMAGE                "res\\anyimage\\26.png"
+IDR_ANYIMAGE27          ANYIMAGE                "res\\anyimage\\27.png"
+IDR_ANYIMAGE28          ANYIMAGE                "res\\anyimage\\28.png"
+IDR_ANYIMAGE29          ANYIMAGE                "res\\anyimage\\29.png"
+IDR_ANYIMAGE30          ANYIMAGE                "res\\anyimage\\30.png"
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// ANYMYQIMAGE
+//
+
+IDR_ANYMYQIMAGE1        ANYMYQIMAGE             "res\\anymyqimage\\1.png"
+IDR_ANYMYQIMAGE2        ANYMYQIMAGE             "res\\anymyqimage\\2.png"
+IDR_ANYMYQIMAGE3        ANYMYQIMAGE             "res\\anymyqimage\\3.png"
+IDR_ANYMYQIMAGE4        ANYMYQIMAGE             "res\\anymyqimage\\4.png"
+IDR_ANYMYQIMAGE5        ANYMYQIMAGE             "res\\anymyqimage\\5.png"
+IDR_ANYMYQIMAGE6        ANYMYQIMAGE             "res\\anymyqimage\\6.png"
+IDR_ANYMYQIMAGE7        ANYMYQIMAGE             "res\\anymyqimage\\7.png"
+IDR_ANYMYQIMAGE8        ANYMYQIMAGE             "res\\anymyqimage\\8.png"
+IDR_ANYMYQIMAGE9        ANYMYQIMAGE             "res\\anymyqimage\\9.png"
+IDR_ANYMYQIMAGE10       ANYMYQIMAGE             "res\\anymyqimage\\10.png"
+IDR_ANYMYQIMAGE11       ANYMYQIMAGE             "res\\anymyqimage\\11.png"
+IDR_ANYMYQIMAGE12       ANYMYQIMAGE             "res\\anymyqimage\\12.png"
+IDR_ANYMYQIMAGE13       ANYMYQIMAGE             "res\\anymyqimage\\13.png"
+IDR_ANYMYQIMAGE14       ANYMYQIMAGE             "res\\anymyqimage\\14.png"
+IDR_ANYMYQIMAGE15       ANYMYQIMAGE             "res\\anymyqimage\\15.png"
+IDR_ANYMYQIMAGE16       ANYMYQIMAGE             "res\\anymyqimage\\16.png"
+IDR_ANYMYQIMAGE17       ANYMYQIMAGE             "res\\anymyqimage\\17.png"
+IDR_ANYMYQIMAGE18       ANYMYQIMAGE             "res\\anymyqimage\\18.png"
+IDR_ANYMYQIMAGE19       ANYMYQIMAGE             "res\\anymyqimage\\19.png"
+IDR_ANYMYQIMAGE20       ANYMYQIMAGE             "res\\anymyqimage\\20.png"
+IDR_ANYMYQIMAGE21       ANYMYQIMAGE             "res\\anymyqimage\\21.png"
+IDR_ANYMYQIMAGE22       ANYMYQIMAGE             "res\\anymyqimage\\22.png"
+IDR_ANYMYQIMAGE23       ANYMYQIMAGE             "res\\anymyqimage\\23.png"
+IDR_ANYMYQIMAGE24       ANYMYQIMAGE             "res\\anymyqimage\\24.png"
+IDR_ANYMYQIMAGE25       ANYMYQIMAGE             "res\\anymyqimage\\25.png"
+IDR_ANYMYQIMAGE26       ANYMYQIMAGE             "res\\anymyqimage\\26.png"
+IDR_ANYMYQIMAGE27       ANYMYQIMAGE             "res\\anymyqimage\\27.png"
+IDR_ANYMYQIMAGE28       ANYMYQIMAGE             "res\\anymyqimage\\28.png"
+IDR_ANYMYQIMAGE29       ANYMYQIMAGE             "res\\anymyqimage\\29.png"
+IDR_ANYMYQIMAGE30       ANYMYQIMAGE             "res\\anymyqimage\\30.png"
+IDR_ANYMYQIMAGE31       ANYMYQIMAGE             "res\\anymyqimage\\31.png"
+IDR_ANYMYQIMAGE32       ANYMYQIMAGE             "res\\anymyqimage\\32.png"
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// String Table
+//
+
+STRINGTABLE 
+BEGIN
+    IDS_SYS_ANYV2310        "AnyV2310.sys"
+    IDS_DLL_DIFXAPI         "difxapi.dll"
+END
+
+STRINGTABLE 
+BEGIN
+    IDS_DLL_ANAYDLL         "AnyDll.dll"
+    IDS_CAT_ANYV2310        "anyv2310.cat"
+    IDS_INF_ANYV2310        "AnyV2310.inf"
+END
+
+STRINGTABLE 
+BEGIN
+    IDS_INSTALLSETUPDLG_POS_0 "1,0,0"
+    IDS_UNINSTALLSETUPDLG_POS_0 "1,0,0"
+    IDS_WIDGETINSTALLSETUPDLG_POS_0 "1,0,0"
+END
+
+STRINGTABLE 
+BEGIN
+    IDS_IMAGELOCAL_POS_1    "1,0,0"
+    IDS_IMAGELOCAL_POS_2    "1,260,140"
+    IDS_IMAGELOCAL_POS_3    "1,9,115"
+    IDS_IMAGELOCAL_POS_4    "1,354,30"
+    IDS_WIDGETIMAGELOCAL_POS_1 "1,0,0"
+    IDS_WIDGETIMAGELOCAL_POS_2 "1,260,140"
+    IDS_WIDGETIMAGELOCAL_POS_3 "1,9,115"
+    IDS_WIDGETIMAGELOCAL_POS_4 "1,354,30"
+END
+
+STRINGTABLE 
+BEGIN
+    IDS_MYQDLL_WIDGET       "9033MyQDll.dll"
+    IDS_MYQ_WIDGET          "MyQ.exe"
+    IDS_MYQDB_WIDGET        "MyQDB.mdb"
+END
+
+STRINGTABLE 
+BEGIN
+    IDS_ENCODEWEB_WIDGET    "EncodeWeb.dll"
+    IDS_UDLL_WIDGET         "UDLL.dll"
+    IDS_WINLOCKDLL_WIDGET   "WinLockDll.dll"
+    IDS_MYQDLL_VERSION      "1"
+    IDS_MYQ_VERSION         "1"
+    IDS_MYQDB_VERSION       "0"
+    IDS_ENCODEWEB_VERSION   "0"
+    IDS_UDLL_VERSION        "3.0.11.0"
+    IDS_WINLOCKDLL_VERSION  "1.0.0.1"
+END
+
+STRINGTABLE 
+BEGIN
+    IDS_MYQDLL_UPDATEVERSION "S9033_000002"
+END
+
+STRINGTABLE 
+BEGIN
+    IDS_WIDGETACTIVEEXE     "C:\\Program Files\\AnyMyQWidget\\MyQ.exe"
+    IDS_WIDGETCOOPER        "9033"
+    IDS_DRIVERFIND_SYS      "AnyV2310.sys"
+    IDS_WIDGETFIND_DLL      "AnyMyQWidget\\9033MyQDll.dll"
+    IDS_ANYQ_DEVICE         "USBICC (PreRelease Driver)"
+END
+
+#endif    // 한국어 resources
+/////////////////////////////////////////////////////////////////////////////
+
+
+
+#ifndef APSTUDIO_INVOKED
+/////////////////////////////////////////////////////////////////////////////
+//
+// Generated from the TEXTINCLUDE 3 resource.
+//
+#define _AFX_NO_SPLITTER_RESOURCES
+#define _AFX_NO_OLE_RESOURCES
+#define _AFX_NO_TRACKER_RESOURCES
+#define _AFX_NO_PROPERTY_RESOURCES
+
+#if !defined(AFX_RESOURCE_DLL) || defined(AFX_TARG_KOR)
+LANGUAGE 18, 1
+#pragma code_page(949)
+#include "res\Install.rc2"  // Microsoft Visual C++에서 편집되지 않은 리소스
+#include "afxres.rc"         // 표준 구성 요소
+#endif
+
+/////////////////////////////////////////////////////////////////////////////
+#endif    // not APSTUDIO_INVOKED
+
