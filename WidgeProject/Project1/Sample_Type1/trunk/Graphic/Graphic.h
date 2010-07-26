@@ -1,0 +1,11 @@
+
+#ifndef __GRAPHIC_H__
+#define __GRAPHIC_H__
+
+#if _MSC_VER > 1000
+#pragma once
+#endif // _MSC_VER > 1000
+
+#include "GdiConstruct.h"
+
+#endif //__GRAPHIC_H__

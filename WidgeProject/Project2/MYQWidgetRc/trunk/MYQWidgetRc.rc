@@ -1,0 +1,815 @@
+// Microsoft Visual C++ generated resource script.
+//
+#include "resource.h"
+
+#define APSTUDIO_READONLY_SYMBOLS
+/////////////////////////////////////////////////////////////////////////////
+//
+// Generated from the TEXTINCLUDE 2 resource.
+//
+#include "afxres.h"
+
+/////////////////////////////////////////////////////////////////////////////
+#undef APSTUDIO_READONLY_SYMBOLS
+
+/////////////////////////////////////////////////////////////////////////////
+// 한국어 resources
+
+#if !defined(AFX_RESOURCE_DLL) || defined(AFX_TARG_KOR)
+#ifdef _WIN32
+LANGUAGE LANG_KOREAN, SUBLANG_DEFAULT
+#pragma code_page(949)
+#endif //_WIN32
+
+#ifdef APSTUDIO_INVOKED
+/////////////////////////////////////////////////////////////////////////////
+//
+// TEXTINCLUDE
+//
+
+1 TEXTINCLUDE 
+BEGIN
+    "resource.h\0"
+END
+
+2 TEXTINCLUDE 
+BEGIN
+    "#include ""afxres.h""\r\n"
+    "\0"
+END
+
+3 TEXTINCLUDE 
+BEGIN
+    "\r\n"
+    "\0"
+END
+
+#endif    // APSTUDIO_INVOKED
+
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// Dialog
+//
+
+IDD_DIALOG1 DIALOGEX 0, 0, 186, 90
+STYLE DS_SETFONT | DS_MODALFRAME | DS_FIXEDSYS | WS_POPUP | WS_CAPTION | 
+    WS_SYSMENU
+CAPTION "Dialog"
+FONT 8, "MS Shell Dlg", 400, 0, 0x1
+BEGIN
+    DEFPUSHBUTTON   "확인",IDOK,129,7,50,14
+    PUSHBUTTON      "취소",IDCANCEL,129,24,50,14
+END
+
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// DESIGNINFO
+//
+
+#ifdef APSTUDIO_INVOKED
+GUIDELINES DESIGNINFO 
+BEGIN
+    IDD_DIALOG1, DIALOG
+    BEGIN
+        LEFTMARGIN, 7
+        RIGHTMARGIN, 179
+        TOPMARGIN, 7
+        BOTTOMMARGIN, 83
+    END
+END
+#endif    // APSTUDIO_INVOKED
+
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// Cursor
+//
+
+IDC_HANDCURSOR          CURSOR                  "res\\hand.cur"
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// BUTTONSKIN
+//
+
+IDR_BUTTONSKIN01        BUTTONSKIN              "res\\ButtonSkin\\1.png"
+IDR_BUTTONSKIN02        BUTTONSKIN              "res\\ButtonSkin\\2.png"
+IDR_BUTTONSKIN03        BUTTONSKIN              "res\\ButtonSkin\\3.png"
+IDR_BUTTONSKIN04        BUTTONSKIN              "res\\ButtonSkin\\4.png"
+IDR_BUTTONSKIN05        BUTTONSKIN              "res\\ButtonSkin\\5.png"
+IDR_BUTTONSKIN06        BUTTONSKIN              "res\\ButtonSkin\\6.png"
+IDR_BUTTONSKIN07        BUTTONSKIN              "res\\ButtonSkin\\7.png"
+IDR_BUTTONSKIN08        BUTTONSKIN              "res\\ButtonSkin\\8.png"
+IDR_BUTTONSKIN09        BUTTONSKIN              "res\\ButtonSkin\\9.png"
+IDR_BUTTONSKIN10        BUTTONSKIN              "res\\ButtonSkin\\10.png"
+IDR_BUTTONSKIN11        BUTTONSKIN              "res\\ButtonSkin\\11.png"
+IDR_BUTTONSKIN12        BUTTONSKIN              "res\\ButtonSkin\\12.png"
+IDR_BUTTONSKIN13        BUTTONSKIN              "res\\ButtonSkin\\13.png"
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// BUTTONMASK
+//
+
+IDR_BUTTONMASK01        BUTTONMASK              "res\\ButtonMask\\1.png"
+IDR_BUTTONMASK02        BUTTONMASK              "res\\ButtonMask\\2.png"
+IDR_BUTTONMASK03        BUTTONMASK              "res\\ButtonMask\\3.png"
+IDR_BUTTONMASK04        BUTTONMASK              "res\\ButtonMask\\4.png"
+IDR_BUTTONMASK05        BUTTONMASK              "res\\ButtonMask\\5.png"
+IDR_BUTTONMASK06        BUTTONMASK              "res\\ButtonMask\\6.png"
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// ANIDLGMASKAA
+//
+
+IDR_ANIDLGMASKAA01      ANIDLGMASKAA            "res\\AniDlgMaskAA\\1.png"
+IDR_ANIDLGMASKAA02      ANIDLGMASKAA            "res\\AniDlgMaskAA\\2.png"
+IDR_ANIDLGMASKAA03      ANIDLGMASKAA            "res\\AniDlgMaskAA\\3.png"
+IDR_ANIDLGMASKAA04      ANIDLGMASKAA            "res\\AniDlgMaskAA\\4.png"
+IDR_ANIDLGMASKAA05      ANIDLGMASKAA            "res\\AniDlgMaskAA\\5.png"
+IDR_ANIDLGMASKAA06      ANIDLGMASKAA            "res\\AniDlgMaskAA\\6.png"
+IDR_ANIDLGMASKAA07      ANIDLGMASKAA            "res\\AniDlgMaskAA\\7.png"
+IDR_ANIDLGMASKAA08      ANIDLGMASKAA            "res\\AniDlgMaskAA\\8.png"
+IDR_ANIDLGMASKAA09      ANIDLGMASKAA            "res\\AniDlgMaskAA\\9.png"
+IDR_ANIDLGMASKAA10      ANIDLGMASKAA            "res\\AniDlgMaskAA\\10.png"
+IDR_ANIDLGMASKAA11      ANIDLGMASKAA            "res\\AniDlgMaskAA\\11.png"
+IDR_ANIDLGMASKAA12      ANIDLGMASKAA            "res\\AniDlgMaskAA\\12.png"
+IDR_ANIDLGMASKAA13      ANIDLGMASKAA            "res\\AniDlgMaskAA\\13.png"
+IDR_ANIDLGMASKAA14      ANIDLGMASKAA            "res\\AniDlgMaskAA\\14.png"
+IDR_ANIDLGMASKAA15      ANIDLGMASKAA            "res\\AniDlgMaskAA\\15.png"
+IDR_ANIDLGMASKAA16      ANIDLGMASKAA            "res\\AniDlgMaskAA\\16.png"
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// GNDLGMASKAA
+//
+
+IDR_GNDLGMASKAA01       GNDLGMASKAA             "res\\GnDlgMaskAA\\1.png"
+IDR_GNDLGMASKAA02       GNDLGMASKAA             "res\\GnDlgMaskAA\\2.png"
+IDR_GNDLGMASKAA03       GNDLGMASKAA             "res\\GnDlgMaskAA\\3.png"
+IDR_GNDLGMASKAA04       GNDLGMASKAA             "res\\GnDlgMaskAA\\4.png"
+IDR_GNDLGMASKAA05       GNDLGMASKAA             "res\\GnDlgMaskAA\\5.png"
+IDR_GNDLGMASKAA06       GNDLGMASKAA             "res\\GnDlgMaskAA\\6.png"
+IDR_GNDLGMASKAA07       GNDLGMASKAA             "res\\GnDlgMaskAA\\7.png"
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// GNDLGMASKAB
+//
+
+IDR_GNDLGMASKAB01       GNDLGMASKAB             "res\\GnDlgMaskAB\\1.png"
+IDR_GNDLGMASKAB02       GNDLGMASKAB             "res\\GnDlgMaskAB\\2.png"
+IDR_GNDLGMASKAB03       GNDLGMASKAB             "res\\GnDlgMaskAB\\3.png"
+IDR_GNDLGMASKAB04       GNDLGMASKAB             "res\\GnDlgMaskAB\\4.png"
+IDR_GNDLGMASKAB05       GNDLGMASKAB             "res\\GnDlgMaskAB\\5.png"
+IDR_GNDLGMASKAB06       GNDLGMASKAB             "res\\GnDlgMaskAB\\6.png"
+IDR_GNDLGMASKAB07       GNDLGMASKAB             "res\\GnDlgMaskAB\\7.png"
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// GNDLGMASKAC
+//
+
+IDR_GNDLGMASKAC01       GNDLGMASKAC             "res\\GnDlgMaskAC\\1.png"
+IDR_GNDLGMASKAC02       GNDLGMASKAC             "res\\GnDlgMaskAC\\2.png"
+IDR_GNDLGMASKAC03       GNDLGMASKAC             "res\\GnDlgMaskAC\\3.png"
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// ANIDLGMASKAB
+//
+
+IDR_ANIDLGMASKAB01      ANIDLGMASKAB            "res\\AniDlgMaskAB\\1.png"
+IDR_ANIDLGMASKAB02      ANIDLGMASKAB            "res\\AniDlgMaskAB\\2.png"
+IDR_ANIDLGMASKAB03      ANIDLGMASKAB            "res\\AniDlgMaskAB\\3.png"
+IDR_ANIDLGMASKAB04      ANIDLGMASKAB            "res\\AniDlgMaskAB\\4.png"
+IDR_ANIDLGMASKAB05      ANIDLGMASKAB            "res\\AniDlgMaskAB\\5.png"
+IDR_ANIDLGMASKAB06      ANIDLGMASKAB            "res\\AniDlgMaskAB\\6.png"
+IDR_ANIDLGMASKAB07      ANIDLGMASKAB            "res\\AniDlgMaskAB\\7.png"
+IDR_ANIDLGMASKAB08      ANIDLGMASKAB            "res\\AniDlgMaskAB\\8.png"
+IDR_ANIDLGMASKAB09      ANIDLGMASKAB            "res\\AniDlgMaskAB\\9.png"
+IDR_ANIDLGMASKAB10      ANIDLGMASKAB            "res\\AniDlgMaskAB\\10.png"
+IDR_ANIDLGMASKAB11      ANIDLGMASKAB            "res\\AniDlgMaskAB\\11.png"
+IDR_ANIDLGMASKAB12      ANIDLGMASKAB            "res\\AniDlgMaskAB\\12.png"
+IDR_ANIDLGMASKAB13      ANIDLGMASKAB            "res\\AniDlgMaskAB\\13.png"
+IDR_ANIDLGMASKAB14      ANIDLGMASKAB            "res\\AniDlgMaskAB\\14.png"
+IDR_ANIDLGMASKAB15      ANIDLGMASKAB            "res\\AniDlgMaskAB\\15.png"
+IDR_ANIDLGMASKAB16      ANIDLGMASKAB            "res\\AniDlgMaskAB\\16.png"
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// ANIDLGMASKAC
+//
+
+IDR_ANIDLGMASKAC01      ANIDLGMASKAC            "res\\AniDlgMaskAC\\1.png"
+IDR_ANIDLGMASKAC02      ANIDLGMASKAC            "res\\AniDlgMaskAC\\2.png"
+IDR_ANIDLGMASKAC03      ANIDLGMASKAC            "res\\AniDlgMaskAC\\3.png"
+IDR_ANIDLGMASKAC04      ANIDLGMASKAC            "res\\AniDlgMaskAC\\4.png"
+IDR_ANIDLGMASKAC05      ANIDLGMASKAC            "res\\AniDlgMaskAC\\5.png"
+IDR_ANIDLGMASKAC06      ANIDLGMASKAC            "res\\AniDlgMaskAC\\6.png"
+IDR_ANIDLGMASKAC07      ANIDLGMASKAC            "res\\AniDlgMaskAC\\7.png"
+IDR_ANIDLGMASKAC08      ANIDLGMASKAC            "res\\AniDlgMaskAC\\8.png"
+IDR_ANIDLGMASKAC09      ANIDLGMASKAC            "res\\AniDlgMaskAC\\9.png"
+IDR_ANIDLGMASKAC10      ANIDLGMASKAC            "res\\AniDlgMaskAC\\10.png"
+IDR_ANIDLGMASKAC11      ANIDLGMASKAC            "res\\AniDlgMaskAC\\11.png"
+IDR_ANIDLGMASKAC12      ANIDLGMASKAC            "res\\AniDlgMaskAC\\12.png"
+IDR_ANIDLGMASKAC13      ANIDLGMASKAC            "res\\AniDlgMaskAC\\13.png"
+IDR_ANIDLGMASKAC14      ANIDLGMASKAC            "res\\AniDlgMaskAC\\14.png"
+IDR_ANIDLGMASKAC15      ANIDLGMASKAC            "res\\AniDlgMaskAC\\15.png"
+IDR_ANIDLGMASKAC16      ANIDLGMASKAC            "res\\AniDlgMaskAC\\16.png"
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// ANIDLGMASKAD
+//
+
+IDR_ANIDLGMASKAD01      ANIDLGMASKAD            "res\\AniDlgMaskAD\\1.png"
+IDR_ANIDLGMASKAD02      ANIDLGMASKAD            "res\\AniDlgMaskAD\\2.png"
+IDR_ANIDLGMASKAD03      ANIDLGMASKAD            "res\\AniDlgMaskAD\\3.png"
+IDR_ANIDLGMASKAD04      ANIDLGMASKAD            "res\\AniDlgMaskAD\\4.png"
+IDR_ANIDLGMASKAD05      ANIDLGMASKAD            "res\\AniDlgMaskAD\\5.png"
+IDR_ANIDLGMASKAD06      ANIDLGMASKAD            "res\\AniDlgMaskAD\\6.png"
+IDR_ANIDLGMASKAD07      ANIDLGMASKAD            "res\\AniDlgMaskAD\\7.png"
+IDR_ANIDLGMASKAD08      ANIDLGMASKAD            "res\\AniDlgMaskAD\\8.png"
+IDR_ANIDLGMASKAD09      ANIDLGMASKAD            "res\\AniDlgMaskAD\\9.png"
+IDR_ANIDLGMASKAD10      ANIDLGMASKAD            "res\\AniDlgMaskAD\\10.png"
+IDR_ANIDLGMASKAD11      ANIDLGMASKAD            "res\\AniDlgMaskAD\\11.png"
+IDR_ANIDLGMASKAD12      ANIDLGMASKAD            "res\\AniDlgMaskAD\\12.png"
+IDR_ANIDLGMASKAD13      ANIDLGMASKAD            "res\\AniDlgMaskAD\\13.png"
+IDR_ANIDLGMASKAD14      ANIDLGMASKAD            "res\\AniDlgMaskAD\\14.png"
+IDR_ANIDLGMASKAD15      ANIDLGMASKAD            "res\\AniDlgMaskAD\\15.png"
+IDR_ANIDLGMASKAD16      ANIDLGMASKAD            "res\\AniDlgMaskAD\\16.png"
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// ANIDLGMASKAE
+//
+
+IDR_ANIDLGMASKAE01      ANIDLGMASKAE            "res\\AniDlgMaskAE\\1.png"
+IDR_ANIDLGMASKAE02      ANIDLGMASKAE            "res\\AniDlgMaskAE\\2.png"
+IDR_ANIDLGMASKAE03      ANIDLGMASKAE            "res\\AniDlgMaskAE\\3.png"
+IDR_ANIDLGMASKAE04      ANIDLGMASKAE            "res\\AniDlgMaskAE\\4.png"
+IDR_ANIDLGMASKAE05      ANIDLGMASKAE            "res\\AniDlgMaskAE\\5.png"
+IDR_ANIDLGMASKAE06      ANIDLGMASKAE            "res\\AniDlgMaskAE\\6.png"
+IDR_ANIDLGMASKAE07      ANIDLGMASKAE            "res\\AniDlgMaskAE\\7.png"
+IDR_ANIDLGMASKAE08      ANIDLGMASKAE            "res\\AniDlgMaskAE\\8.png"
+IDR_ANIDLGMASKAE09      ANIDLGMASKAE            "res\\AniDlgMaskAE\\9.png"
+IDR_ANIDLGMASKAE10      ANIDLGMASKAE            "res\\AniDlgMaskAE\\10.png"
+IDR_ANIDLGMASKAE11      ANIDLGMASKAE            "res\\AniDlgMaskAE\\11.png"
+IDR_ANIDLGMASKAE12      ANIDLGMASKAE            "res\\AniDlgMaskAE\\12.png"
+IDR_ANIDLGMASKAE13      ANIDLGMASKAE            "res\\AniDlgMaskAE\\13.png"
+IDR_ANIDLGMASKAE14      ANIDLGMASKAE            "res\\AniDlgMaskAE\\14.png"
+IDR_ANIDLGMASKAE15      ANIDLGMASKAE            "res\\AniDlgMaskAE\\15.png"
+IDR_ANIDLGMASKAE16      ANIDLGMASKAE            "res\\AniDlgMaskAE\\16.png"
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// ANIDLGSKINAA
+//
+
+IDR_ANIDLGSKINAA01      ANIDLGSKINAA            "res\\AniDlgSkinAA\\1.png"
+IDR_ANIDLGSKINAA02      ANIDLGSKINAA            "res\\AniDlgSkinAA\\2.png"
+IDR_ANIDLGSKINAA03      ANIDLGSKINAA            "res\\AniDlgSkinAA\\3.png"
+IDR_ANIDLGSKINAA04      ANIDLGSKINAA            "res\\AniDlgSkinAA\\4.png"
+IDR_ANIDLGSKINAA05      ANIDLGSKINAA            "res\\AniDlgSkinAA\\5.png"
+IDR_ANIDLGSKINAA06      ANIDLGSKINAA            "res\\AniDlgSkinAA\\6.png"
+IDR_ANIDLGSKINAA07      ANIDLGSKINAA            "res\\AniDlgSkinAA\\7.png"
+IDR_ANIDLGSKINAA08      ANIDLGSKINAA            "res\\AniDlgSkinAA\\8.png"
+IDR_ANIDLGSKINAA09      ANIDLGSKINAA            "res\\AniDlgSkinAA\\9.png"
+IDR_ANIDLGSKINAA10      ANIDLGSKINAA            "res\\AniDlgSkinAA\\10.png"
+IDR_ANIDLGSKINAA11      ANIDLGSKINAA            "res\\AniDlgSkinAA\\11.png"
+IDR_ANIDLGSKINAA12      ANIDLGSKINAA            "res\\AniDlgSkinAA\\12.png"
+IDR_ANIDLGSKINAA13      ANIDLGSKINAA            "res\\AniDlgSkinAA\\13.png"
+IDR_ANIDLGSKINAA14      ANIDLGSKINAA            "res\\AniDlgSkinAA\\14.png"
+IDR_ANIDLGSKINAA15      ANIDLGSKINAA            "res\\AniDlgSkinAA\\15.png"
+IDR_ANIDLGSKINAA16      ANIDLGSKINAA            "res\\AniDlgSkinAA\\16.png"
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// GNDLGSKINAA
+//
+
+IDR_GNDLGSKINAA01       GNDLGSKINAA             "res\\GnDlgSkinAA\\1.png"
+IDR_GNDLGSKINAA02       GNDLGSKINAA             "res\\GnDlgSkinAA\\2.png"
+IDR_GNDLGSKINAA03       GNDLGSKINAA             "res\\GnDlgSkinAA\\3.png"
+IDR_GNDLGSKINAA04       GNDLGSKINAA             "res\\GnDlgSkinAA\\4.png"
+IDR_GNDLGSKINAA05       GNDLGSKINAA             "res\\GnDlgSkinAA\\5.png"
+IDR_GNDLGSKINAA06       GNDLGSKINAA             "res\\GnDlgSkinAA\\6.png"
+IDR_GNDLGSKINAA07       GNDLGSKINAA             "res\\GnDlgSkinAA\\7.png"
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// GNDLGSKINAB
+//
+
+IDR_GNDLGSKINAB01       GNDLGSKINAB             "res\\GnDlgSkinAB\\1.png"
+IDR_GNDLGSKINAB02       GNDLGSKINAB             "res\\GnDlgSkinAB\\2.png"
+IDR_GNDLGSKINAB03       GNDLGSKINAB             "res\\GnDlgSkinAB\\3.png"
+IDR_GNDLGSKINAB04       GNDLGSKINAB             "res\\GnDlgSkinAB\\4.png"
+IDR_GNDLGSKINAB05       GNDLGSKINAB             "res\\GnDlgSkinAB\\5.png"
+IDR_GNDLGSKINAB06       GNDLGSKINAB             "res\\GnDlgSkinAB\\6.png"
+IDR_GNDLGSKINAB07       GNDLGSKINAB             "res\\GnDlgSkinAB\\7.png"
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// GNDLGSKINAC
+//
+
+IDR_GNDLGSKINAC01       GNDLGSKINAC             "res\\GnDlgSkinAC\\1.png"
+IDR_GNDLGSKINAC02       GNDLGSKINAC             "res\\GnDlgSkinAC\\2.png"
+IDR_GNDLGSKINAC03       GNDLGSKINAC             "res\\GnDlgSkinAC\\3.png"
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// ANIDLGSKINAB
+//
+
+IDR_ANIDLGSKINAB01      ANIDLGSKINAB            "res\\AniDlgSkinAB\\1.png"
+IDR_ANIDLGSKINAB02      ANIDLGSKINAB            "res\\AniDlgSkinAB\\2.png"
+IDR_ANIDLGSKINAB03      ANIDLGSKINAB            "res\\AniDlgSkinAB\\3.png"
+IDR_ANIDLGSKINAB04      ANIDLGSKINAB            "res\\AniDlgSkinAB\\4.png"
+IDR_ANIDLGSKINAB05      ANIDLGSKINAB            "res\\AniDlgSkinAB\\5.png"
+IDR_ANIDLGSKINAB06      ANIDLGSKINAB            "res\\AniDlgSkinAB\\6.png"
+IDR_ANIDLGSKINAB07      ANIDLGSKINAB            "res\\AniDlgSkinAB\\7.png"
+IDR_ANIDLGSKINAB08      ANIDLGSKINAB            "res\\AniDlgSkinAB\\8.png"
+IDR_ANIDLGSKINAB09      ANIDLGSKINAB            "res\\AniDlgSkinAB\\9.png"
+IDR_ANIDLGSKINAB10      ANIDLGSKINAB            "res\\AniDlgSkinAB\\10.png"
+IDR_ANIDLGSKINAB11      ANIDLGSKINAB            "res\\AniDlgSkinAB\\11.png"
+IDR_ANIDLGSKINAB12      ANIDLGSKINAB            "res\\AniDlgSkinAB\\12.png"
+IDR_ANIDLGSKINAB13      ANIDLGSKINAB            "res\\AniDlgSkinAB\\13.png"
+IDR_ANIDLGSKINAB14      ANIDLGSKINAB            "res\\AniDlgSkinAB\\14.png"
+IDR_ANIDLGSKINAB15      ANIDLGSKINAB            "res\\AniDlgSkinAB\\15.png"
+IDR_ANIDLGSKINAB16      ANIDLGSKINAB            "res\\AniDlgSkinAB\\16.png"
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// ANIDLGSKINAC
+//
+
+IDR_ANIDLGSKINAC01      ANIDLGSKINAC            "res\\AniDlgSkinAC\\1.png"
+IDR_ANIDLGSKINAC02      ANIDLGSKINAC            "res\\AniDlgSkinAC\\2.png"
+IDR_ANIDLGSKINAC03      ANIDLGSKINAC            "res\\AniDlgSkinAC\\3.png"
+IDR_ANIDLGSKINAC04      ANIDLGSKINAC            "res\\AniDlgSkinAC\\4.png"
+IDR_ANIDLGSKINAC05      ANIDLGSKINAC            "res\\AniDlgSkinAC\\5.png"
+IDR_ANIDLGSKINAC06      ANIDLGSKINAC            "res\\AniDlgSkinAC\\6.png"
+IDR_ANIDLGSKINAC07      ANIDLGSKINAC            "res\\AniDlgSkinAC\\7.png"
+IDR_ANIDLGSKINAC08      ANIDLGSKINAC            "res\\AniDlgSkinAC\\8.png"
+IDR_ANIDLGSKINAC09      ANIDLGSKINAC            "res\\AniDlgSkinAC\\9.png"
+IDR_ANIDLGSKINAC10      ANIDLGSKINAC            "res\\AniDlgSkinAC\\10.png"
+IDR_ANIDLGSKINAC11      ANIDLGSKINAC            "res\\AniDlgSkinAC\\11.png"
+IDR_ANIDLGSKINAC12      ANIDLGSKINAC            "res\\AniDlgSkinAC\\12.png"
+IDR_ANIDLGSKINAC13      ANIDLGSKINAC            "res\\AniDlgSkinAC\\13.png"
+IDR_ANIDLGSKINAC14      ANIDLGSKINAC            "res\\AniDlgSkinAC\\14.png"
+IDR_ANIDLGSKINAC15      ANIDLGSKINAC            "res\\AniDlgSkinAC\\15.png"
+IDR_ANIDLGSKINAC16      ANIDLGSKINAC            "res\\AniDlgSkinAC\\16.png"
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// ANIDLGSKINAD
+//
+
+IDR_ANIDLGSKINAD01      ANIDLGSKINAD            "res\\AniDlgSkinAD\\1.png"
+IDR_ANIDLGSKINAD02      ANIDLGSKINAD            "res\\AniDlgSkinAD\\2.png"
+IDR_ANIDLGSKINAD03      ANIDLGSKINAD            "res\\AniDlgSkinAD\\3.png"
+IDR_ANIDLGSKINAD04      ANIDLGSKINAD            "res\\AniDlgSkinAD\\4.png"
+IDR_ANIDLGSKINAD05      ANIDLGSKINAD            "res\\AniDlgSkinAD\\5.png"
+IDR_ANIDLGSKINAD06      ANIDLGSKINAD            "res\\AniDlgSkinAD\\6.png"
+IDR_ANIDLGSKINAD07      ANIDLGSKINAD            "res\\AniDlgSkinAD\\7.png"
+IDR_ANIDLGSKINAD08      ANIDLGSKINAD            "res\\AniDlgSkinAD\\8.png"
+IDR_ANIDLGSKINAD09      ANIDLGSKINAD            "res\\AniDlgSkinAD\\9.png"
+IDR_ANIDLGSKINAD10      ANIDLGSKINAD            "res\\AniDlgSkinAD\\10.png"
+IDR_ANIDLGSKINAD11      ANIDLGSKINAD            "res\\AniDlgSkinAD\\11.png"
+IDR_ANIDLGSKINAD12      ANIDLGSKINAD            "res\\AniDlgSkinAD\\12.png"
+IDR_ANIDLGSKINAD13      ANIDLGSKINAD            "res\\AniDlgSkinAD\\13.png"
+IDR_ANIDLGSKINAD14      ANIDLGSKINAD            "res\\AniDlgSkinAD\\14.png"
+IDR_ANIDLGSKINAD15      ANIDLGSKINAD            "res\\AniDlgSkinAD\\15.png"
+IDR_ANIDLGSKINAD16      ANIDLGSKINAD            "res\\AniDlgSkinAD\\16.png"
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// ANIDLGSKINAE
+//
+
+IDR_ANIDLGSKINAE01      ANIDLGSKINAE            "res\\AniDlgSkinAE\\1.png"
+IDR_ANIDLGSKINAE02      ANIDLGSKINAE            "res\\AniDlgSkinAE\\2.png"
+IDR_ANIDLGSKINAE03      ANIDLGSKINAE            "res\\AniDlgSkinAE\\3.png"
+IDR_ANIDLGSKINAE04      ANIDLGSKINAE            "res\\AniDlgSkinAE\\4.png"
+IDR_ANIDLGSKINAE05      ANIDLGSKINAE            "res\\AniDlgSkinAE\\5.png"
+IDR_ANIDLGSKINAE06      ANIDLGSKINAE            "res\\AniDlgSkinAE\\6.png"
+IDR_ANIDLGSKINAE07      ANIDLGSKINAE            "res\\AniDlgSkinAE\\7.png"
+IDR_ANIDLGSKINAE08      ANIDLGSKINAE            "res\\AniDlgSkinAE\\8.png"
+IDR_ANIDLGSKINAE09      ANIDLGSKINAE            "res\\AniDlgSkinAE\\9.png"
+IDR_ANIDLGSKINAE10      ANIDLGSKINAE            "res\\AniDlgSkinAE\\10.png"
+IDR_ANIDLGSKINAE11      ANIDLGSKINAE            "res\\AniDlgSkinAE\\11.png"
+IDR_ANIDLGSKINAE12      ANIDLGSKINAE            "res\\AniDlgSkinAE\\12.png"
+IDR_ANIDLGSKINAE13      ANIDLGSKINAE            "res\\AniDlgSkinAE\\13.png"
+IDR_ANIDLGSKINAE14      ANIDLGSKINAE            "res\\AniDlgSkinAE\\14.png"
+IDR_ANIDLGSKINAE15      ANIDLGSKINAE            "res\\AniDlgSkinAE\\15.png"
+IDR_ANIDLGSKINAE16      ANIDLGSKINAE            "res\\AniDlgSkinAE\\16.png"
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// WATCHDLGMASKAA
+//
+
+IDR_WATCHDLGMASKAA01    WATCHDLGMASKAA          "res\\WatchDlgMaskAA\\1.png"
+IDR_WATCHDLGMASKAA02    WATCHDLGMASKAA          "res\\WatchDlgMaskAA\\2.png"
+IDR_WATCHDLGMASKAA03    WATCHDLGMASKAA          "res\\WatchDlgMaskAA\\3.png"
+IDR_WATCHDLGMASKAA04    WATCHDLGMASKAA          "res\\WatchDlgMaskAA\\4.png"
+IDR_WATCHDLGMASKAA05    WATCHDLGMASKAA          "res\\WatchDlgMaskAA\\5.png"
+IDR_WATCHDLGMASKAA06    WATCHDLGMASKAA          "res\\WatchDlgMaskAA\\6.png"
+IDR_WATCHDLGMASKAA07    WATCHDLGMASKAA          "res\\WatchDlgMaskAA\\7.png"
+IDR_WATCHDLGMASKAA08    WATCHDLGMASKAA          "res\\WatchDlgMaskAA\\8.png"
+IDR_WATCHDLGMASKAA09    WATCHDLGMASKAA          "res\\WatchDlgMaskAA\\9.png"
+IDR_WATCHDLGMASKAA10    WATCHDLGMASKAA          "res\\WatchDlgMaskAA\\10.png"
+IDR_WATCHDLGMASKAA11    WATCHDLGMASKAA          "res\\WatchDlgMaskAA\\11.png"
+IDR_WATCHDLGMASKAA12    WATCHDLGMASKAA          "res\\WatchDlgMaskAA\\12.png"
+IDR_WATCHDLGMASKAA13    WATCHDLGMASKAA          "res\\WatchDlgMaskAA\\13.png"
+IDR_WATCHDLGMASKAA14    WATCHDLGMASKAA          "res\\WatchDlgMaskAA\\14.png"
+IDR_WATCHDLGMASKAA15    WATCHDLGMASKAA          "res\\WatchDlgMaskAA\\15.png"
+IDR_WATCHDLGMASKAA16    WATCHDLGMASKAA          "res\\WatchDlgMaskAA\\16.png"
+IDR_WATCHDLGMASKAA17    WATCHDLGMASKAA          "res\\WatchDlgMaskAA\\17.png"
+IDR_WATCHDLGMASKAA18    WATCHDLGMASKAA          "res\\WatchDlgMaskAA\\18.png"
+IDR_WATCHDLGMASKAA19    WATCHDLGMASKAA          "res\\WatchDlgMaskAA\\19.png"
+IDR_WATCHDLGMASKAA20    WATCHDLGMASKAA          "res\\WatchDlgMaskAA\\20.png"
+IDR_WATCHDLGMASKAA21    WATCHDLGMASKAA          "res\\WatchDlgMaskAA\\21.png"
+IDR_WATCHDLGMASKAA22    WATCHDLGMASKAA          "res\\WatchDlgMaskAA\\22.png"
+IDR_WATCHDLGMASKAA23    WATCHDLGMASKAA          "res\\WatchDlgMaskAA\\23.png"
+IDR_WATCHDLGMASKAA24    WATCHDLGMASKAA          "res\\WatchDlgMaskAA\\24.png"
+IDR_WATCHDLGMASKAA25    WATCHDLGMASKAA          "res\\WatchDlgMaskAA\\25.png"
+IDR_WATCHDLGMASKAA26    WATCHDLGMASKAA          "res\\WatchDlgMaskAA\\26.png"
+IDR_WATCHDLGMASKAA27    WATCHDLGMASKAA          "res\\WatchDlgMaskAA\\27.png"
+IDR_WATCHDLGMASKAA28    WATCHDLGMASKAA          "res\\WatchDlgMaskAA\\28.png"
+IDR_WATCHDLGMASKAA29    WATCHDLGMASKAA          "res\\WatchDlgMaskAA\\29.png"
+IDR_WATCHDLGMASKAA30    WATCHDLGMASKAA          "res\\WatchDlgMaskAA\\30.png"
+IDR_WATCHDLGMASKAA31    WATCHDLGMASKAA          "res\\WatchDlgMaskAA\\31.png"
+IDR_WATCHDLGMASKAA32    WATCHDLGMASKAA          "res\\WatchDlgMaskAA\\32.png"
+IDR_WATCHDLGMASKAA33    WATCHDLGMASKAA          "res\\WatchDlgMaskAA\\33.png"
+IDR_WATCHDLGMASKAA34    WATCHDLGMASKAA          "res\\WatchDlgMaskAA\\34.png"
+IDR_WATCHDLGMASKAA35    WATCHDLGMASKAA          "res\\WatchDlgMaskAA\\35.png"
+IDR_WATCHDLGMASKAA36    WATCHDLGMASKAA          "res\\WatchDlgMaskAA\\36.png"
+IDR_WATCHDLGMASKAA37    WATCHDLGMASKAA          "res\\WatchDlgMaskAA\\37.png"
+IDR_WATCHDLGMASKAA38    WATCHDLGMASKAA          "res\\WatchDlgMaskAA\\38.png"
+IDR_WATCHDLGMASKAA39    WATCHDLGMASKAA          "res\\WatchDlgMaskAA\\39.png"
+IDR_WATCHDLGMASKAA40    WATCHDLGMASKAA          "res\\WatchDlgMaskAA\\40.png"
+IDR_WATCHDLGMASKAA41    WATCHDLGMASKAA          "res\\WatchDlgMaskAA\\41.png"
+IDR_WATCHDLGMASKAA42    WATCHDLGMASKAA          "res\\WatchDlgMaskAA\\42.png"
+IDR_WATCHDLGMASKAA43    WATCHDLGMASKAA          "res\\WatchDlgMaskAA\\43.png"
+IDR_WATCHDLGMASKAA44    WATCHDLGMASKAA          "res\\WatchDlgMaskAA\\44.png"
+IDR_WATCHDLGMASKAA45    WATCHDLGMASKAA          "res\\WatchDlgMaskAA\\45.png"
+IDR_WATCHDLGMASKAA46    WATCHDLGMASKAA          "res\\WatchDlgMaskAA\\46.png"
+IDR_WATCHDLGMASKAA47    WATCHDLGMASKAA          "res\\WatchDlgMaskAA\\47.png"
+IDR_WATCHDLGMASKAA48    WATCHDLGMASKAA          "res\\WatchDlgMaskAA\\48.png"
+IDR_WATCHDLGMASKAA49    WATCHDLGMASKAA          "res\\WatchDlgMaskAA\\49.png"
+IDR_WATCHDLGMASKAA50    WATCHDLGMASKAA          "res\\WatchDlgMaskAA\\50.png"
+IDR_WATCHDLGMASKAA51    WATCHDLGMASKAA          "res\\WatchDlgMaskAA\\51.png"
+IDR_WATCHDLGMASKAA52    WATCHDLGMASKAA          "res\\WatchDlgMaskAA\\52.png"
+IDR_WATCHDLGMASKAA53    WATCHDLGMASKAA          "res\\WatchDlgMaskAA\\53.png"
+IDR_WATCHDLGMASKAA54    WATCHDLGMASKAA          "res\\WatchDlgMaskAA\\54.png"
+IDR_WATCHDLGMASKAA55    WATCHDLGMASKAA          "res\\WatchDlgMaskAA\\55.png"
+IDR_WATCHDLGMASKAA56    WATCHDLGMASKAA          "res\\WatchDlgMaskAA\\56.png"
+IDR_WATCHDLGMASKAA57    WATCHDLGMASKAA          "res\\WatchDlgMaskAA\\57.png"
+IDR_WATCHDLGMASKAA58    WATCHDLGMASKAA          "res\\WatchDlgMaskAA\\58.png"
+IDR_WATCHDLGMASKAA59    WATCHDLGMASKAA          "res\\WatchDlgMaskAA\\59.png"
+IDR_WATCHDLGMASKAA60    WATCHDLGMASKAA          "res\\WatchDlgMaskAA\\60.png"
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// WATCHDLGMASKAB
+//
+
+IDR_WATCHDLGMASKAB01    WATCHDLGMASKAB          "res\\WatchDlgMaskAB\\1.png"
+IDR_WATCHDLGMASKAB02    WATCHDLGMASKAB          "res\\WatchDlgMaskAB\\2.png"
+IDR_WATCHDLGMASKAB03    WATCHDLGMASKAB          "res\\WatchDlgMaskAB\\3.png"
+IDR_WATCHDLGMASKAB04    WATCHDLGMASKAB          "res\\WatchDlgMaskAB\\4.png"
+IDR_WATCHDLGMASKAB05    WATCHDLGMASKAB          "res\\WatchDlgMaskAB\\5.png"
+IDR_WATCHDLGMASKAB06    WATCHDLGMASKAB          "res\\WatchDlgMaskAB\\6.png"
+IDR_WATCHDLGMASKAB07    WATCHDLGMASKAB          "res\\WatchDlgMaskAB\\7.png"
+IDR_WATCHDLGMASKAB08    WATCHDLGMASKAB          "res\\WatchDlgMaskAB\\8.png"
+IDR_WATCHDLGMASKAB09    WATCHDLGMASKAB          "res\\WatchDlgMaskAB\\9.png"
+IDR_WATCHDLGMASKAB10    WATCHDLGMASKAB          "res\\WatchDlgMaskAB\\10.png"
+IDR_WATCHDLGMASKAB11    WATCHDLGMASKAB          "res\\WatchDlgMaskAB\\11.png"
+IDR_WATCHDLGMASKAB12    WATCHDLGMASKAB          "res\\WatchDlgMaskAB\\12.png"
+IDR_WATCHDLGMASKAB13    WATCHDLGMASKAB          "res\\WatchDlgMaskAB\\13.png"
+IDR_WATCHDLGMASKAB14    WATCHDLGMASKAB          "res\\WatchDlgMaskAB\\14.png"
+IDR_WATCHDLGMASKAB15    WATCHDLGMASKAB          "res\\WatchDlgMaskAB\\15.png"
+IDR_WATCHDLGMASKAB16    WATCHDLGMASKAB          "res\\WatchDlgMaskAB\\16.png"
+IDR_WATCHDLGMASKAB17    WATCHDLGMASKAB          "res\\WatchDlgMaskAB\\17.png"
+IDR_WATCHDLGMASKAB18    WATCHDLGMASKAB          "res\\WatchDlgMaskAB\\18.png"
+IDR_WATCHDLGMASKAB19    WATCHDLGMASKAB          "res\\WatchDlgMaskAB\\19.png"
+IDR_WATCHDLGMASKAB20    WATCHDLGMASKAB          "res\\WatchDlgMaskAB\\20.png"
+IDR_WATCHDLGMASKAB21    WATCHDLGMASKAB          "res\\WatchDlgMaskAB\\21.png"
+IDR_WATCHDLGMASKAB22    WATCHDLGMASKAB          "res\\WatchDlgMaskAB\\22.png"
+IDR_WATCHDLGMASKAB23    WATCHDLGMASKAB          "res\\WatchDlgMaskAB\\23.png"
+IDR_WATCHDLGMASKAB24    WATCHDLGMASKAB          "res\\WatchDlgMaskAB\\24.png"
+IDR_WATCHDLGMASKAB25    WATCHDLGMASKAB          "res\\WatchDlgMaskAB\\25.png"
+IDR_WATCHDLGMASKAB26    WATCHDLGMASKAB          "res\\WatchDlgMaskAB\\26.png"
+IDR_WATCHDLGMASKAB27    WATCHDLGMASKAB          "res\\WatchDlgMaskAB\\27.png"
+IDR_WATCHDLGMASKAB28    WATCHDLGMASKAB          "res\\WatchDlgMaskAB\\28.png"
+IDR_WATCHDLGMASKAB29    WATCHDLGMASKAB          "res\\WatchDlgMaskAB\\29.png"
+IDR_WATCHDLGMASKAB30    WATCHDLGMASKAB          "res\\WatchDlgMaskAB\\30.png"
+IDR_WATCHDLGMASKAB31    WATCHDLGMASKAB          "res\\WatchDlgMaskAB\\31.png"
+IDR_WATCHDLGMASKAB32    WATCHDLGMASKAB          "res\\WatchDlgMaskAB\\32.png"
+IDR_WATCHDLGMASKAB33    WATCHDLGMASKAB          "res\\WatchDlgMaskAB\\33.png"
+IDR_WATCHDLGMASKAB34    WATCHDLGMASKAB          "res\\WatchDlgMaskAB\\34.png"
+IDR_WATCHDLGMASKAB35    WATCHDLGMASKAB          "res\\WatchDlgMaskAB\\35.png"
+IDR_WATCHDLGMASKAB36    WATCHDLGMASKAB          "res\\WatchDlgMaskAB\\36.png"
+IDR_WATCHDLGMASKAB37    WATCHDLGMASKAB          "res\\WatchDlgMaskAB\\37.png"
+IDR_WATCHDLGMASKAB38    WATCHDLGMASKAB          "res\\WatchDlgMaskAB\\38.png"
+IDR_WATCHDLGMASKAB39    WATCHDLGMASKAB          "res\\WatchDlgMaskAB\\39.png"
+IDR_WATCHDLGMASKAB40    WATCHDLGMASKAB          "res\\WatchDlgMaskAB\\40.png"
+IDR_WATCHDLGMASKAB41    WATCHDLGMASKAB          "res\\WatchDlgMaskAB\\41.png"
+IDR_WATCHDLGMASKAB42    WATCHDLGMASKAB          "res\\WatchDlgMaskAB\\42.png"
+IDR_WATCHDLGMASKAB43    WATCHDLGMASKAB          "res\\WatchDlgMaskAB\\43.png"
+IDR_WATCHDLGMASKAB44    WATCHDLGMASKAB          "res\\WatchDlgMaskAB\\44.png"
+IDR_WATCHDLGMASKAB45    WATCHDLGMASKAB          "res\\WatchDlgMaskAB\\45.png"
+IDR_WATCHDLGMASKAB46    WATCHDLGMASKAB          "res\\WatchDlgMaskAB\\46.png"
+IDR_WATCHDLGMASKAB47    WATCHDLGMASKAB          "res\\WatchDlgMaskAB\\47.png"
+IDR_WATCHDLGMASKAB48    WATCHDLGMASKAB          "res\\WatchDlgMaskAB\\48.png"
+IDR_WATCHDLGMASKAB49    WATCHDLGMASKAB          "res\\WatchDlgMaskAB\\49.png"
+IDR_WATCHDLGMASKAB50    WATCHDLGMASKAB          "res\\WatchDlgMaskAB\\50.png"
+IDR_WATCHDLGMASKAB51    WATCHDLGMASKAB          "res\\WatchDlgMaskAB\\51.png"
+IDR_WATCHDLGMASKAB52    WATCHDLGMASKAB          "res\\WatchDlgMaskAB\\52.png"
+IDR_WATCHDLGMASKAB53    WATCHDLGMASKAB          "res\\WatchDlgMaskAB\\53.png"
+IDR_WATCHDLGMASKAB54    WATCHDLGMASKAB          "res\\WatchDlgMaskAB\\54.png"
+IDR_WATCHDLGMASKAB55    WATCHDLGMASKAB          "res\\WatchDlgMaskAB\\55.png"
+IDR_WATCHDLGMASKAB56    WATCHDLGMASKAB          "res\\WatchDlgMaskAB\\56.png"
+IDR_WATCHDLGMASKAB57    WATCHDLGMASKAB          "res\\WatchDlgMaskAB\\57.png"
+IDR_WATCHDLGMASKAB58    WATCHDLGMASKAB          "res\\WatchDlgMaskAB\\58.png"
+IDR_WATCHDLGMASKAB59    WATCHDLGMASKAB          "res\\WatchDlgMaskAB\\59.png"
+IDR_WATCHDLGMASKAB60    WATCHDLGMASKAB          "res\\WatchDlgMaskAB\\60.png"
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// WATCHDLGMASKAC
+//
+
+IDR_WATCHDLGMASKAC01    WATCHDLGMASKAC          "res\\WatchDlgMaskAC\\1.png"
+IDR_WATCHDLGMASKAC02    WATCHDLGMASKAC          "res\\WatchDlgMaskAC\\2.png"
+IDR_WATCHDLGMASKAC03    WATCHDLGMASKAC          "res\\WatchDlgMaskAC\\3.png"
+IDR_WATCHDLGMASKAC04    WATCHDLGMASKAC          "res\\WatchDlgMaskAC\\4.png"
+IDR_WATCHDLGMASKAC05    WATCHDLGMASKAC          "res\\WatchDlgMaskAC\\5.png"
+IDR_WATCHDLGMASKAC06    WATCHDLGMASKAC          "res\\WatchDlgMaskAC\\6.png"
+IDR_WATCHDLGMASKAC07    WATCHDLGMASKAC          "res\\WatchDlgMaskAC\\7.png"
+IDR_WATCHDLGMASKAC08    WATCHDLGMASKAC          "res\\WatchDlgMaskAC\\8.png"
+IDR_WATCHDLGMASKAC09    WATCHDLGMASKAC          "res\\WatchDlgMaskAC\\9.png"
+IDR_WATCHDLGMASKAC10    WATCHDLGMASKAC          "res\\WatchDlgMaskAC\\10.png"
+IDR_WATCHDLGMASKAC11    WATCHDLGMASKAC          "res\\WatchDlgMaskAC\\11.png"
+IDR_WATCHDLGMASKAC12    WATCHDLGMASKAC          "res\\WatchDlgMaskAC\\12.png"
+IDR_WATCHDLGMASKAC13    WATCHDLGMASKAC          "res\\WatchDlgMaskAC\\13.png"
+IDR_WATCHDLGMASKAC14    WATCHDLGMASKAC          "res\\WatchDlgMaskAC\\14.png"
+IDR_WATCHDLGMASKAC15    WATCHDLGMASKAC          "res\\WatchDlgMaskAC\\15.png"
+IDR_WATCHDLGMASKAC16    WATCHDLGMASKAC          "res\\WatchDlgMaskAC\\16.png"
+IDR_WATCHDLGMASKAC17    WATCHDLGMASKAC          "res\\WatchDlgMaskAC\\17.png"
+IDR_WATCHDLGMASKAC18    WATCHDLGMASKAC          "res\\WatchDlgMaskAC\\18.png"
+IDR_WATCHDLGMASKAC19    WATCHDLGMASKAC          "res\\WatchDlgMaskAC\\19.png"
+IDR_WATCHDLGMASKAC20    WATCHDLGMASKAC          "res\\WatchDlgMaskAC\\20.png"
+IDR_WATCHDLGMASKAC21    WATCHDLGMASKAC          "res\\WatchDlgMaskAC\\21.png"
+IDR_WATCHDLGMASKAC22    WATCHDLGMASKAC          "res\\WatchDlgMaskAC\\22.png"
+IDR_WATCHDLGMASKAC23    WATCHDLGMASKAC          "res\\WatchDlgMaskAC\\23.png"
+IDR_WATCHDLGMASKAC24    WATCHDLGMASKAC          "res\\WatchDlgMaskAC\\24.png"
+IDR_WATCHDLGMASKAC25    WATCHDLGMASKAC          "res\\WatchDlgMaskAC\\25.png"
+IDR_WATCHDLGMASKAC26    WATCHDLGMASKAC          "res\\WatchDlgMaskAC\\26.png"
+IDR_WATCHDLGMASKAC27    WATCHDLGMASKAC          "res\\WatchDlgMaskAC\\27.png"
+IDR_WATCHDLGMASKAC28    WATCHDLGMASKAC          "res\\WatchDlgMaskAC\\28.png"
+IDR_WATCHDLGMASKAC29    WATCHDLGMASKAC          "res\\WatchDlgMaskAC\\29.png"
+IDR_WATCHDLGMASKAC30    WATCHDLGMASKAC          "res\\WatchDlgMaskAC\\30.png"
+IDR_WATCHDLGMASKAC31    WATCHDLGMASKAC          "res\\WatchDlgMaskAC\\31.png"
+IDR_WATCHDLGMASKAC32    WATCHDLGMASKAC          "res\\WatchDlgMaskAC\\32.png"
+IDR_WATCHDLGMASKAC33    WATCHDLGMASKAC          "res\\WatchDlgMaskAC\\33.png"
+IDR_WATCHDLGMASKAC34    WATCHDLGMASKAC          "res\\WatchDlgMaskAC\\34.png"
+IDR_WATCHDLGMASKAC35    WATCHDLGMASKAC          "res\\WatchDlgMaskAC\\35.png"
+IDR_WATCHDLGMASKAC36    WATCHDLGMASKAC          "res\\WatchDlgMaskAC\\36.png"
+IDR_WATCHDLGMASKAC37    WATCHDLGMASKAC          "res\\WatchDlgMaskAC\\37.png"
+IDR_WATCHDLGMASKAC38    WATCHDLGMASKAC          "res\\WatchDlgMaskAC\\38.png"
+IDR_WATCHDLGMASKAC39    WATCHDLGMASKAC          "res\\WatchDlgMaskAC\\39.png"
+IDR_WATCHDLGMASKAC40    WATCHDLGMASKAC          "res\\WatchDlgMaskAC\\40.png"
+IDR_WATCHDLGMASKAC41    WATCHDLGMASKAC          "res\\WatchDlgMaskAC\\41.png"
+IDR_WATCHDLGMASKAC42    WATCHDLGMASKAC          "res\\WatchDlgMaskAC\\42.png"
+IDR_WATCHDLGMASKAC43    WATCHDLGMASKAC          "res\\WatchDlgMaskAC\\43.png"
+IDR_WATCHDLGMASKAC44    WATCHDLGMASKAC          "res\\WatchDlgMaskAC\\44.png"
+IDR_WATCHDLGMASKAC45    WATCHDLGMASKAC          "res\\WatchDlgMaskAC\\45.png"
+IDR_WATCHDLGMASKAC46    WATCHDLGMASKAC          "res\\WatchDlgMaskAC\\46.png"
+IDR_WATCHDLGMASKAC47    WATCHDLGMASKAC          "res\\WatchDlgMaskAC\\47.png"
+IDR_WATCHDLGMASKAC48    WATCHDLGMASKAC          "res\\WatchDlgMaskAC\\48.png"
+IDR_WATCHDLGMASKAC49    WATCHDLGMASKAC          "res\\WatchDlgMaskAC\\49.png"
+IDR_WATCHDLGMASKAC50    WATCHDLGMASKAC          "res\\WatchDlgMaskAC\\50.png"
+IDR_WATCHDLGMASKAC51    WATCHDLGMASKAC          "res\\WatchDlgMaskAC\\51.png"
+IDR_WATCHDLGMASKAC52    WATCHDLGMASKAC          "res\\WatchDlgMaskAC\\52.png"
+IDR_WATCHDLGMASKAC53    WATCHDLGMASKAC          "res\\WatchDlgMaskAC\\53.png"
+IDR_WATCHDLGMASKAC54    WATCHDLGMASKAC          "res\\WatchDlgMaskAC\\54.png"
+IDR_WATCHDLGMASKAC55    WATCHDLGMASKAC          "res\\WatchDlgMaskAC\\55.png"
+IDR_WATCHDLGMASKAC56    WATCHDLGMASKAC          "res\\WatchDlgMaskAC\\56.png"
+IDR_WATCHDLGMASKAC57    WATCHDLGMASKAC          "res\\WatchDlgMaskAC\\57.png"
+IDR_WATCHDLGMASKAC58    WATCHDLGMASKAC          "res\\WatchDlgMaskAC\\58.png"
+IDR_WATCHDLGMASKAC59    WATCHDLGMASKAC          "res\\WatchDlgMaskAC\\59.png"
+IDR_WATCHDLGMASKAC60    WATCHDLGMASKAC          "res\\WatchDlgMaskAC\\60.png"
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// WATCHDLGSKINAA
+//
+
+IDR_WATCHDLGSKINAA01    WATCHDLGSKINAA          "res\\WatchDlgSkinAA\\1.png"
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// String Table
+//
+
+STRINGTABLE 
+BEGIN
+    IDS_BUTTONSKIN          "13,BUTTONSKIN,1001,1013"
+    IDS_BUTTONMASK          "6,BUTTONMASK,2001,2006"
+END
+
+STRINGTABLE 
+BEGIN
+    IDS_TOOLTIPTEXT         "1,4001,4001"
+    IDS_TOOLTIPTEXT_1       "메인메뉴"
+    IDS_TOOLTIPTEXT_2       "서브메뉴 버튼"
+    IDS_TOOLTIPTEXT_3       "더블클릭하면 연결됩니다"
+END
+
+STRINGTABLE 
+BEGIN
+    IDS_ANIDLGSKIN          "5,3201,3205"
+    IDS_ANIDLGMASK          "5,3301,3305"
+    IDS_GNDLGSKIN           "3,3241,3243"
+END
+
+STRINGTABLE 
+BEGIN
+    IDS_ANIDLGSKINAA        "16,ANIDLGSKINAA,1101,1116"
+    IDS_ANIDLGSKINAB        "16,ANIDLGSKINAB,1201,1216"
+    IDS_ANIDLGSKINAC        "16,ANIDLGSKINAC,1301,1316"
+    IDS_ANIDLGSKINAD        "16,ANIDLGSKINAD,1401,1416"
+    IDS_ANIDLGSKINAE        "16,ANIDLGSKINAE,1501,1516"
+    IDS_WATCHSKINAA         "1,WATCHDLGSKINAA,1801,1801"
+END
+
+STRINGTABLE 
+BEGIN
+    IDS_ANIDLGMASKAA        "16,ANIDLGMASKAA,2101,2116"
+    IDS_ANIDLGMASKAB        "16,ANIDLGMASKAB,2201,2216"
+    IDS_ANIDLGMASKAC        "16,ANIDLGMASKAC,2301,2316"
+    IDS_ANIDLGMASKAD        "16,ANIDLGMASKAD,2401,2416"
+    IDS_ANIDLGMASKAE        "16,ANIDLGMASKAE,2501,2516"
+    IDS_WATCHMASKAA         "60,WATCHDLGMASKAA,2801,2860"
+END
+
+STRINGTABLE 
+BEGIN
+    IDS_GNDLGMASK           "3,3341,3343"
+    IDS_WATCHSKIN           "1,3211,3211"
+    IDS_WATCHMASK           "2,3311,3313"
+END
+
+STRINGTABLE 
+BEGIN
+    IDS_GNDLGSKINAA         "7,GNDLGSKINAA,1121,1127"
+    IDS_GNDLGSKINAB         "7,GNDLGSKINAB,1131,1137"
+    IDS_GNDLGSKINAC         "3,GNDLGSKINAC,1171,1173"
+END
+
+STRINGTABLE 
+BEGIN
+    IDS_GNDLGMASKAA         "7,GNDLGMASKAA,2121,2127"
+    IDS_GNDLGMASKAB         "7,GNDLGMASKAB,2131,2137"
+    IDS_GNDLGMASKAC         "3,GNDLGMASKAC,2171,2173"
+END
+
+STRINGTABLE 
+BEGIN
+    IDS_DLGSETTING_MAINMENU "1,16,200,5001,5005"
+    IDS_DLGSETTING_1        "5021,3301,3201,0,30,151,4001"
+    IDS_DLGSETTING_2        "5022,3302,3202,25,30,151,4001"
+    IDS_DLGSETTING_3        "5023,3303,3203,50,30,151,4001"
+    IDS_DLGSETTING_4        "5024,3304,3204,75,30,151,4001"
+    IDS_DLGSETTING_5        "5025,3305,3205,100,30,151,4001"
+END
+
+STRINGTABLE 
+BEGIN
+    IDS_DLGSETTING_SUBMENUBUTTON "1,0,0,5101,5101"
+    IDS_DLGSETTINGSUBBUTAA_1 "3342,3242,30,151,5129,5132,5141"
+END
+
+STRINGTABLE 
+BEGIN
+    IDS_DLGSETTING_SUBMENULISTBOX "1,0,0,5201,5201"
+    IDS_DLGSETTINGSUBLISTAA_1 "3341,3241,30,151,5221,5224,5225"
+END
+
+STRINGTABLE 
+BEGIN
+    IDS_SUBMENUBUTTONAA_1   "1002,2002,0,151,4002,30,50,1001"
+    IDS_SUBMENUBUTTONAA_2   "1002,2002,0,151,4002,30,100,1002"
+    IDS_SUBMENUBUTTONAA_3   "1002,2002,0,151,4002,30,150,1003"
+    IDS_SUBMENUBUTTONAA_4   "1002,2002,0,151,4002,30,200,1004"
+    IDS_SUBMENUBUTTONAA_5   "1002,2002,0,151,4002,30,250,1005"
+    IDS_SUBMENUBUTTONAA_6   "1002,2002,0,151,4002,30,300,1006"
+    IDS_SUBMENUBUTTONAA_7   "1002,2002,0,151,4002,30,350,1007"
+    IDS_SUBMENUBUTTONAA_8   "1002,2002,0,151,4002,30,400,1008"
+    IDS_SUBMENUBUTTONAA_9   "1002,2002,4101,151,4002,-10,5,1011"
+    IDS_SUBMENUBUTTONAA_10  "1002,2002,4102,151,4002,70,5,1012"
+    IDS_SUBMENUBUTTONAA_11  "1002,2002,4104,151,4002,-10,30,1014"
+    IDS_SUBMENUBUTTONAA_12  "1002,2002,4105,151,4002,70,30,1015"
+END
+
+STRINGTABLE 
+BEGIN
+    IDS_SUBMENULISTAA_1     "1002,2002,4101,151,4002,10,20,1011"
+    IDS_SUBMENULISTAA_2     "1002,2002,4102,151,4002,10,50,1012"
+    IDS_SUBMENULISTAA_3     "1002,2002,4104,151,4002,110,20,1014"
+    IDS_SUBMENULISTAA_4     "1002,2002,4105,151,4002,110,50,1015"
+    IDS_SUBMENULISTAA_5     "1007,151,4003,4201,4202"
+END
+
+STRINGTABLE 
+BEGIN
+    IDS_BUTCAPTION_1        "추가"
+    IDS_BUTCAPTION_2        "삭제"
+    IDS_BUTCAPTION_3        "확인"
+    IDS_BUTCAPTION_4        "종료"
+    IDS_BUTCAPTION_5        "폰트설정"
+END
+
+STRINGTABLE 
+BEGIN
+    IDS_LISTDEFAULTITEM_1   "MYQ,http://www.imyq.co.kr"
+    IDS_LISTDEFAULTITEM_2   "NAVER,http://www.naver.com"
+    IDS_LISTDEFAULTITEM_3   "마이큐,http://www.imyq.co.kr"
+    IDS_LISTDEFAULTITEM_4   "네이버,http://www.naver.com"
+END
+
+STRINGTABLE 
+BEGIN
+    IDS_DLGSETTING_WATCH    "1,0,0,5301,5301"
+    IDS_DLGSETTINGWATCHAA_1 "3211,3311,3312,3313,30,151,5321,5321"
+END
+
+STRINGTABLE 
+BEGIN
+    IDS_WATCHMASKAB         "60,WATCHDLGMASKAB,2861,2920"
+    IDS_WATCHMASKAC         "60,WATCHDLGMASKAC,2921,2980"
+END
+
+STRINGTABLE 
+BEGIN
+    IDS_DLGWATCHBUTTONAA_1  "1002,2002,4104,151,4002,-20,0,1014"
+END
+
+STRINGTABLE 
+BEGIN
+    IDS_DLGSETTING_SUBMENUGEN "1,0,0,5401,5401"
+    IDS_DLGSETTINGSUBMENUGENAA_1 "3343,0,3243,0,151,5421,5421,5431,5432"
+END
+
+STRINGTABLE 
+BEGIN
+    IDS_DLGSETTINGSUBMENUGENBUTTONAA_1 "1002,2002,4103,151,4002,230,10,1013"
+END
+
+STRINGTABLE 
+BEGIN
+    IDS_DLGSETTINGSUBMENUGENEDITAA_1 "60,55,340,77,1301"
+    IDS_DLGSETTINGSUBMENUGENEDITAA_2 "60,90,340,112,1302"
+END
+
+STRINGTABLE 
+BEGIN
+    IDS_SUBMENUBUTTONAA_BASEITEM "5121,5128,4203,4204"
+END
+
+STRINGTABLE 
+BEGIN
+    IDS_DLGSETTINGFORM_1    "2,http://www.imyq.co.kr"
+    IDS_DLGSETTINGFORM_2    "2,http://www.naver.com"
+    IDS_DLGSETTINGFORM_3    "1,5101"
+END
+
+STRINGTABLE 
+BEGIN
+    IDS_DLGSETTINGFORM_4    "1,5201"
+    IDS_DLGSETTINGFORM_5    "4,C:\\WINDOWS\\notepad.exe"
+END
+
+#endif    // 한국어 resources
+/////////////////////////////////////////////////////////////////////////////
+
+
+
+#ifndef APSTUDIO_INVOKED
+/////////////////////////////////////////////////////////////////////////////
+//
+// Generated from the TEXTINCLUDE 3 resource.
+//
+
+
+/////////////////////////////////////////////////////////////////////////////
+#endif    // not APSTUDIO_INVOKED
+

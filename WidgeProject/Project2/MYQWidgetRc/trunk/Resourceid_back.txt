@@ -1,0 +1,266 @@
+
+
+//다이얼로그 101~150
+#define IDD_DIALOG1                     101
+//커서151
+#define IDC_HANDCURSOR                  151
+//스킨 이미지 1001~1999
+#define IDR_BUTTONSKIN01                1001
+#define IDR_BUTTONSKIN02                1002
+#define IDR_BUTTONSKIN03                1003
+#define IDR_BUTTONSKIN04                1004
+#define IDR_BUTTONSKIN05                1005
+#define IDR_BUTTONSKIN06                1006
+#define IDR_BUTTONSKIN07                1007
+#define IDR_BUTTONSKIN08                1008
+#define IDR_BUTTONSKIN09                1009
+#define IDR_BUTTONSKIN10                1010
+#define IDR_BUTTONSKIN11                1011
+#define IDR_BUTTONSKIN12                1012
+#define IDR_BUTTONSKIN13                1013
+
+//애니메이션 DLG SKIN
+//1번
+#define IDR_ANIDLGSKINAA01              1101
+#define IDR_ANIDLGSKINAA02              1102
+#define IDR_ANIDLGSKINAA03              1103
+#define IDR_ANIDLGSKINAA04              1104
+#define IDR_ANIDLGSKINAA05              1105
+#define IDR_ANIDLGSKINAA06              1106
+#define IDR_ANIDLGSKINAA07              1107
+#define IDR_ANIDLGSKINAA08              1108
+#define IDR_ANIDLGSKINAA09              1109
+#define IDR_ANIDLGSKINAA10              1110
+#define IDR_ANIDLGSKINAA11              1111
+#define IDR_ANIDLGSKINAA12              1112
+#define IDR_ANIDLGSKINAA13              1113
+#define IDR_ANIDLGSKINAA14              1114
+#define IDR_ANIDLGSKINAA15              1115
+#define IDR_ANIDLGSKINAA16              1116
+//2번
+#define IDR_ANIDLGSKINAB01              1201
+#define IDR_ANIDLGSKINAB02              1202
+#define IDR_ANIDLGSKINAB03              1203
+#define IDR_ANIDLGSKINAB04              1204
+#define IDR_ANIDLGSKINAB05              1205
+#define IDR_ANIDLGSKINAB06              1206
+#define IDR_ANIDLGSKINAB07              1207
+#define IDR_ANIDLGSKINAB08              1208
+#define IDR_ANIDLGSKINAB09              1209
+#define IDR_ANIDLGSKINAB10              1210
+#define IDR_ANIDLGSKINAB11              1211
+#define IDR_ANIDLGSKINAB12              1212
+#define IDR_ANIDLGSKINAB13              1213
+#define IDR_ANIDLGSKINAB14              1214
+#define IDR_ANIDLGSKINAB15              1215
+#define IDR_ANIDLGSKINAB16              1216
+//3번
+#define IDR_ANIDLGSKINAC01              1301
+#define IDR_ANIDLGSKINAC02              1302
+#define IDR_ANIDLGSKINAC03              1303
+#define IDR_ANIDLGSKINAC04              1304
+#define IDR_ANIDLGSKINAC05              1305
+#define IDR_ANIDLGSKINAC06              1306
+#define IDR_ANIDLGSKINAC07              1307
+#define IDR_ANIDLGSKINAC08              1308
+#define IDR_ANIDLGSKINAC09              1309
+#define IDR_ANIDLGSKINAC10              1310
+#define IDR_ANIDLGSKINAC11              1311
+#define IDR_ANIDLGSKINAC12              1312
+#define IDR_ANIDLGSKINAC13              1313
+#define IDR_ANIDLGSKINAC14              1314
+#define IDR_ANIDLGSKINAC15              1315
+#define IDR_ANIDLGSKINAC16              1316
+//4번
+#define IDR_ANIDLGSKINAD01              1401
+#define IDR_ANIDLGSKINAD02              1402
+#define IDR_ANIDLGSKINAD03              1403
+#define IDR_ANIDLGSKINAD04              1404
+#define IDR_ANIDLGSKINAD05              1405
+#define IDR_ANIDLGSKINAD06              1406
+#define IDR_ANIDLGSKINAD07              1407
+#define IDR_ANIDLGSKINAD08              1408
+#define IDR_ANIDLGSKINAD09              1409
+#define IDR_ANIDLGSKINAD10              1410
+#define IDR_ANIDLGSKINAD11              1411
+#define IDR_ANIDLGSKINAD12              1412
+#define IDR_ANIDLGSKINAD13              1413
+#define IDR_ANIDLGSKINAD14              1414
+#define IDR_ANIDLGSKINAD15              1415
+#define IDR_ANIDLGSKINAD16              1416
+//5번
+#define IDR_ANIDLGSKINAE01              1501
+#define IDR_ANIDLGSKINAE02              1502
+#define IDR_ANIDLGSKINAE03              1503
+#define IDR_ANIDLGSKINAE04              1504
+#define IDR_ANIDLGSKINAE05              1505
+#define IDR_ANIDLGSKINAE06              1506
+#define IDR_ANIDLGSKINAE07              1507
+#define IDR_ANIDLGSKINAE08              1508
+#define IDR_ANIDLGSKINAE09              1509
+#define IDR_ANIDLGSKINAE10              1510
+#define IDR_ANIDLGSKINAE11              1511
+#define IDR_ANIDLGSKINAE12              1512
+#define IDR_ANIDLGSKINAE13              1513
+#define IDR_ANIDLGSKINAE14              1514
+#define IDR_ANIDLGSKINAE15              1515
+#define IDR_ANIDLGSKINAE16              1516
+
+//일반 DLG 스킨 이미지
+//1번
+#define IDR_GNDLGSKINAA01              1121
+#define IDR_GNDLGSKINAA02              1122
+#define IDR_GNDLGSKINAA03              1123
+#define IDR_GNDLGSKINAA04              1124
+#define IDR_GNDLGSKINAA05              1125
+#define IDR_GNDLGSKINAA06              1126
+#define IDR_GNDLGSKINAA07              1127
+//2번
+#define IDR_GNDLGSKINAB01              1131
+#define IDR_GNDLGSKINAB02              1132
+#define IDR_GNDLGSKINAB03              1133
+#define IDR_GNDLGSKINAB04              1134
+#define IDR_GNDLGSKINAB05              1135
+#define IDR_GNDLGSKINAB06              1136
+#define IDR_GNDLGSKINAB07              1137
+
+//이미지 2001~2999 마스크
+#define IDR_BUTTONMASK01                 2001
+#define IDR_BUTTONMASK02                 2002
+#define IDR_BUTTONMASK03                 2003
+#define IDR_BUTTONMASK04                 2004
+#define IDR_BUTTONMASK05                 2005
+#define IDR_BUTTONMASK06                 2006
+
+// 애니메이션 DLG 마스크
+//1번
+#define IDR_ANIDLGMASKAA01              2101
+#define IDR_ANIDLGMASKAA02              2102
+#define IDR_ANIDLGMASKAA03              2103
+#define IDR_ANIDLGMASKAA04              2104
+#define IDR_ANIDLGMASKAA05              2105
+#define IDR_ANIDLGMASKAA06              2106
+#define IDR_ANIDLGMASKAA07              2107
+#define IDR_ANIDLGMASKAA08              2108
+#define IDR_ANIDLGMASKAA09              2109
+#define IDR_ANIDLGMASKAA10              2110
+#define IDR_ANIDLGMASKAA11              2111
+#define IDR_ANIDLGMASKAA12              2112
+#define IDR_ANIDLGMASKAA13              2113
+#define IDR_ANIDLGMASKAA14              2114
+#define IDR_ANIDLGMASKAA15              2115
+#define IDR_ANIDLGMASKAA16              2116
+//2번
+#define IDR_ANIDLGMASKAB01              2201
+#define IDR_ANIDLGMASKAB02              2202
+#define IDR_ANIDLGMASKAB03              2203
+#define IDR_ANIDLGMASKAB04              2204
+#define IDR_ANIDLGMASKAB05              2205
+#define IDR_ANIDLGMASKAB06              2206
+#define IDR_ANIDLGMASKAB07              2207
+#define IDR_ANIDLGMASKAB08              2208
+#define IDR_ANIDLGMASKAB09              2209
+#define IDR_ANIDLGMASKAB10              2210
+#define IDR_ANIDLGMASKAB11              2211
+#define IDR_ANIDLGMASKAB12              2212
+#define IDR_ANIDLGMASKAB13              2213
+#define IDR_ANIDLGMASKAB14              2214
+#define IDR_ANIDLGMASKAB15              2215
+#define IDR_ANIDLGMASKAB16              2216
+//3번
+#define IDR_ANIDLGMASKAC01              2301
+#define IDR_ANIDLGMASKAC02              2302
+#define IDR_ANIDLGMASKAC03              2303
+#define IDR_ANIDLGMASKAC04              2304
+#define IDR_ANIDLGMASKAC05              2305
+#define IDR_ANIDLGMASKAC06              2306
+#define IDR_ANIDLGMASKAC07              2307
+#define IDR_ANIDLGMASKAC08              2308
+#define IDR_ANIDLGMASKAC09              2309
+#define IDR_ANIDLGMASKAC10              2310
+#define IDR_ANIDLGMASKAC11              2311
+#define IDR_ANIDLGMASKAC12              2312
+#define IDR_ANIDLGMASKAC13              2313
+#define IDR_ANIDLGMASKAC14              2314
+#define IDR_ANIDLGMASKAC15              2315
+#define IDR_ANIDLGMASKAC16              2316
+//4번
+#define IDR_ANIDLGMASKAD01              2401
+#define IDR_ANIDLGMASKAD02              2402
+#define IDR_ANIDLGMASKAD03              2403
+#define IDR_ANIDLGMASKAD04              2404
+#define IDR_ANIDLGMASKAD05              2405
+#define IDR_ANIDLGMASKAD06              2406
+#define IDR_ANIDLGMASKAD07              2407
+#define IDR_ANIDLGMASKAD08              2408
+#define IDR_ANIDLGMASKAD09              2409
+#define IDR_ANIDLGMASKAD10              2410
+#define IDR_ANIDLGMASKAD11              2411
+#define IDR_ANIDLGMASKAD12              2412
+#define IDR_ANIDLGMASKAD13              2413
+#define IDR_ANIDLGMASKAD14              2414
+#define IDR_ANIDLGMASKAD15              2415
+#define IDR_ANIDLGMASKAD16              2416
+//5번
+#define IDR_ANIDLGMASKAE01              2501
+#define IDR_ANIDLGMASKAE02              2502
+#define IDR_ANIDLGMASKAE03              2503
+#define IDR_ANIDLGMASKAE04              2504
+#define IDR_ANIDLGMASKAE05              2505
+#define IDR_ANIDLGMASKAE06              2506
+#define IDR_ANIDLGMASKAE07              2507
+#define IDR_ANIDLGMASKAE08              2508
+#define IDR_ANIDLGMASKAE09              2509
+#define IDR_ANIDLGMASKAE10              2510
+#define IDR_ANIDLGMASKAE11              2511
+#define IDR_ANIDLGMASKAE12              2512
+#define IDR_ANIDLGMASKAE13              2513
+#define IDR_ANIDLGMASKAE14              2514
+#define IDR_ANIDLGMASKAE15              2515
+#define IDR_ANIDLGMASKAE16              2516
+
+//일반 DLG 마스크
+//1번
+#define IDR_GNDLGMASKAA01              2121
+#define IDR_GNDLGMASKAA02              2122
+#define IDR_GNDLGMASKAA03              2123
+#define IDR_GNDLGMASKAA04              2124
+#define IDR_GNDLGMASKAA05              2125
+#define IDR_GNDLGMASKAA06              2126
+#define IDR_GNDLGMASKAA07              2127
+//2번
+#define IDR_GNDLGMASKAB01              2131
+#define IDR_GNDLGMASKAB02              2132
+#define IDR_GNDLGMASKAB03              2133
+#define IDR_GNDLGMASKAB04              2134
+#define IDR_GNDLGMASKAB05              2135
+#define IDR_GNDLGMASKAB06              2136
+#define IDR_GNDLGMASKAB07              2137
+
+//스트링 정보 파일
+//버튼 스킨 로드 정보(버튼 스킨을 로드할 개수와 스킨 id 처음과 끝 id를 기록한다)
+#define IDS_BUTTONSKIN                  3001
+//버슽 마스크 로드 정보(버튼 마스크 로드 개수와 마스크 id 처음과 끝 id를 기록한다)
+#define IDS_BUTTONMASK                  3002
+
+//메인 DLG 애니메이션 스킨 로드 정보(버튼 스킨을 로드할 개수와 스킨 id 처음과 끝 id를 기록한다)
+#define IDS_ANIDLGSKIN                  3101
+//메인 DLG 애니메이션 마스크 로드 정보(버튼 스킨을 로드할 개수와 스킨 id 처음과 끝 id를 기록한다)
+#define IDS_ANIDLGMASK                  3102
+
+//일반 DLG 스킨 로드 정보(버튼 스킨을 로드할 개수와 스킨 id 처음과 끝 id를 기록한다)
+#define IDS_GNDLGSKIN                   3103
+//일반 DLG 마스크 로드 정보(버튼 스킨을 로드할 개수와 스킨 id 처음과 끝 id를 기록한다)
+#define IDS_GNDLGMASK                   3104
+
+//툴팁 텍스트 저장
+#define IDS_TOOLTIPTEXT                 4000
+
+//메인 메뉴 세팅 스트링
+#define IDS_DLGSETTING_MAINMENU         5000
+
+//서브 메뉴 세팅 스트링	
+//버튼 DLG
+#define IDS_DLGSETTING_SUBMENUBUTTON    5100
+//리스트 DLG
+#define IDS_DLGSETTING_SUBMENULISTBOX   5200

@@ -1,0 +1,454 @@
+// Microsoft Visual C++ generated resource script.
+//
+#include "resource.h"
+
+#define APSTUDIO_READONLY_SYMBOLS
+/////////////////////////////////////////////////////////////////////////////
+//
+// Generated from the TEXTINCLUDE 2 resource.
+//
+#include "atlres.h"
+
+/////////////////////////////////////////////////////////////////////////////
+#undef APSTUDIO_READONLY_SYMBOLS
+
+/////////////////////////////////////////////////////////////////////////////
+// 한국어 resources
+
+#if !defined(AFX_RESOURCE_DLL) || defined(AFX_TARG_KOR)
+#ifdef _WIN32
+LANGUAGE LANG_KOREAN, SUBLANG_DEFAULT
+#pragma code_page(949)
+#endif //_WIN32
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// Icon
+//
+
+// Icon with lowest ID value placed first to ensure application icon
+// remains consistent on all systems.
+IDR_MAINFRAME           ICON                    "res\\ListCtrlDemo.ico"
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// Dialog
+//
+
+IDD_ABOUTBOX DIALOGEX 0, 0, 187, 102
+STYLE DS_SETFONT | DS_MODALFRAME | DS_FIXEDSYS | WS_POPUP | WS_CAPTION | 
+    WS_SYSMENU
+CAPTION "About"
+FONT 8, "MS Shell Dlg", 0, 0, 0x0
+BEGIN
+    DEFPUSHBUTTON   "OK",IDOK,130,81,50,14
+    CTEXT           "ListCtrlDemo Application v1.0\n\nAlan Wright 2006",
+                    IDC_STATIC,25,57,78,32
+    ICON            IDR_MAINFRAME,IDC_STATIC,55,26,20,20
+    GROUPBOX        "",IDC_STATIC,7,7,115,88
+END
+
+IDD_MAINDLG DIALOGEX 0, 0, 608, 499
+STYLE DS_SETFONT | DS_MODALFRAME | DS_CENTER | WS_POPUP | WS_VISIBLE | 
+    WS_CAPTION | WS_SYSMENU
+EXSTYLE WS_EX_APPWINDOW
+CAPTION "ListCtrl Demo"
+FONT 9, "굴림체", 700, 0, 0x81
+BEGIN
+    PUSHBUTTON      "종료",IDCANCEL,528,9,70,16
+    CONTROL         "ListCtrl",IDC_LISTCTRL,"ListCtrl",WS_TABSTOP,7,318,594,
+                    174
+    PUSHBUTTON      "인스톨",IDC_SCARDINSTALL,504,155,92,27
+    LISTBOX         IDC_LIST_INQUIRY,7,234,315,79,LBS_NOINTEGRALHEIGHT | 
+                    WS_VSCROLL | WS_TABSTOP
+    PUSHBUTTON      "애플릿 조회",IDC_INQUIRY,250,112,70,17
+    GROUPBOX        "Manage 설정",IDC_STATIC,426,183,172,132
+    CONTROL         "메니지데이터 입력",IDC_CHECK_MANAGEINSERT,"Button",
+                    BS_AUTOCHECKBOX | WS_TABSTOP,506,123,77,13
+    LTEXT           "칩 구분:",IDC_STATIC,442,194,51,10
+    LTEXT           "제휴사코드:",IDC_STATIC,442,207,51,10
+    LTEXT           "발급일자:",IDC_STATIC,442,220,51,10
+    LTEXT           "Chip SN:",IDC_STATIC,442,233,51,10
+    LTEXT           "PP(발급기관):",IDC_STATIC,442,247,51,11
+    LTEXT           "BRA(지점):",IDC_STATIC,442,262,51,10
+    LTEXT           "카드타입:",IDC_STATIC,442,275,51,10
+    LTEXT           "서비스타입:",IDC_STATIC,442,288,51,10
+    LTEXT           "발급인증자:",IDC_STATIC,442,302,51,11
+    COMBOBOX        IDC_COMBO_CHIP,503,189,95,33,CBS_DROPDOWN | WS_VSCROLL | 
+                    WS_TABSTOP
+    COMBOBOX        IDC_COMBO_COMP,503,203,95,30,CBS_DROPDOWN | WS_VSCROLL | 
+                    WS_TABSTOP
+    COMBOBOX        IDC_COMBO_PP,503,244,95,30,CBS_DROPDOWN | WS_VSCROLL | 
+                    WS_TABSTOP
+    COMBOBOX        IDC_COMBO_BRA,503,258,95,30,CBS_DROPDOWN | WS_VSCROLL | 
+                    WS_TABSTOP
+    COMBOBOX        IDC_COMBO_CARDTYPE,503,272,95,30,CBS_DROPDOWN | 
+                    WS_VSCROLL | WS_TABSTOP
+    COMBOBOX        IDC_COMBO_SERVICTYPE,503,286,95,30,CBS_DROPDOWN | 
+                    WS_VSCROLL | WS_TABSTOP
+    COMBOBOX        IDC_COMBO_ISSUEAUTH,503,300,95,30,CBS_DROPDOWN | 
+                    WS_VSCROLL | WS_TABSTOP
+    EDITTEXT        IDC_ISSUE_DATE,503,217,95,13,ES_AUTOHSCROLL
+    EDITTEXT        IDC_CSN,503,231,95,12,ES_AUTOHSCROLL
+    PUSHBUTTON      "메니지데이터입력",IDC_MANAGE_SETTING,528,60,70,16
+    GROUPBOX        "Cap File List",IDC_STATIC,7,7,480,103
+    CONTROL         "1.",IDC_FILE_PATH_1,"Button",BS_AUTOCHECKBOX | WS_GROUP,
+                    7,29,392,14
+    CONTROL         "2.",IDC_FILE_PATH_2,"Button",BS_AUTOCHECKBOX | WS_GROUP,
+                    7,45,392,14
+    CONTROL         "3.",IDC_FILE_PATH_3,"Button",BS_AUTOCHECKBOX | WS_GROUP,
+                    7,61,392,14
+    CONTROL         "4.",IDC_FILE_PATH_4,"Button",BS_AUTOCHECKBOX | WS_GROUP,
+                    7,77,392,14
+    CONTROL         "5.",IDC_FILE_PATH_5,"Button",BS_AUTOCHECKBOX | WS_GROUP,
+                    7,93,392,14
+    PUSHBUTTON      "CapFile Load",IDC_CAPFILELOAD,430,12,55,18
+    LTEXT           "키구분:",IDC_STATIC,374,116,34,11
+    COMBOBOX        IDC_COMBO_KEYDIVIDE,413,111,72,30,CBS_DROPDOWN | 
+                    WS_VSCROLL | WS_TABSTOP
+    CONTROL         "파일 초기화",IDC_CHECK_CAPFILECLEAR,"Button",
+                    BS_AUTOCHECKBOX | WS_TABSTOP,343,16,80,13
+    PUSHBUTTON      "초기화",IDC_SCARDINIT,528,27,70,16
+    CONTROL         "ListCtrl",IDC_LISTCTRLDIVIDE,"ListCtrl",WS_TABSTOP,7,
+                    130,315,96
+    PUSHBUTTON      "애플릿 인스톨",IDC_APPLETINSTALL,528,43,70,16
+    CONTROL         "초기화",IDC_CHECK_SCARDINIT,"Button",BS_AUTOCHECKBOX | 
+                    WS_TABSTOP,507,94,77,13
+    GROUPBOX        "인스톨 설정",IDC_STATIC,501,85,98,99
+    CONTROL         "애플릿 로드",IDC_CHECK_APPLETLOAD,"Button",
+                    BS_AUTOCHECKBOX | WS_TABSTOP,507,109,76,13
+    CONTROL         "애플릿 조회",IDC_CHECK_APPLETDIVIDE,"Button",
+                    BS_AUTOCHECKBOX | WS_TABSTOP,506,137,76,13
+    PUSHBUTTON      "애플릿 삭제",IDC_APPDELETE,179,112,70,17
+    LTEXT           "FUSE",IDC_STATIC,376,131,26,11
+    COMBOBOX        IDC_COMBO_FUSESET,413,129,72,30,CBS_DROPDOWN | 
+                    WS_VSCROLL | WS_TABSTOP
+    CONTROL         "애플릿 다중선택",IDC_CHECK_APPMULTISELECT,"Button",
+                    BS_AUTOCHECKBOX | WS_TABSTOP,93,113,80,13
+END
+
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// DESIGNINFO
+//
+
+#ifdef APSTUDIO_INVOKED
+GUIDELINES DESIGNINFO 
+BEGIN
+    IDD_ABOUTBOX, DIALOG
+    BEGIN
+        LEFTMARGIN, 7
+        RIGHTMARGIN, 180
+        TOPMARGIN, 7
+        BOTTOMMARGIN, 95
+    END
+
+    IDD_MAINDLG, DIALOG
+    BEGIN
+        LEFTMARGIN, 7
+        RIGHTMARGIN, 601
+        TOPMARGIN, 7
+        BOTTOMMARGIN, 492
+    END
+END
+#endif    // APSTUDIO_INVOKED
+
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// Accelerator
+//
+
+IDR_MAINFRAME ACCELERATORS 
+BEGIN
+    "N",            ID_FILE_NEW,            VIRTKEY, CONTROL
+    "O",            ID_FILE_OPEN,           VIRTKEY, CONTROL
+    "S",            ID_FILE_SAVE,           VIRTKEY, CONTROL
+    "P",            ID_FILE_PRINT,          VIRTKEY, CONTROL
+    "Z",            ID_EDIT_UNDO,           VIRTKEY, CONTROL
+    "X",            ID_EDIT_CUT,            VIRTKEY, CONTROL
+    "C",            ID_EDIT_COPY,           VIRTKEY, CONTROL
+    "V",            ID_EDIT_PASTE,          VIRTKEY, CONTROL
+    VK_BACK,        ID_EDIT_UNDO,           VIRTKEY, ALT
+    VK_DELETE,      ID_EDIT_CUT,            VIRTKEY, SHIFT
+    VK_INSERT,      ID_EDIT_COPY,           VIRTKEY, CONTROL
+    VK_INSERT,      ID_EDIT_PASTE,          VIRTKEY, SHIFT
+    VK_F6,          ID_NEXT_PANE,           VIRTKEY 
+    VK_F6,          ID_PREV_PANE,           VIRTKEY, SHIFT
+END
+
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// Version
+//
+
+VS_VERSION_INFO VERSIONINFO
+ FILEVERSION 1,0,0,1
+ PRODUCTVERSION 1,0,0,1
+ FILEFLAGSMASK 0x3fL
+#ifdef _DEBUG
+ FILEFLAGS 0x1L
+#else
+ FILEFLAGS 0x0L
+#endif
+ FILEOS 0x4L
+ FILETYPE 0x2L
+ FILESUBTYPE 0x0L
+BEGIN
+    BLOCK "StringFileInfo"
+    BEGIN
+        BLOCK "041204b0"
+        BEGIN
+            VALUE "CompanyName", "애니쿼터스"
+            VALUE "FileDescription", "MultiIssue Module"
+            VALUE "FileVersion", "1, 0, 0, 1"
+            VALUE "InternalName", "MultiIssue"
+            VALUE "LegalCopyright", "Copyright 2010"
+            VALUE "OriginalFilename", "MultiIssue.exe"
+            VALUE "ProductName", "MultiIssue Module"
+            VALUE "ProductVersion", "1, 0, 0, 1"
+        END
+    END
+    BLOCK "VarFileInfo"
+    BEGIN
+        VALUE "Translation", 0x412, 1200
+    END
+END
+
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// Bitmap
+//
+
+IDB_LISTITEMS           BITMAP                  "res\\ListItems.bmp"
+IDB_EXAMPLE             BITMAP                  "res\\ExampleItems.bmp"
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// Cursor
+//
+
+IDC_DIVIDER             CURSOR                  "res\\divider.cur"
+IDC_HYPERLINK           CURSOR                  "res\\hand.cur"
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// String Table
+//
+
+STRINGTABLE 
+BEGIN
+    IDR_MAINFRAME           "ListCtrlDemo"
+END
+
+STRINGTABLE 
+BEGIN
+    IDS_ISSUE_CHIPSETTING   "2002,2003"
+    IDS_ISSUE_AQ20A0804     "00A40400101c9caed1a91619b0d38cc08461f4ccd2"
+    IDS_ISSUE_AQ20A1012     "00A40400107352decac295a236d6fbcc8daadbea81"
+    IDS_ISSUE_INITTEST1     "00F00000"
+    IDS_ISSUE_INITTEST2     "C0D601220102"
+    IDS_ISSUE_INITTEST3     "C0D601450102"
+    IDS_ISSUE_INITTEST4     "C0D6012404036900FF"
+    IDS_ISSUE_INITTEST5     "C0D6014704036900FF"
+END
+
+STRINGTABLE 
+BEGIN
+    IDS_ISSUE_INITTEST6     "C0D601340B0A416E7951343156323331"
+    IDS_ISSUE_INITTEST7     "C0D601340B0A416E7951343156323331"
+    IDS_ISSUE_INITTEST8     "C0D601570B0A416E7951343156323331"
+    IDS_ISSUE_INITTEST9     "C0D601570B0A416E7951343156323331"
+    IDS_ISSUE_INITTEST10    "C0B0013501"
+    IDS_ISSUE_INITTEST11    "C0B0015801"
+    IDS_ISSUE_INITTEST12    "C0D603CD104D59424926416E79517569746F757320"
+    IDS_ISSUE_INITTEST13    "C0D603E9104D59424926416E79517569746F757320"
+    IDS_ISSUE_INITTEST14    "C0D60405104D59424926416E79517569746F757320"
+    IDS_ISSUE_INITTEST15    "C0D603C901FF"
+    IDS_ISSUE_INITTEST16    "C0D603E501FF"
+    IDS_ISSUE_INITTEST17    "C0D6040101FF"
+END
+
+STRINGTABLE 
+BEGIN
+    IDS_COMBO_KEYDIVIDE_REAL "TestKey"
+    IDS_COMBO_KEYDIVIDE_MYBI "MybiKey"
+    IDS_CAPFILE_FOR         "2201,2211"
+    IDS_CAPFILE_HEADER      "Header.cap"
+    IDS_CAPFILE_DIRECTORY   "Directory.cap"
+    IDS_CAPFILE_IMPORT      "Import.cap"
+    IDS_CAPFILE_APPLET      "Applet.cap"
+    IDS_CAPFILE_CLASS       "Class.cap"
+    IDS_CAPFILE_METHOD      "Method.cap"
+    IDS_CAPFILE_STATICFIELD "StaticField.cap"
+END
+
+STRINGTABLE 
+BEGIN
+    IDS_CAPFILE_EXPORT      "Export.cap"
+    IDS_CAPFILE_CONSTANTPOOL "ConstantPool.cap"
+    IDS_CAPFILE_REFLOCATION "RefLocation.cap"
+    IDS_CAPFILE_DESCRIPTOR  "Descriptor.cap"
+END
+
+STRINGTABLE 
+BEGIN
+    IDS_ISSUE_FUSE1         "00100000"
+    IDS_ISSUE_FUSE2         "00000000"
+END
+
+STRINGTABLE 
+BEGIN
+    IDS_ISSUE_INITTEST32    "C0D603CD10404142434445464748494A4B4C4D4E4F"
+    IDS_ISSUE_INITTEST33    "C0D603CD10404142434445464748494A4B4C4D4E4F"
+    IDS_ISSUE_INITTEST34    "C0D603CD10404142434445464748494A4B4C4D4E4F"
+END
+
+STRINGTABLE 
+BEGIN
+    IDS_CERTI_MYBIKEY_KENC  "4D59424926416E79517569746F757320"
+    IDS_CERTI_MYBIKEY_KMAC  "4D59424926416E79517569746F757320"
+    IDS_CERTI_MYBIKEY_KKEK  "4D59424926416E79517569746F757320"
+    IDS_CERTI_TESTKEY_KENC  "404142434445464748494A4B4C4D4E4F"
+END
+
+STRINGTABLE 
+BEGIN
+    IDS_ISSUE_INITTEST42    "C0D603CD10404142434445464748494A4B4C4D4E4F"
+    IDS_ISSUE_INITTEST43    "C0D603CD10404142434445464748494A4B4C4D4E4F"
+    IDS_ISSUE_INITTEST44    "C0D603CD10404142434445464748494A4B4C4D4E4F"
+END
+
+STRINGTABLE 
+BEGIN
+    IDS_COMBO_CHIP          "1,2312,2313"
+    IDS_COMBO_COMP          "1,2321,2322"
+    IDS_COMBO_PP            "0,2331,2331"
+END
+
+STRINGTABLE 
+BEGIN
+    IDS_COMBO_BRA           "0,2341,2341"
+    IDS_COMBO_CARDTYPE      "1,2351,2352"
+    IDS_COMBO_SERVICTYPE    "1,2361,2362"
+    IDS_COMBO_ISSUEAUTH     "0,2371,2371"
+    IDS_COMBO_FUSESET       "0,2391,2392"
+    IDS_COMBO_CHIP_0        "AQ20A(0804),03"
+    IDS_COMBO_CHIP_1        "AQ20A(1012),04"
+END
+
+STRINGTABLE 
+BEGIN
+    IDS_COMBO_COMP_0        "MYQ(일반),5001"
+    IDS_COMBO_COMP_1        "MYQ(컴비넷),5102"
+    IDS_COMBO_PP_0          "애니쿼터스,000001"
+END
+
+STRINGTABLE 
+BEGIN
+    IDS_COMBO_BRA_0         "애니쿼터스,0001"
+    IDS_COMBO_CARDTYPE_0    "스마트메모리,0003"
+END
+
+STRINGTABLE 
+BEGIN
+    IDS_COMBO_CARDTYPE_1    "PokoPlus,0004"
+    IDS_COMBO_SERVICTYPE_0  "POKO,0001"
+    IDS_COMBO_SERVICTYPE_1  "AnyQ,0004"
+END
+
+STRINGTABLE 
+BEGIN
+    IDS_COMBO_ISSUEAUTH_0   "발급인증자,0000"
+END
+
+STRINGTABLE 
+BEGIN
+    IDS_CAPFILE_DEFAULT     "2402,2405"
+    IDS_CAPFILE_DEFAULT_1   "CapFile\\080222.MyQ Certi(K).cap"
+    IDS_CAPFILE_DEFAULT_2   "CapFile\\081215.MyQ Certi(S).cap"
+    IDS_CAPFILE_DEFAULT_3   "CapFile\\080222.MyQ Mang.cap"
+    IDS_CAPFILE_DEFAULT_4   "CapFile\\081208.MYbiEP_real.cap"
+END
+
+STRINGTABLE 
+BEGIN
+    IDS_ISSUE_INITTESTKEY   "2011,2021,2042,2044,2025,2027,2091,2092"
+    IDS_ISSUE_INITREALKEY   "2011,2021,2052,2054,2025,2027,2091,2092"
+    IDS_ISSUE_INITMYBKEY    "2011,2021,2022,2024,2025,2027,2091,2092"
+    IDS_COMBO_KEYDIVIDE_TEST "TestKey"
+END
+
+STRINGTABLE 
+BEGIN
+    IDS_CERTI_TESTKEY_KMAC  "404142434445464748494A4B4C4D4E4F"
+    IDS_CERTI_TESTKEY_KKEK  "404142434445464748494A4B4C4D4E4F"
+END
+
+STRINGTABLE 
+BEGIN
+    IDS_COMBO_FUSESET_0     "FALSE,0"
+    IDS_COMBO_FUSESET_1     "TRUE,1"
+END
+
+STRINGTABLE 
+BEGIN
+    IDS_COMBO_KEYDIVIDE     "2,2191,2193"
+END
+
+#endif    // 한국어 resources
+/////////////////////////////////////////////////////////////////////////////
+
+
+/////////////////////////////////////////////////////////////////////////////
+// 영어(미국) resources
+
+#if !defined(AFX_RESOURCE_DLL) || defined(AFX_TARG_ENU)
+#ifdef _WIN32
+LANGUAGE LANG_ENGLISH, SUBLANG_ENGLISH_US
+#pragma code_page(1252)
+#endif //_WIN32
+
+#ifdef APSTUDIO_INVOKED
+/////////////////////////////////////////////////////////////////////////////
+//
+// TEXTINCLUDE
+//
+
+1 TEXTINCLUDE 
+BEGIN
+    "resource.h\0"
+END
+
+2 TEXTINCLUDE 
+BEGIN
+    "#include ""atlres.h""\r\n"
+    "\0"
+END
+
+3 TEXTINCLUDE 
+BEGIN
+    "CREATEPROCESS_MANIFEST_RESOURCE_ID RT_MANIFEST ""res\\\\ListCtrlDemo.exe.manifest""\r\n"
+    "\0"
+END
+
+#endif    // APSTUDIO_INVOKED
+
+#endif    // 영어(미국) resources
+/////////////////////////////////////////////////////////////////////////////
+
+
+
+#ifndef APSTUDIO_INVOKED
+/////////////////////////////////////////////////////////////////////////////
+//
+// Generated from the TEXTINCLUDE 3 resource.
+//
+CREATEPROCESS_MANIFEST_RESOURCE_ID RT_MANIFEST "res\\ListCtrlDemo.exe.manifest"
+
+/////////////////////////////////////////////////////////////////////////////
+#endif    // not APSTUDIO_INVOKED
+
