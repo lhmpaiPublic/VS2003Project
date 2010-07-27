@@ -1,0 +1,184 @@
+LPTSTR iCmdList[] =
+				{	
+#ifndef NEW_CHIP
+					{_T("00A40400101c9caed1a91619b0d38cc08461f4ccd2")},// Old Key
+#else
+					//b1  0a  9e  5c  aa  04  f1  0d  f1  52  2e  6f  b5  cf  3a  80
+					//{_T("00A4040010b10a9e5caa04f10df1522e6fb5cf3a80")}, // 2010.01.12 New Key
+					//73  52  de  ca  c2  95  a2  36  d6  fb  cc  8d  aa  db  ea  81
+					{_T("00A40400107352decac295a236d6fbcc8daadbea81")}, // 2010.03.22 New Key
+					
+#endif
+					{_T("00F00000")},
+					{_T("C0D601220102")},
+					{_T("C0D601450102")},
+					{_T("C0D6012404036900FF")},
+					{_T("C0D6014704036900FF")},
+					{_T("C0D601340B0A416E7951343156323331")},
+					{_T("C0D601340B0A416E7951343156323331")},
+					{_T("C0D601570B0A416E7951343156323331")},
+					{_T("C0D601570B0A416E7951343156323331")},
+					{_T("C0B0013501")},
+					{_T("C0B0015801")},
+					{_T("C0D603CD10404142434445464748494A4B4C4D4E4F")},
+					{_T("C0D603E910404142434445464748494A4B4C4D4E4F")},
+					{_T("C0D6040510404142434445464748494A4B4C4D4E4F")},
+					{_T("C0D603C901FF")},
+					{_T("C0D603E501FF")},
+					{_T("C0D6040101FF")},
+					{NULL}
+				};
+
+
+#endif
+
+
+
+
+DWORD WINAPI ApduThreadProc( LPVOID lpParam ) 
+{
+
+	Cpcsc_testDlg *mydlg;
+	SCARDHANDLE	hSCard;
+	LONG result;
+	BYTE apduCommand[261];
+	DWORD apduCommandLength = 261;
+	DWORD protocol;
+	bool	l_ret = false;
+
+	BYTE responseData[255];
+	DWORD responseDataLength = 255;	
+	int i= 0;
+
+	st_thread_param *myParam = (st_thread_param*)lpParam;
+	mydlg = (Cpcsc_testDlg*)myParam->mydlg;
+	hSCard = myParam->hSCard;	
+	protocol = myParam->protocol;
+	
+	while(i < SC_READERS_CNT)
+	{
+		if(mydlg->m_hSCard[i] == hSCard)
+		{
+#ifdef DEBUG
+			log_Log(_T("[0x%X] Thread %d"),hSCard, i+1);
+#endif	
+			break;
+		}
+		i++;	
+	}	
+
+	/*
+	TODO 현재 모드 값을 받아서 처리	
+	     chaining 모드 생각 안함
+		 0x61 xx 고려 안함
+	*/
+	int cmd_cnt = 0;
+	while(iCmdList[cmd_cnt] != NULL)
+	{
+		memset(apduCommand, NULL, 261);	
+		apduCommandLength = mydlg->StrToByte(iCmdList[cmd_cnt],(DWORD)wcslen(iCmdList[cmd_cnt]),apduCommand, 261);
+		memset(responseData,NULL, 255);
+		responseDataLength = 255;
+#ifdef DEBUG
+		TCHAR	str_buf[4096];
+		mydlg->ByteToStr(apduCommand,apduCommandLength,str_buf,4096);
+		log_Log(_T("[0x%X] Send APDU : %s "),hSCard,str_buf);
+#endif
+		if(protocol == SCARD_PROTOCOL_T0)
+		{			
+			result = SCardTransmit(hSCard,
+						SCARD_PCI_T0,
+						apduCommand,
+						apduCommandLength,
+						NULL,
+						responseData,
+						&responseDataLength);			
+		}
+		else if(protocol == SCARD_PROTOCOL_T1)
+		{			
+			result = SCardTransmit(hSCard,
+						SCARD_PCI_T1,
+						apduCommand,
+						apduCommandLength,
+						NULL,
+						responseData,
+						&responseDataLength);			
+		}
+		if ( SCARD_S_SUCCESS != result ) {
+#ifdef DEBUG
+			log_Log(_T("[0x%X] Error SCardTransmit 0x%08x"),hSCard,result);
+#endif
+			mydlg->m_ledbutton[i]->SetLedState(mydlg->RED_LED_STATE);
+			mydlg->m_EditATRCheck.SetWindowText(_T("SCardTransmit API 사용 실패"));
+			goto end;
+		}
+
+#ifdef DEBUG
+		memset(str_buf, NULL, sizeof(TCHAR)*4096);
+		mydlg->ByteToStr(responseData,responseDataLength,str_buf,4096);
+		log_Log(_T("[0x%X] Response APDU : %s"),hSCard,str_buf);
+#endif
+		if((responseData[responseDataLength-2] == 0x90 && responseData[responseDataLength-1] == 0x0) ||
+			(responseData[responseDataLength-2] == 0x61))
+		{
+
+		}		
+		else 
+		{
+			mydlg->m_ledbutton[i]->SetLedState(mydlg->RED_LED_STATE);
+			mydlg->m_EditATRCheck.SetWindowText(_T("정상 응답이 아닙니다."));
+			l_ret = true;
+			goto dis;
+		}
+		cmd_cnt++;
+	}
+	result = 0x100;
+dis:
+	result = SCardDisconnect(hSCard, SCARD_RESET_CARD);
+	if ( SCARD_S_SUCCESS != result ) {
+		goto end;
+	}
+#ifdef _TEST
+	if(!g_btest) // for test
+		result = 0x100;
+	g_btest = !g_btest;
+#else
+	if(!l_ret)
+		result = 0x100;
+#endif
+	
+end:	
+	if(result == 0x100)
+	{
+#if 0
+		mydlg->EnterSC();
+		mydlg->m_OkCnt++;
+		mydlg->LeaveSC();
+#else
+		if(myParam->bATR)
+		{
+			InterlockedIncrement(&g_OkCnt);
+			mydlg->m_EditATRCheck.SetWindowText(_T("초기화 완료하였습니다."));
+			mydlg->SetImgView(1);
+		}		
+#endif
+	}
+	else
+	{
+#if 0
+		mydlg->EnterSC();
+		mydlg->m_NokCnt++;
+		mydlg->LeaveSC();
+#else
+		if(myParam->bATR)
+		{
+			InterlockedIncrement(&g_NokCnt);
+			mydlg->m_EditATRCheck.SetWindowText(_T("실패 하였습니다."));
+			mydlg->SetImgView(0);
+		}		
+#endif
+	}
+	if(myParam)
+		free(myParam);
+	return result;
+}
