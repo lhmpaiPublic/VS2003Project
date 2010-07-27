@@ -1,0 +1,13 @@
+HKCR
+{
+	NoRemove AppID
+	{
+		{A0D6E880-FF6C-4ad2-9681-48F8593DF724} = s 'Tray'
+		'Tray.EXE.EXE'
+		{
+			val AppID = s {73204A5B-E9EF-4a65-9467-C4B18C11BFE8}
+
+
+		}
+	}
+}

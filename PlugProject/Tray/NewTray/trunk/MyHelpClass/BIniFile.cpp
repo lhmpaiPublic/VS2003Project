@@ -1,0 +1,307 @@
+// BIniFile.cpp: implementation of the CBIniFile class.
+//
+//////////////////////////////////////////////////////////////////////
+
+#include "stdafx.h"
+#include "BIniFile.h"
+
+#ifdef _DEBUG
+#undef THIS_FILE
+static char THIS_FILE[]=__FILE__;
+#define new DEBUG_NEW
+#endif
+
+CBIniFile* CBIniFile::ini=NULL;
+TCHAR CBIniFile::getpath[MAX_PATH]={0,};
+
+
+//////////////////////////////////////////////////////////////////////
+// Construction/Destruction
+//////////////////////////////////////////////////////////////////////
+CBIniFile::CBIniFile()
+{
+	::memset(m_szFileName, 0x00, MAX_PATH);
+}
+
+CBIniFile::CBIniFile(LPCTSTR lpFileName)
+{
+	::lstrcpy(m_szFileName, lpFileName);
+	ini=this;
+}
+
+CBIniFile::~CBIniFile()
+{
+
+}
+
+void CBIniFile::SetFileName(LPCTSTR lpFileName)
+{
+	::lstrcpy(m_szFileName, lpFileName);
+}
+
+BOOL CBIniFile::WriteProfileSection(LPCTSTR lpszSection, LPCTSTR lpString)
+{
+	return ::WritePrivateProfileSection(lpszSection, lpString, m_szFileName);
+}
+
+
+BOOL CBIniFile::WriteProfileString(LPCTSTR lpszSection, LPCTSTR lpKeyName, LPCTSTR lpString)
+{
+	return ::WritePrivateProfileString(lpszSection, lpKeyName, lpString, m_szFileName);
+}
+
+BOOL CBIniFile::WriteProfileStruct(LPCTSTR lpszSection, LPCTSTR lpKeyName, LPVOID lpStruct, UINT uSizeStruct)
+{
+	return ::WritePrivateProfileStruct(lpszSection, lpKeyName, lpStruct, uSizeStruct, m_szFileName);
+}
+
+DWORD CBIniFile::GetProfileSectionNames(LPTSTR lpszReturnBuffer, DWORD nSize)
+{
+	return ::GetPrivateProfileSectionNames(lpszReturnBuffer, nSize, m_szFileName);
+}
+
+DWORD CBIniFile::GetProfileSection(LPCTSTR lpszSection, LPTSTR lpReturnedString, DWORD nSize)
+{
+	return ::GetPrivateProfileSection(lpszSection, lpReturnedString, nSize, m_szFileName);
+}
+
+DWORD CBIniFile::GetProfileString(LPCTSTR lpszSection, LPCTSTR lpKeyName, LPCTSTR lpDefault, LPTSTR lpReturnedString, DWORD nSize)
+{
+	return ::GetPrivateProfileString(lpszSection, lpKeyName, lpDefault, lpReturnedString, nSize, m_szFileName);
+}
+DWORD CBIniFile::GetProfileString(LPCTSTR lpszSection, LPCTSTR lpKeyName, LPCTSTR lpDefault)
+{
+	ZeroMemory(getpath,MAX_PATH);
+	return ::GetPrivateProfileString(lpszSection, lpKeyName, lpDefault, getpath, MAX_PATH, m_szFileName);
+}
+
+UINT CBIniFile::GetProfileInt(LPCTSTR lpszSection, LPCTSTR lpKeyName, INT nDefault)
+{
+	return ::GetPrivateProfileInt(lpszSection, lpKeyName, nDefault, m_szFileName);
+}
+
+BOOL CBIniFile::GetProfileStruct(LPCTSTR lpszSection, LPCTSTR lpKeyName, LPVOID lpStruct, UINT uSizeStruct)
+{
+	return ::GetPrivateProfileStruct(lpszSection, lpKeyName, lpStruct, uSizeStruct, m_szFileName);
+}
+void CBIniFile::initsetting()
+{
+	if(GetProfileString("Security","설정",NULL)==0)
+	{
+		WriteProfileString("Security","cooper","");
+		WriteProfileString("Security","설정","FALSE");
+		WriteProfileString("Security","카드번호","");
+		WriteProfileString("Security","PictuePath","");
+		ini_SetSecrityActive("");
+		WriteProfileString("Update","설정","");
+		WriteProfileString("Driver","AQ20A","");
+		WriteProfileString("Driver","M350","");
+		WriteProfileString("Widget","DownLoadday","");
+		WriteProfileString("Widget","DownLoadcode","");
+	}
+	WriteProfileString("AECTIVEWINDOW","COOPER","");
+}
+void CBIniFile::Update_Settingcooper(LPCTSTR cooper)
+{
+	WriteProfileString("Security","cooper",cooper);
+	WriteProfileString("Update","설정",cooper);
+}
+BOOL CBIniFile::Security_Settingfind()
+{
+	GetProfileString("Security","설정",NULL);
+	if(strcmp(getpath,"TRUE")==0)
+	{
+		return TRUE;
+	}
+	return FALSE;
+}
+CString CBIniFile::SetSettingCooperVersion(LPCSTR cooper, CString version)
+{
+	ZeroMemory(getpath,MAX_PATH);
+	memcpy(getpath,version,version.GetLength());
+	if(version.GetLength()<VERSION_LEN-1)
+	{
+		sprintf(getpath,"S%s_000001",cooper);
+	}
+	if(WriteProfileString("Setting",cooper,getpath))
+		return getpath;
+	return "";
+}
+
+void CBIniFile::Ini_securitysetting(LPCSTR set, LPCSTR serial, LPCSTR path)
+{
+	WriteProfileString("Security","설정",set);
+	WriteProfileString("Security","카드번호",serial);
+	WriteProfileString("Security","PictuePath",path);
+}
+void CBIniFile::ini_cooperupdate(LPCSTR cooper, LPCSTR version)
+{
+	WriteProfileString("Setting",cooper,version);
+}
+
+CString CBIniFile::ini_GetWidgetupdatecooper()
+{
+	GetProfileString("Update","설정",NULL);
+	if(_tcslen(getpath))
+	{
+		WriteProfileString("Update","설정","");
+		return getpath;
+	}
+	return "";
+}
+BOOL CBIniFile::ini_WidgetActiveWindow()
+{
+	if(GetProfileString("AECTIVEWINDOW","COOPER",NULL)==0)
+	{
+		return FALSE;
+	}
+	return TRUE;
+}
+BOOL CBIniFile::ini_InstallDriver()
+{
+	GetProfileString("Driver","AQ20A",NULL);
+	if(strcmp(getpath,"TRUE")!=0)
+	{
+		return FALSE;
+	}
+	return TRUE;
+}
+BOOL CBIniFile::ini_InstallWidget(LPCSTR cooper)
+{
+	if(GetProfileString("Setting",cooper,NULL)==0)
+	{
+		return FALSE;
+	}
+	return TRUE;
+}
+
+void CBIniFile::ini_SetSecrityActive(CString set)
+{
+	WriteProfileString("Security","작동",set);
+}
+BOOL CBIniFile::ini_GetSecrityActive()
+{
+	GetProfileString("Security","작동",NULL);	
+	if(strcmp(getpath,"TRUE")==0)
+	{
+		return TRUE;
+	}
+	return FALSE;
+}
+
+//다운로드가 완료 되면 ini파일에 기록한다
+BOOL CBIniFile::SetDownloadComplet(LPCSTR set)
+{
+	if(WriteProfileString("Widget","DownLoad",set))
+	{
+		return TRUE;
+	}
+	return FALSE;
+}
+BOOL CBIniFile::GetDownloadComplet()
+{
+	GetProfileString("Widget","DownLoad",NULL);	
+	if(_tcscmp(getpath,"TRUE")==0)
+	{
+		if(SetDownloadComplet(""))
+			return TRUE;
+	}
+	return FALSE;
+}
+void CBIniFile::ini_driverupdate(LPCTSTR drivername)
+{
+	GetProfileString("Driver",drivername,NULL);
+	if(strcmp(getpath,"TRUE")!=0)
+	{
+		WriteProfileString("Driver",drivername,"TRUE");
+	}
+}
+void CBIniFile::ini_Activecooperupdate(LPCSTR cooper)
+{
+	WriteProfileString("AECTIVEWINDOW","COOPER",cooper);
+	if(_tcslen(cooper))
+		WriteProfileString("Security","cooper",cooper);
+}
+
+CString CBIniFile::ini_downloadcooperupdate(LPCSTR cooper)
+{
+	CString str;
+	GetProfileString("Setting",cooper,NULL);
+	str=getpath;
+	if(_tcslen(getpath)==0)
+	{
+		//dll이 없으면 무조건 다운로드
+		str = SetSettingCooperVersion(cooper,"");
+	}
+	return str;
+}
+//--------------------------------------------------------------
+//|
+//|제휴사에 보안설정이 된상태인가를 확인 하는 함수
+//|
+//---------------------------------------------------------------
+BOOL CBIniFile::Resist_PlugSecurityActive(DWORD code)
+{
+	if(GetProfileString("Security","cooper",NULL))
+	{
+		if(atoi(getpath)<WIDGETPLUGPATITION)
+		{
+			CString subk="Software\\AnyQuitous\\";
+			CString setting=_MFILE::GetHkeyReadStringData(HKEY_CURRENT_USER,subk+getpath+"PokoUSB\\Setting","Security");
+			if(setting == "TRUE")
+			{
+				if(code>WIDGETPLUGPATITION)
+				{
+					return TRUE;
+				}
+			}
+		}
+	}
+	return FALSE;
+}
+BOOL CBIniFile::ini_downloadday(LPCSTR cooper)
+{
+	TCHAR day[MAX_DAT];
+	memset(day,0,MAX_DAT);
+	time_t  t;
+	struct  tm* tm=NULL;
+	time(&t);
+	tm = localtime( &t );
+	wsprintf(day,"%04d%02d%02d",1900+tm->tm_year, tm->tm_mon + 1, tm->tm_mday);
+	_SFILE::logfile("%s",asctime( tm ));
+	GetProfileString("Widget","DownLoadday",NULL);
+	if(_tcscmp(day,getpath)!=0)
+	{
+		WriteProfileString("Widget","DownLoadday",day);
+		WriteProfileString("Widget","DownLoadcdoe",cooper);
+		return TRUE;
+	}
+	else
+	{
+		return ini_downloadcodefind(cooper);
+	}
+	return FALSE;
+}
+BOOL CBIniFile::ini_downloadcodefind(LPCSTR cooper)
+{
+	GetProfileString("Widget","DownLoadcdoe",NULL);
+	if(_SFILE::findCString(getpath, cooper)==FALSE)
+	{
+		TCHAR path[MAX_PATH];
+		wsprintf(path,"%s,%s",getpath,cooper);
+		WriteProfileString("Widget","DownLoadcdoe",path);
+		return TRUE;
+	}
+	return FALSE;
+}
+CString CBIniFile::ini_GetSecuritycooper()
+{
+	CString str;
+	GetProfileString("Security","cooper",NULL);
+	str=getpath;
+	if(_tcslen(getpath)==0)
+	{
+		return "";
+	}
+	return str;
+}
