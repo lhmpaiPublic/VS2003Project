@@ -1,0 +1,9 @@
+CABARC -s 6144 n AnyQuitous.cab AnyQuitous.ocx AnyQuitous.inf
+CABARC -s 6144 n AnyQuitous.cab ocx\*.*
+
+ID: www.imyq.co.kr
+
+PW: anyq3680
+
+ 
+time stamp : http://timestamp.verisign.com/scripts/timstamp.dll 

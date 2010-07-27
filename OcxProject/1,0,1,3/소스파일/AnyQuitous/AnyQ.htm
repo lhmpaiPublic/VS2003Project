@@ -1,0 +1,53 @@
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.0//EN">
+<html>
+<head>
+<title>Untitled</title>
+<meta name="generator" content="Namo WebEditor v3.0">
+</head>
+
+<body bgcolor="white" text="black" link="blue" vlink="purple" alink="red">
+
+
+			  
+<p><object classid="clsid:4EBCE562-938B-43F8-B012-062000CD535A" width=0 height=0 id="AnyQuitous">
+</object>
+ &nbsp;</p>
+ 
+<script language="vbscript">
+sub OnInitButtonClick()
+	dim aa
+	aa = AnyQuitous.PurchaseInit()
+	alert(aa)
+end sub
+
+sub OnOneButtonClick()
+	dim aa
+	aa = AnyQuitous.PurchaseOne("065901","12345678","000000031","1000", "91a4bcd1")
+	alert(aa)
+end sub
+
+sub OnTwoButtonClick()
+	dim aa
+	aa = AnyQuitous.PurchaseComplete("20081009", "abcdefd1")
+	alert(aa)
+end sub
+
+</script>
+ 
+ 
+ 
+<form name="form" method="get">
+
+<p>
+<input type="button" name="initTextButton" value="구매 초기화" onclick="OnInitButtonClick"> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+<input type="button" name="oneTextButton" value="1차 구매" onclick="OnOneButtonClick"> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+<input type="button" name="twoTextButton" value="구매 완료" onclick="OnTwoButtonClick"> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+</p>
+</form>
+<p>&nbsp;</p>
+</body>
+
+
+
+
+</html>

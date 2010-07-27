@@ -1,0 +1,47 @@
+<%@ page contentType="text/html; charset=euc-kr" %>
+<%response.setHeader("P3P","CP='CAO PSA CONi OTR OUR DEM ONL'"); %>
+
+<HTML>
+<HEAD>
+<SCRIPT LANGUAGE=javascript src="plcDevice.js"></SCRIPT>
+<TITLE>::: test :::</TITLE>
+<META HTTP-EQUIV="Content-Type" CONTENT="text/html; charset=euc-kr">
+<META HTTP-EQUIV="imagetoolbar" CONTENT="no">
+
+<%
+	String ip;
+	int port;
+	//String id = request.getParameter("id");
+%>
+
+<SCRIPT LANGUAGE="JavaScript">
+<!--
+function window_onLoad()
+{	
+
+//	ws.Connect_Svr(ip, port);
+  ws.ChargeInit();
+	
+	return true;
+}
+
+//-->
+</SCRIPT>
+
+<BODY scroll="no" style="overflow-y:hidden;" BGCOLOR="#FFFFFF" LEFTMARGIN="0" TOPMARGIN="0" MARGINWIDTH="0" MARGINHEIGHT="0" onLoad="javascript:window_onLoad();">
+<table width="654" border="0" cellspacing="0" cellpadding="0">
+  <tr>
+    <td width="650" height="278"><img src="images/0000.jpg" width="650" height="278" /></td>
+  </tr>
+  <tr>
+    <td height="192"></td>
+  </tr>  
+</table>
+
+</body>
+
+
+<p>	<OBJECT CLASSID="clsid:4EBCE562-938B-43F8-B012-062000CD535A" codebase="./AnyQuitous.cab#version=1,0,1,4" width=0 height=0 id=ws>
+</OBJECT>
+</p>
+</html>

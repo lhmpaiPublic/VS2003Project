@@ -1,0 +1,80 @@
+// AnyQuitous.odl : type library source for ActiveX Control project.
+
+// This file will be processed by the Make Type Library (mktyplib) tool to
+// produce the type library (AnyQuitous.tlb) that will become a resource in
+// AnyQuitous.ocx.
+
+#include <olectl.h>
+#include <idispids.h>
+
+[ uuid(87AC99DB-A184-4465-B96E-8EFA6A71949C), version(1.0),
+  helpfile("AnyQuitous.hlp"),
+  helpstring("AnyQuitous ActiveX Control module"),
+  control ]
+library ANYQUITOUSLib
+{
+	importlib(STDOLE_TLB);
+	importlib(STDTYPE_TLB);
+
+	//  Primary dispatch interface for CAnyQuitousCtrl
+
+	[ uuid(62FB4649-B6A7-49E5-B77A-73AA98C0FF2F),
+	  helpstring("Dispatch interface for AnyQuitous Control"), hidden ]
+	dispinterface _DAnyQuitous
+	{
+		properties:
+			// NOTE - ClassWizard will maintain property information here.
+			//    Use extreme caution when editing this section.
+			//{{AFX_ODL_PROP(CAnyQuitousCtrl)
+			//}}AFX_ODL_PROP
+
+		methods:
+			// NOTE - ClassWizard will maintain method information here.
+			//    Use extreme caution when editing this section.
+			//{{AFX_ODL_METHOD(CAnyQuitousCtrl)
+			[id(1)] BSTR ChargeInit();
+			[id(2)] BSTR ChargeOne(BSTR randomNum, BSTR strSvr, BSTR money, BSTR PIN);
+			[id(3)] BSTR ChargeTwo(BSTR strR, BSTR strS2);
+			[id(4)] BSTR ChargeComplete();
+			[id(5)] BSTR ReleaseLock();
+			[id(6)] BSTR PurchaseInit();
+			[id(7)] BSTR PurchaseOne(BSTR strPPpsam, BSTR strPSAMID, BSTR strNTpsam, BSTR strMoney, BSTR strS2);
+			[id(8)] BSTR PurchaseComplete(BSTR strDate, BSTR strS2);
+			[id(9)] BSTR RecoveryInit();
+			[id(10)] BSTR RecoveryCompletion(BSTR strNTpsam, BSTR strTRTpsam, BSTR strDate, BSTR strS2);
+			[id(11)] BSTR ReadBalance();
+			//}}AFX_ODL_METHOD
+
+			[id(DISPID_ABOUTBOX)] void AboutBox();
+	};
+
+	//  Event dispatch interface for CAnyQuitousCtrl
+
+	[ uuid(22ACBB91-449F-4832-A675-9FB84F8031A4),
+	  helpstring("Event interface for AnyQuitous Control") ]
+	dispinterface _DAnyQuitousEvents
+	{
+		properties:
+			//  Event interface has no properties
+
+		methods:
+			// NOTE - ClassWizard will maintain event information here.
+			//    Use extreme caution when editing this section.
+			//{{AFX_ODL_EVENT(CAnyQuitousCtrl)
+			//}}AFX_ODL_EVENT
+	};
+
+	//  Class information for CAnyQuitousCtrl
+
+	[ uuid(4EBCE562-938B-43F8-B012-062000CD535A),
+	  helpstring("AnyQuitous Control"), control ]
+	coclass AnyQuitous
+	{
+		[default] dispinterface _DAnyQuitous;
+		[default, source] dispinterface _DAnyQuitousEvents;
+	};
+
+
+	//{{AFX_APPEND_ODL}}
+	//}}AFX_APPEND_ODL}}
+};
