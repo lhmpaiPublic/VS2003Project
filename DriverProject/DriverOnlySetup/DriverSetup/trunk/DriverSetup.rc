@@ -1,0 +1,209 @@
+// Microsoft Visual C++ generated resource script.
+//
+#include "resource.h"
+
+#define APSTUDIO_READONLY_SYMBOLS
+/////////////////////////////////////////////////////////////////////////////
+//
+// Generated from the TEXTINCLUDE 2 resource.
+//
+#include "afxres.h"
+
+/////////////////////////////////////////////////////////////////////////////
+#undef APSTUDIO_READONLY_SYMBOLS
+
+/////////////////////////////////////////////////////////////////////////////
+// 한국어 resources
+
+#if !defined(AFX_RESOURCE_DLL) || defined(AFX_TARG_KOR)
+#ifdef _WIN32
+LANGUAGE LANG_KOREAN, SUBLANG_DEFAULT
+#pragma code_page(949)
+#endif //_WIN32
+
+#ifdef APSTUDIO_INVOKED
+/////////////////////////////////////////////////////////////////////////////
+//
+// TEXTINCLUDE
+//
+
+1 TEXTINCLUDE 
+BEGIN
+    "resource.h\0"
+END
+
+2 TEXTINCLUDE 
+BEGIN
+    "#include ""afxres.h""\r\n"
+    "\0"
+END
+
+3 TEXTINCLUDE 
+BEGIN
+    "#define _AFX_NO_SPLITTER_RESOURCES\r\n"
+    "#define _AFX_NO_OLE_RESOURCES\r\n"
+    "#define _AFX_NO_TRACKER_RESOURCES\r\n"
+    "#define _AFX_NO_PROPERTY_RESOURCES\r\n"
+    "\r\n"
+    "#if !defined(AFX_RESOURCE_DLL) || defined(AFX_TARG_KOR)\r\n"
+    "LANGUAGE 18, 1\r\n"
+    "#pragma code_page(949)\r\n"
+    "#include ""res\\DriverSetup.rc2""  // Microsoft Visual C++에서 편집되지 않은 리소스\r\n"
+    "#include ""afxres.rc""         // 표준 구성 요소\r\n"
+    "#endif\r\n"
+    "\0"
+END
+
+#endif    // APSTUDIO_INVOKED
+
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// Icon
+//
+
+// Icon with lowest ID value placed first to ensure application icon
+// remains consistent on all systems.
+IDR_MAINFRAME           ICON                    "res\\DriverSetup.ico"
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// Dialog
+//
+
+IDD_WIDGETSETUP_DIALOG DIALOGEX 0, 0, 160, 115
+STYLE DS_SETFONT | DS_FIXEDSYS | WS_POPUP | WS_VISIBLE
+EXSTYLE WS_EX_APPWINDOW
+CLASS "DriverSetup"
+FONT 9, "MS Shell Dlg", 0, 0, 0x1
+BEGIN
+    CONTROL         "",IDC_IMAGEANIMATE,"Static",SS_OWNERDRAW,55,51,20,20
+END
+
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// Version
+//
+
+VS_VERSION_INFO VERSIONINFO
+ FILEVERSION 1,0,0,2
+ PRODUCTVERSION 1,0,0,2
+ FILEFLAGSMASK 0x3fL
+#ifdef _DEBUG
+ FILEFLAGS 0x1L
+#else
+ FILEFLAGS 0x0L
+#endif
+ FILEOS 0x4L
+ FILETYPE 0x1L
+ FILESUBTYPE 0x0L
+BEGIN
+    BLOCK "StringFileInfo"
+    BEGIN
+        BLOCK "041203b5"
+        BEGIN
+            VALUE "CompanyName", "AnyQuitous"
+            VALUE "FileDescription", "Setup File"
+            VALUE "FileVersion", "1.0.0.2"
+            VALUE "InternalName", "WidgetSetup.exe"
+            VALUE "LegalCopyright", "TODO: (c) <회사 이름>.  All rights reserved."
+            VALUE "OriginalFilename", "WidgetSetup.exe"
+            VALUE "ProductName", "DriverSetup"
+            VALUE "ProductVersion", "1.0.0.2"
+        END
+    END
+    BLOCK "VarFileInfo"
+    BEGIN
+        VALUE "Translation", 0x412, 949
+    END
+END
+
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// RT_MANIFEST
+//
+
+MANIFEST_RESOURCE_ID    RT_MANIFEST             "DriverSetup.exe.manifest"
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// IMAGE
+//
+
+IDR_IMAG1_1             IMAGE                   "res\\img_1\\1.png"
+IDR_IMAG1_2             IMAGE                   "res\\img_1\\2.png"
+IDR_IMAG1_3             IMAGE                   "res\\img_1\\3.png"
+IDR_IMAG1_4             IMAGE                   "res\\img_1\\4.png"
+IDR_IMAG1_5             IMAGE                   "res\\img_1\\5.png"
+IDR_IMAG1_6             IMAGE                   "res\\img_1\\6.png"
+IDR_IMAG1_7             IMAGE                   "res\\img_1\\7.png"
+IDR_IMAG1_8             IMAGE                   "res\\img_1\\8.png"
+IDR_IMAG1_9             IMAGE                   "res\\img_1\\9.png"
+IDR_IMAG1_10            IMAGE                   "res\\img_1\\10.png"
+IDR_IMAG1_11            IMAGE                   "res\\img_1\\11.png"
+IDR_IMAG1_12            IMAGE                   "res\\img_1\\12.png"
+IDR_IMAG1_13            IMAGE                   "res\\img_1\\13.png"
+IDR_IMAG1_14            IMAGE                   "res\\img_1\\14.png"
+IDR_IMAG1_15            IMAGE                   "res\\img_1\\15.png"
+IDR_IMAG1_16            IMAGE                   "res\\img_1\\16.png"
+IDR_IMAG1_MASK          IMAGE                   "res\\img_1\\mask.png"
+IDR_IMAG2_1             IMAGE                   "res\\img_2\\1.png"
+IDR_IMAG2_2             IMAGE                   "res\\img_2\\2.png"
+IDR_IMAG2_3             IMAGE                   "res\\img_2\\3.png"
+IDR_IMAG2_4             IMAGE                   "res\\img_2\\4.png"
+IDR_IMAG2_5             IMAGE                   "res\\img_2\\5.png"
+IDR_IMAG2_6             IMAGE                   "res\\img_2\\6.png"
+IDR_IMAG2_7             IMAGE                   "res\\img_2\\7.png"
+IDR_IMAG2_8             IMAGE                   "res\\img_2\\8.png"
+IDR_IMAG2_9             IMAGE                   "res\\img_2\\9.png"
+IDR_IMAG2_10            IMAGE                   "res\\img_2\\10.png"
+IDR_IMAG2_11            IMAGE                   "res\\img_2\\11.png"
+IDR_IMAG2_12            IMAGE                   "res\\img_2\\12.png"
+IDR_IMAG2_13            IMAGE                   "res\\img_2\\13.png"
+IDR_IMAG2_14            IMAGE                   "res\\img_2\\14.png"
+IDR_IMAG2_15            IMAGE                   "res\\img_2\\15.png"
+IDR_IMAG2_16            IMAGE                   "res\\img_2\\16.png"
+IDR_IMAG2_MASK          IMAGE                   "res\\img_2\\mask.png"
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// String Table
+//
+
+STRINGTABLE 
+BEGIN
+    IDS_LOADPOS             "1,0,0,0,0,0,0"
+END
+
+STRINGTABLE 
+BEGIN
+    IDS_KLOADPOS            "1,0,0,0,0,0,0"
+END
+
+#endif    // 한국어 resources
+/////////////////////////////////////////////////////////////////////////////
+
+
+
+#ifndef APSTUDIO_INVOKED
+/////////////////////////////////////////////////////////////////////////////
+//
+// Generated from the TEXTINCLUDE 3 resource.
+//
+#define _AFX_NO_SPLITTER_RESOURCES
+#define _AFX_NO_OLE_RESOURCES
+#define _AFX_NO_TRACKER_RESOURCES
+#define _AFX_NO_PROPERTY_RESOURCES
+
+#if !defined(AFX_RESOURCE_DLL) || defined(AFX_TARG_KOR)
+LANGUAGE 18, 1
+#pragma code_page(949)
+#include "res\DriverSetup.rc2"  // Microsoft Visual C++에서 편집되지 않은 리소스
+#include "afxres.rc"         // 표준 구성 요소
+#endif
+
+/////////////////////////////////////////////////////////////////////////////
+#endif    // not APSTUDIO_INVOKED
+
