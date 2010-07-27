@@ -1,0 +1,269 @@
+// SVMassanger.cpp : Defines the class behaviors for the application.
+//
+
+#include "stdafx.h"
+#include "SVMassanger.h"
+#include "staticmyfile.h"
+#include "UDLLControl.h"
+#include "SVMassangerDlg.h"
+#include <initguid.h>
+#include "SVMassanger_i.c"
+
+
+#ifdef _DEBUG
+#define new DEBUG_NEW
+#undef THIS_FILE
+static char THIS_FILE[] = __FILE__;
+#endif
+
+/////////////////////////////////////////////////////////////////////////////
+// CSVMassangerApp
+
+BEGIN_MESSAGE_MAP(CSVMassangerApp, CWinApp)
+	//{{AFX_MSG_MAP(CSVMassangerApp)
+		// NOTE - the ClassWizard will add and remove mapping macros here.
+		//    DO NOT EDIT what you see in these blocks of generated code!
+	//}}AFX_MSG
+	ON_COMMAND(ID_HELP, CWinApp::OnHelp)
+END_MESSAGE_MAP()
+
+/////////////////////////////////////////////////////////////////////////////
+// CSVMassangerApp construction
+
+CSVMassangerApp::CSVMassangerApp()
+{
+	// TODO: add construction code here,
+	// Place all significant initialization in InitInstance
+}
+
+/////////////////////////////////////////////////////////////////////////////
+// The one and only CSVMassangerApp object
+
+CSVMassangerApp theApp;
+
+/////////////////////////////////////////////////////////////////////////////
+// CSVMassangerApp initialization
+//Extern Main 멤버
+STARTUPINFO   CSVMassangerDlg::sInfo; 
+CString       CSVMassangerDlg::mycooper="0000";
+HWND tohwnd;
+BOOL CSVMassangerApp::InitInstance()
+{
+	tohwnd=FindWindow("MainClass", NULL);
+	WNDCLASS wc;
+	::GetClassInfo(AfxGetInstanceHandle(),_T("#32770"),&wc);
+	wc.lpszClassName=_T("MainClass");
+	BOOL b = AfxRegisterClass(&wc);
+	if (!AfxSocketInit())
+	{
+		AfxMessageBox(IDP_SOCKETS_INIT_FAILED);
+		return FALSE;
+	}
+
+	if (!InitATL())
+		return FALSE;
+
+	InitCommonControls();
+	CWinApp::InitInstance();
+	AfxEnableControlContainer();
+
+	CCommandLineInfo cmdInfo;
+	ParseCommandLine(cmdInfo);
+
+	if (cmdInfo.m_bRunEmbedded || cmdInfo.m_bRunAutomated)
+	{
+		return TRUE;
+	}
+
+	/////////////////////////////////// Resist Setting /////////////////////////////////
+	SetRegistryKey(_T("AnyQuitous"));
+
+	// Standard initialization
+	// If you are not using these features and wish to reduce the size
+	//  of your final executable, you should remove from the following
+	//  the specific initialization routines you do not need.
+
+#ifdef _AFXDLL
+	Enable3dControls();			// Call this when using MFC in a shared DLL
+#else
+	Enable3dControlsStatic();	// Call this when linking to MFC statically
+#endif
+	ZeroMemory(&CSVMassangerDlg::sInfo, sizeof(STARTUPINFO));
+	CSVMassangerDlg::sInfo.cb                  = sizeof(STARTUPINFO); 
+	CSVMassangerDlg::sInfo.lpReserved      = NULL; 
+	CSVMassangerDlg::sInfo.lpReserved2    = NULL; 
+	CSVMassangerDlg::sInfo.cbReserved2   = 0; 
+	CSVMassangerDlg::sInfo.lpDesktop       = NULL; 
+	CSVMassangerDlg::sInfo.lpTitle             = NULL; 
+	CSVMassangerDlg::sInfo.dwFlags          = STARTF_USESHOWWINDOW|STARTF_USESTDHANDLES; 
+	CSVMassangerDlg::sInfo.dwX                = 0; 
+	CSVMassangerDlg::sInfo.dwY                = 0; 
+	CSVMassangerDlg::sInfo.dwFillAttribute  = 0; 
+	CSVMassangerDlg::sInfo.wShowWindow = SW_SHOW; 
+
+	CSVMassangerDlg::mycooper = CStaticMyFile::GetHkeyReadStringData(HKEY_CURRENT_USER,"Software\\AnyQuitous\\Poko\\Setting","Cooper");
+	CStaticMyFile::logfile("Poko에서 호출한 제휴사 코드: %s",CSVMassangerDlg::mycooper);
+	
+	//이미지 라이브러리 DLL 로드 제휴사 별로 코드+ImageDll.dll로 호출 할 예정
+	CSVMassangerDlg::hUse  = LoadLibrary(CSVMassangerDlg::mycooper+"ImageDll.dll" );
+	if(CSVMassangerDlg::hUse==NULL)
+	{
+		return FALSE;
+	}
+	CString str;
+	vector<int> data;
+	str.LoadString(CSVMassangerDlg::hUse,POINT_ALPHA);
+	CStaticMyFile::Tokenize((LPSTR)(LPCTSTR)str, data);
+	if(data[0])
+		color=RGB(data[1],data[2],data[3]);
+	if(data.size())
+		data.clear();
+	CSVMassangerDlg dlg;
+	m_pMainWnd = &dlg; 
+	int nResponse = dlg.DoModal();
+	if (nResponse == IDOK)
+	{
+		// TODO: Place code here to handle when the dialog is
+		//  dismissed with OK
+	}
+	else if (nResponse == IDCANCEL)
+	{
+		// TODO: Place code here to handle when the dialog is
+		//  dismissed with Cancel
+	}
+
+	// Since the dialog has been closed, return FALSE so that we exit the
+	//  application, rather than start the application's message pump.
+	return FALSE;
+}
+
+	
+CSVMassangerModule _Module;
+
+BEGIN_OBJECT_MAP(ObjectMap)
+END_OBJECT_MAP()
+
+LONG CSVMassangerModule::Unlock()
+{
+	AfxOleUnlockApp();
+	return 0;
+}
+
+LONG CSVMassangerModule::Lock()
+{
+	AfxOleLockApp();
+	return 1;
+}
+LPCTSTR CSVMassangerModule::FindOneOf(LPCTSTR p1, LPCTSTR p2)
+{
+	while (*p1 != NULL)
+	{
+		LPCTSTR p = p2;
+		while (*p != NULL)
+		{
+			if (*p1 == *p)
+				return CharNext(p1);
+			p = CharNext(p);
+		}
+		p1++;
+	}
+	return NULL;
+}
+
+
+int CSVMassangerApp::ExitInstance()
+{
+	if(!CStaticMyFile::ExistProcess("Poko.exe")&&(tohwnd==NULL))
+	{
+		if(CStaticMyFile::FindFileAndFolder(POKO))
+		{
+			PROCESS_INFORMATION ProcessInfo; 
+			if(!::CreateProcess(POKO, NULL, NULL, NULL, FALSE, 0, NULL,NULL, &CSVMassangerDlg::sInfo, &ProcessInfo))
+			{
+				AfxMessageBox("Can't execute Update.exe program."); 
+			}
+			WaitForInputIdle(ProcessInfo.hProcess, 1000);
+			if(ProcessInfo.hProcess)
+				CloseHandle( ProcessInfo.hProcess );
+			if(ProcessInfo.hThread)
+				CloseHandle( ProcessInfo.hThread );
+		}
+	}
+	if(CSVMassangerDlg::hUse)
+		FreeLibrary(CSVMassangerDlg::hUse);
+	delete CSVMassangerDlg::UDll;
+	CStaticMyFile::logfile("MainPlug 끝");
+	if (m_bATLInited)
+	{
+		_Module.RevokeClassObjects();
+		_Module.Term();
+		CoUninitialize();
+	}
+
+	return CWinApp::ExitInstance();
+
+}
+
+BOOL CSVMassangerApp::InitATL()
+{
+	m_bATLInited = TRUE;
+
+//#if _WIN32_WINNT >= 0x0400
+//	HRESULT hRes = CoInitializeEx(NULL, COINIT_MULTITHREADED);
+//#else
+	HRESULT hRes = CoInitialize(NULL);
+//#endif
+
+	if (FAILED(hRes))
+	{
+		m_bATLInited = FALSE;
+		return FALSE;
+	}
+
+	_Module.Init(ObjectMap, AfxGetInstanceHandle());
+	_Module.dwThreadID = GetCurrentThreadId();
+
+	LPTSTR lpCmdLine = GetCommandLine(); //this line necessary for _ATL_MIN_CRT
+	TCHAR szTokens[] = _T("-/");
+
+	BOOL bRun = TRUE;
+	LPCTSTR lpszToken = _Module.FindOneOf(lpCmdLine, szTokens);
+	while (lpszToken != NULL)
+	{
+		if (lstrcmpi(lpszToken, _T("UnregServer"))==0)
+		{
+			_Module.UpdateRegistryFromResource(IDR_SVMASSANGER, FALSE);
+			_Module.UnregisterServer(TRUE); //TRUE means typelib is unreg'd
+			bRun = FALSE;
+			break;
+		}
+		if (lstrcmpi(lpszToken, _T("RegServer"))==0)
+		{
+			_Module.UpdateRegistryFromResource(IDR_SVMASSANGER, TRUE);
+			_Module.RegisterServer(TRUE);
+			bRun = FALSE;
+			break;
+		}
+		lpszToken = _Module.FindOneOf(lpszToken, szTokens);
+	}
+
+	if (!bRun)
+	{
+		m_bATLInited = FALSE;
+		_Module.Term();
+		CoUninitialize();
+		return FALSE;
+	}
+
+	hRes = _Module.RegisterClassObjects(CLSCTX_LOCAL_SERVER, 
+		REGCLS_MULTIPLEUSE);
+	if (FAILED(hRes))
+	{
+		m_bATLInited = FALSE;
+		CoUninitialize();
+		return FALSE;
+	}	
+
+	return TRUE;
+
+}

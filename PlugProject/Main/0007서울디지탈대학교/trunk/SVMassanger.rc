@@ -1,0 +1,551 @@
+// Microsoft Visual C++ generated resource script.
+//
+#include "resource.h"
+
+#define APSTUDIO_READONLY_SYMBOLS
+/////////////////////////////////////////////////////////////////////////////
+//
+// Generated from the TEXTINCLUDE 2 resource.
+//
+#include "afxres.h"
+
+/////////////////////////////////////////////////////////////////////////////
+#undef APSTUDIO_READONLY_SYMBOLS
+
+/////////////////////////////////////////////////////////////////////////////
+// 한국어 resources
+
+#if !defined(AFX_RESOURCE_DLL) || defined(AFX_TARG_KOR)
+#ifdef _WIN32
+LANGUAGE LANG_KOREAN, SUBLANG_DEFAULT
+#pragma code_page(949)
+#endif //_WIN32
+
+#ifdef APSTUDIO_INVOKED
+/////////////////////////////////////////////////////////////////////////////
+//
+// TEXTINCLUDE
+//
+
+1 TEXTINCLUDE 
+BEGIN
+    "resource.h\0"
+END
+
+2 TEXTINCLUDE 
+BEGIN
+    "#include ""afxres.h""\r\n"
+    "\0"
+END
+
+3 TEXTINCLUDE 
+BEGIN
+    "#define _AFX_NO_SPLITTER_RESOURCES\r\n"
+    "#define _AFX_NO_OLE_RESOURCES\r\n"
+    "#define _AFX_NO_TRACKER_RESOURCES\r\n"
+    "#define _AFX_NO_PROPERTY_RESOURCES\r\n"
+    "\r\n"
+    "#if !defined(AFX_RESOURCE_DLL) || defined(AFX_TARG_KOR)\r\n"
+    "#ifdef _WIN32\r\n"
+    "LANGUAGE 18, 1\r\n"
+    "#pragma code_page(949)\r\n"
+    "#endif //_WIN32\r\n"
+    "#include ""res\\SVMassanger.rc2""  // non-Microsoft Visual C++ edited resources\r\n"
+    "#include ""l.kor\\afxres.rc""          // Standard components\r\n"
+    "#endif\r\n"
+    "\0"
+END
+
+#endif    // APSTUDIO_INVOKED
+
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// Icon
+//
+
+// Icon with lowest ID value placed first to ensure application icon
+// remains consistent on all systems.
+IDR_MAINFRAME           ICON                    "res\\Icon\\main.ico"
+IDI_ANY_HOME            ICON                    "res\\icon\\anyqhelp\\home.ico"
+IDI_GEN_SHARE           ICON                    "res\\Icon\\general\\anyshare.ico"
+IDI_GEN_ANYBIZ          ICON                    "res\\Icon\\general\\anybiz.ico"
+IDI_GEN_DEMO            ICON                    "res\\Icon\\general\\anydemo.ico"
+IDI_GEN_FREE            ICON                    "res\\Icon\\general\\anyfree.ico"
+IDI_GEN_TMILEAGE        ICON                    "res\\Icon\\general\\tmileage.ico"
+IDI_GEN_COUSTOM         ICON                    "res\\Icon\\general\\coustom.ico"
+IDI_GEN_AUTOLOG         ICON                    "res\\Icon\\general\\autolog.ico"
+IDI_GEN_CHARGE          ICON                    "res\\Icon\\general\\charge.ico"
+IDI_GEN_GUIDE           ICON                    "res\\Icon\\general\\guide.ico"
+IDI_GEN_CARD            ICON                    "res\\Icon\\general\\card.ico"
+IDI_GEN_RECHARGE        ICON                    "res\\Icon\\general\\recharge.ico"
+IDI_GEN_INQUIRY         ICON                    "res\\Icon\\general\\inquiry.ico"
+IDI_POP_1               ICON                    "res\\Icon\\pop\\1.ico"
+IDI_POP_2               ICON                    "res\\Icon\\pop\\2.ico"
+IDI_POP_3               ICON                    "res\\Icon\\pop\\3.ico"
+IDI_POP_4               ICON                    "res\\Icon\\pop\\4.ico"
+IDI_SEC_LOCK            ICON                    "res\\Icon\\security\\1.ico"
+IDI_SEC_UNLOCK          ICON                    "res\\Icon\\security\\2.ico"
+IDI_ANY_LICEN           ICON                    "res\\Icon\\anyqhelp\\licen.ico"
+IDI_ANY_VISION          ICON                    "res\\Icon\\anyqhelp\\vision.ico"
+IDI_ANY_ANYQINFO        ICON                    "res\\Icon\\anyqhelp\\anyqinfo.ico"
+IDI_ANY_FAQ             ICON                    "res\\Icon\\anyqhelp\\faq.ico"
+IDI_ANY_PLUGHELP        ICON                    "res\\Icon\\anyqhelp\\plughelp.ico"
+IDI_PUB_CERTIFIND       ICON                    "res\\Icon\\public\\1.ico"
+IDI_PUB_CERTIGUIDE      ICON                    "res\\Icon\\public\\2.ico"
+IDI_HOM_1               ICON                    "res\\Icon\\home\\1.ico"
+IDI_HOM_2               ICON                    "res\\Icon\\home\\2.ico"
+IDI_HOM_3               ICON                    "res\\Icon\\home\\3.ico"
+IDI_HOM_4               ICON                    "res\\Icon\\home\\4.ico"
+IDI_HOM_5               ICON                    "res\\Icon\\home\\5.ico"
+IDI_HOM_6               ICON                    "res\\Icon\\home\\6.ico"
+IDI_HOM_7               ICON                    "res\\Icon\\home\\7.ico"
+IDI_HOM_8               ICON                    "res\\Icon\\home\\8.ico"
+IDI_ANY_BOOST           ICON                    "res\\Icon\\anyqhelp\\boost.ico"
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// Dialog
+//
+
+IDD_ABOUTBOX DIALOGEX 0, 0, 133, 265
+STYLE DS_SETFONT | WS_POPUP | WS_BORDER
+FONT 10, "휴먼둥근헤드라인", 0, 0, 0x0
+BEGIN
+    CONTROL         224,IDC_STATIC,"Static",SS_BITMAP,0,0,132,265
+    LTEXT           "Smart Memory ver 1.0.04.10",IDC_STATIC_ABOUTSTRING,19,
+                    51,96,11
+    CONTROL         "",IDOK,"Button",BS_OWNERDRAW | WS_TABSTOP,91,243,36,18
+END
+
+IDD_SVMASSANGER_DIALOG DIALOGEX 350, 450, 201, 300
+STYLE DS_SETFONT | WS_POPUP | WS_VISIBLE | WS_BORDER
+EXSTYLE WS_EX_CLIENTEDGE | WS_EX_APPWINDOW
+CLASS "MainClass"
+FONT 9, "굴림", 0, 0, 0x1
+BEGIN
+    CONTROL         "",IDC_BUTTON_TMONEY,"Button",BS_OWNERDRAW | BS_FLAT | 
+                    NOT WS_VISIBLE,107,84,82,28
+    CONTROL         "",IDC_BUTTON_CERTI,"Button",BS_OWNERDRAW | BS_FLAT | 
+                    NOT WS_VISIBLE,107,116,82,27
+    CONTROL         "",IDC_BUTTON_PEACE,"Button",BS_OWNERDRAW | BS_FLAT | 
+                    NOT WS_VISIBLE,107,147,82,26
+    CONTROL         "",IDC_BUTTON_ANYQLAND,"Button",BS_OWNERDRAW | BS_FLAT | 
+                    NOT WS_VISIBLE,106,204,82,27
+    CONTROL         "",IDC_BUTTON_HELP,"Button",BS_OWNERDRAW | BS_FLAT | NOT 
+                    WS_VISIBLE,106,235,82,26
+    LISTBOX         IDC_LIST1,13,91,81,173,LBS_OWNERDRAWFIXED | 
+                    LBS_HASSTRINGS | LBS_NOINTEGRALHEIGHT | NOT WS_BORDER | 
+                    WS_VSCROLL | WS_TABSTOP
+    PUSHBUTTON      "Cancel",IDCANCEL,100,284,50,14,NOT WS_VISIBLE
+    CONTROL         "",IDC_STATIC_BACK,"Static",SS_BLACKRECT,0,0,16,15
+    CONTROL         "",IDC_BUTTON_MIN,"Button",BS_OWNERDRAW,154,281,33,14
+    CONTROL         134,IDC_STATIC,"Static",SS_BITMAP,0,0,200,300
+END
+
+IDD_DIALOG_PIN DIALOGEX 0, 0, 143, 101
+STYLE DS_SETFONT | DS_MODALFRAME | WS_POPUP | WS_CLIPSIBLINGS
+EXSTYLE WS_EX_CLIENTEDGE
+FONT 9, "굴림", 0, 0, 0x1
+BEGIN
+    CONTROL         208,IDC_STATIC,"Static",SS_BITMAP,0,0,143,100
+    EDITTEXT        IDC_EDIT_PIN,65,43,62,12,ES_CENTER | ES_PASSWORD
+    CONTROL         "등록/수정",IDC_BUTTON_MODIFY,"Button",BS_OWNERDRAW | 
+                    WS_TABSTOP,13,66,42,15
+    CONTROL         "OK",IDOK,"Button",BS_OWNERDRAW | WS_TABSTOP,76,66,50,14
+END
+
+IDD_DIALOG_INQUIRY DIALOGEX 0, 0, 119, 138
+STYLE DS_SETFONT | WS_POPUP | WS_BORDER
+FONT 9, "굴림", 0, 0, 0x0
+BEGIN
+    CONTROL         179,IDC_STATIC,"Static",SS_BITMAP,0,0,120,140
+    LISTBOX         IDC_LIST1,9,31,102,66,LBS_OWNERDRAWFIXED | 
+                    LBS_HASSTRINGS | LBS_NOINTEGRALHEIGHT | 
+                    LBS_WANTKEYBOARDINPUT | NOT WS_BORDER | WS_TABSTOP
+    PUSHBUTTON      "Cancel",IDCANCEL,109,127,6,6,BS_BITMAP | BS_FLAT | NOT 
+                    WS_VISIBLE
+END
+
+IDD_DIALOG_CARD DIALOGEX 0, 0, 119, 140
+STYLE DS_SETFONT | WS_POPUP | WS_BORDER
+FONT 9, "굴림", 0, 0, 0x0
+BEGIN
+    CONTROL         217,IDC_STATIC,"Static",SS_BITMAP,0,0,120,140
+    PUSHBUTTON      "",IDCANCEL,98,122,6,6,BS_BITMAP | BS_FLAT | NOT 
+                    WS_VISIBLE | NOT WS_TABSTOP
+    LISTBOX         IDC_LIST1,9,31,102,65,LBS_OWNERDRAWFIXED | 
+                    LBS_HASSTRINGS | LBS_NOINTEGRALHEIGHT | 
+                    LBS_WANTKEYBOARDINPUT | NOT WS_BORDER
+END
+
+IDD_DIALOG_POINT DIALOGEX 0, 0, 119, 140
+STYLE DS_SETFONT | WS_POPUP | WS_BORDER
+FONT 9, "굴림", 0, 0, 0x0
+BEGIN
+    CONTROL         188,IDC_STATIC,"Static",SS_BITMAP,0,0,120,140
+    PUSHBUTTON      "",IDCANCEL,109,94,6,6,BS_BITMAP | BS_FLAT | NOT 
+                    WS_VISIBLE
+    LISTBOX         IDC_LIST1,5,30,101,66,LBS_OWNERDRAWFIXED | 
+                    LBS_HASSTRINGS | LBS_NOINTEGRALHEIGHT | 
+                    LBS_WANTKEYBOARDINPUT | NOT WS_BORDER
+END
+
+IDD_DIALOG_AUTOLOGIN DIALOGEX 0, 0, 189, 288
+STYLE DS_SETFONT | WS_POPUP | WS_BORDER
+FONT 9, "굴림", 0, 0, 0x0
+BEGIN
+    CONTROL         255,IDC_STATIC_BACKFALSE,"Static",SS_BITMAP,0,0,189,287
+    CONTROL         209,IDC_STATIC_BACK,"Static",SS_BITMAP,0,0,189,287
+    CONTROL         "저장",IDC_BUTTON_SAVE,"Button",BS_OWNERDRAW | 
+                    WS_TABSTOP,74,264,55,17
+    CONTROL         "취소",IDC_BUTTON_CANCEL,"Button",BS_OWNERDRAW | 
+                    WS_TABSTOP,74,264,45,14
+    EDITTEXT        IDC_EDIT_ID,62,175,101,14,ES_AUTOHSCROLL
+    EDITTEXT        IDC_EDIT_PASS,62,197,101,13,ES_PASSWORD | ES_AUTOHSCROLL
+    EDITTEXT        IDC_EDIT_PASSRETRY,62,219,101,14,ES_PASSWORD | 
+                    ES_AUTOHSCROLL
+    CONTROL         "취소",IDOK,"Button",BS_OWNERDRAW | WS_TABSTOP,131,264,
+                    41,12
+END
+
+IDD_DIALOG_SECURITYDLG DIALOGEX 0, 0, 165, 215
+STYLE DS_SETFONT | WS_POPUP | WS_BORDER
+FONT 10, "System", 0, 0, 0x0
+BEGIN
+    CONTROL         "OK",IDOK,"Button",BS_OWNERDRAW | WS_TABSTOP,115,198,40,
+                    9
+    CONTROL         223,IDC_STATIC,"Static",SS_BITMAP,0,0,165,215
+END
+
+IDD_DIALOG_POPSECURITYDLG DIALOGEX 0, 0, 171, 200
+STYLE DS_SETFONT | WS_POPUP | WS_BORDER
+FONT 9, "굴림", 0, 0, 0x0
+BEGIN
+    CONTROL         229,IDC_STATIC,"Static",SS_BITMAP,0,0,171,200
+    CONTROL         "",IDOK,"Button",BS_OWNERDRAW | BS_FLAT | WS_TABSTOP,114,
+                    177,43,16
+    CONTROL         "",IDC_RADIO_OK,"Button",BS_AUTORADIOBUTTON | WS_GROUP,
+                    36,62,8,8
+    CONTROL         "",IDC_RADIO_CANCEL,"Button",BS_AUTORADIOBUTTON,98,61,8,
+                    10
+    PUSHBUTTON      "찾기",IDC_BUTTON_FIND,109,129,38,13
+    EDITTEXT        IDC_EDIT_PATH,54,114,94,12,ES_AUTOHSCROLL | ES_READONLY
+END
+
+IDD_DIALOG_CUSTOMER DIALOGEX 0, 0, 119, 140
+STYLE DS_SETFONT | WS_POPUP | WS_BORDER
+FONT 9, "굴림", 0, 0, 0x0
+BEGIN
+    CONTROL         219,IDC_STATIC,"Static",SS_BITMAP,0,0,120,140
+    LISTBOX         IDC_LIST1,8,34,104,47,LBS_OWNERDRAWFIXED | 
+                    LBS_HASSTRINGS | LBS_NOINTEGRALHEIGHT | NOT WS_BORDER | 
+                    WS_TABSTOP
+END
+
+IDD_DIALOG_SCINFO DIALOGEX 0, 0, 200, 200
+STYLE DS_SETFONT | WS_POPUP | WS_BORDER
+FONT 9, "굴림체", 0, 0, 0x0
+BEGIN
+    CONTROL         221,IDC_STATIC,"Static",SS_BITMAP,0,0,200,200
+    CONTROL         "OK",IDOK,"Button",BS_OWNERDRAW | BS_FLAT | WS_TABSTOP,
+                    136,178,50,14
+    EDITTEXT        IDC_EDIT_REMAINDER,62,48,77,12,ES_READONLY | NOT 
+                    WS_BORDER
+    EDITTEXT        IDC_EDIT_CARDDIVISION,66,95,77,12,ES_READONLY | NOT 
+                    WS_BORDER
+    EDITTEXT        IDC_EDIT_BUSINESSCODE,68,72,77,12,ES_READONLY | NOT 
+                    WS_BORDER
+    EDITTEXT        IDC_EDIT_CREATECARD,62,116,64,12,ES_READONLY | NOT 
+                    WS_BORDER
+    EDITTEXT        IDC_EDIT_DESTROYCARD,62,142,64,12,ES_READONLY | NOT 
+                    WS_BORDER
+END
+
+IDD_DIALOG_CARDINFO DIALOGEX 0, 0, 171, 200
+STYLE DS_SETFONT | WS_POPUP | WS_BORDER
+FONT 9, "굴림", 0, 0, 0x0
+BEGIN
+    CONTROL         218,IDC_STATIC,"Static",SS_BITMAP,0,0,171,200
+    CONTROL         "OK",IDOK,"Button",BS_OWNERDRAW | WS_TABSTOP,100,133,44,
+                    13
+    EDITTEXT        IDC_EDIT_CARDKIND,68,26,46,12,ES_READONLY | NOT 
+                    WS_BORDER
+    EDITTEXT        IDC_EDIT_COOPERATION,68,44,46,12,ES_READONLY | NOT 
+                    WS_BORDER
+    EDITTEXT        IDC_EDIT_ISSUEYEAR,68,62,46,12,ES_READONLY | NOT 
+                    WS_BORDER
+    EDITTEXT        IDC_EDIT_CHIPNUM,68,96,82,12,ES_READONLY | NOT WS_BORDER
+    EDITTEXT        IDC_EDIT_APPVERSION,68,79,27,12,ES_READONLY | NOT 
+                    WS_BORDER
+END
+
+IDD_DIALOG_TABRESISTDLG DIALOGEX 0, 0, 153, 121
+STYLE DS_SETFONT | DS_MODALFRAME | WS_POPUP | WS_CAPTION | WS_SYSMENU
+CAPTION "Smart Memory"
+FONT 10, "굴림", 0, 0, 0x0
+BEGIN
+    CONTROL         "Tab1",IDC_TAB1,"SysTabControl32",0x0,7,7,139,88
+    PUSHBUTTON      "확인",IDOK,101,97,45,17
+END
+
+IDD_DIALOG_RESIST DIALOGEX 0, 0, 134, 67
+STYLE DS_SETFONT | WS_CHILD | WS_VISIBLE
+EXSTYLE WS_EX_STATICEDGE
+FONT 10, "굴림", 0, 0, 0x1
+BEGIN
+    EDITTEXT        IDC_EDIT_NEWPASS,62,18,65,12,ES_PASSWORD | 
+                    ES_AUTOHSCROLL
+    EDITTEXT        IDC_EDIT_RETRYPASS,62,34,65,12,ES_PASSWORD | 
+                    ES_AUTOHSCROLL
+    LTEXT           "사용할 비밀번호",IDC_STATIC,7,20,49,10
+    LTEXT           "비밀번호 재확인",IDC_STATIC,7,36,49,10
+    PUSHBUTTON      "OK",IDOK,101,56,22,7,NOT WS_VISIBLE
+END
+
+IDD_DIALOG_MODYFY DIALOGEX 0, 0, 134, 67
+STYLE DS_SETFONT | WS_CHILD | WS_VISIBLE
+EXSTYLE WS_EX_STATICEDGE
+FONT 10, "굴림", 0, 0, 0x1
+BEGIN
+    EDITTEXT        IDC_EDIT_NEWPASS,62,29,65,12,ES_PASSWORD | 
+                    ES_AUTOHSCROLL
+    EDITTEXT        IDC_EDIT_RETRYPASS,62,45,65,12,ES_PASSWORD | 
+                    ES_AUTOHSCROLL
+    LTEXT           "사용할 비밀번호",IDC_STATIC,7,31,49,10
+    LTEXT           "비밀번호 재확인",IDC_STATIC,7,47,49,10
+    EDITTEXT        IDC_EDIT_PASSWORD,62,13,65,12,ES_PASSWORD | 
+                    ES_AUTOHSCROLL
+    LTEXT           "현재 비밀번호",IDC_STATIC,10,15,49,10
+    PUSHBUTTON      "OK",IDOK,105,57,22,7,NOT WS_VISIBLE
+END
+
+IDD_DIALOG_CERTIGUIDE DIALOGEX 0, 0, 165, 215
+STYLE DS_SETFONT | WS_POPUP | WS_BORDER
+FONT 10, "System", 0, 0, 0x0
+BEGIN
+    CONTROL         225,IDC_STATIC,"Static",SS_BITMAP,0,0,165,215
+    CONTROL         "OK",IDOK,"Button",BS_OWNERDRAW | WS_TABSTOP,115,198,45,
+                    13
+END
+
+IDD_DIALOG_EVENTPOPUP DIALOGEX 0, 0, 250, 235
+STYLE DS_SETFONT | DS_MODALFRAME | WS_POPUP | WS_CAPTION | WS_SYSMENU
+CAPTION "Smart Memory Event"
+FONT 10, "System", 0, 0, 0x0
+BEGIN
+    CONTROL         263,IDC_STATIC,"Static",SS_BITMAP,0,0,250,235
+END
+
+IDD_DIALOG_MEMORY DIALOGEX 0, 0, 166, 94
+STYLE DS_SETFONT | WS_POPUP | WS_BORDER
+FONT 9, "굴림", 400, 0, 0x81
+BEGIN
+    DEFPUSHBUTTON   "확인",IDOK,28,73,50,14
+    PUSHBUTTON      "취소",IDCANCEL,93,73,50,14
+    GROUPBOX        "Memory Boost",IDC_STATIC,7,7,152,31
+    CONTROL         "비활성화",IDC_RADIO_LOW,"Button",BS_AUTORADIOBUTTON | 
+                    WS_GROUP,35,19,43,13
+    CONTROL         "활성화",IDC_RADIO_HIGH,"Button",BS_AUTORADIOBUTTON,101,
+                    20,34,12
+    LTEXT           "* Memory Boost를 활성화 하실경우\n  스마트 카드 이용에 제한이 있을 수\n  있습니다.",
+                    IDC_STATIC,25,44,117,27
+END
+
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// Version
+//
+
+VS_VERSION_INFO VERSIONINFO
+ FILEVERSION 1,0,4,10
+ PRODUCTVERSION 1,0,4,10
+ FILEFLAGSMASK 0x3fL
+#ifdef _DEBUG
+ FILEFLAGS 0x1L
+#else
+ FILEFLAGS 0x0L
+#endif
+ FILEOS 0x4L
+ FILETYPE 0x1L
+ FILESUBTYPE 0x0L
+BEGIN
+    BLOCK "StringFileInfo"
+    BEGIN
+        BLOCK "041204b0"
+        BEGIN
+            VALUE "CompanyName", "AnyQuitous"
+            VALUE "FileDescription", "Smart Memory 응용 프로그램"
+            VALUE "FileVersion", "1, 0, 4, 10"
+            VALUE "InternalName", "Smart Memory"
+            VALUE "LegalCopyright", "Copyright (C) 2008"
+            VALUE "OriginalFilename", "Poko.EXE"
+            VALUE "ProductName", "Smart Memory 응용 프로그램"
+            VALUE "ProductVersion", "1, 0, 4, 10"
+        END
+    END
+    BLOCK "VarFileInfo"
+    BEGIN
+        VALUE "Translation", 0x412, 1200
+    END
+END
+
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// DESIGNINFO
+//
+
+#ifdef APSTUDIO_INVOKED
+GUIDELINES DESIGNINFO 
+BEGIN
+    IDD_DIALOG_TABRESISTDLG, DIALOG
+    BEGIN
+        LEFTMARGIN, 7
+        RIGHTMARGIN, 146
+        TOPMARGIN, 7
+        BOTTOMMARGIN, 114
+    END
+
+    IDD_DIALOG_RESIST, DIALOG
+    BEGIN
+        LEFTMARGIN, 7
+        RIGHTMARGIN, 127
+        TOPMARGIN, 7
+        BOTTOMMARGIN, 63
+    END
+
+    IDD_DIALOG_MODYFY, DIALOG
+    BEGIN
+        LEFTMARGIN, 7
+        RIGHTMARGIN, 127
+        TOPMARGIN, 7
+        BOTTOMMARGIN, 64
+    END
+
+    IDD_DIALOG_MEMORY, DIALOG
+    BEGIN
+        LEFTMARGIN, 7
+        RIGHTMARGIN, 159
+        TOPMARGIN, 7
+        BOTTOMMARGIN, 87
+    END
+END
+#endif    // APSTUDIO_INVOKED
+
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// Bitmap
+//
+
+IDB_MAINUI              BITMAP                  "res\\bmp\\mainui.bmp"
+IDB_POP_START           BITMAP                  "res\\start.bmp"
+IDB_POP_INQUIRY         BITMAP                  "res\\bmp\\popup\\인터넷조회팝업.bmp"
+IDB_POP_CARDRECORD      BITMAP                  "res\\bmp\\popup\\카드등록팝업.bmp"
+IDB_POP_POINT           BITMAP                  "res\\bmp\\popup\\제휴포인트팝업.bmp"
+IDB_BUTTON_INTERMONEY   BITMAP                  "res\\bmp\\button\\tmoney.bmp"
+IDB_BUTTON_ANYQTOWN     BITMAP                  "res\\bmp\\button\\anyqland.bmp"
+IDB_BUTTON_COMSECURITY  BITMAP                  "res\\bmp\\button\\ceti.bmp"
+IDB_BUTTON_HELP         BITMAP                  "res\\bmp\\button\\help.bmp"
+IDB_BUTTON_PUBLIC       BITMAP                  "res\\bmp\\button\\incuiry.bmp"
+IDB_BUTTON_EXIT         BITMAP                  "res\\bmp\\button\\Quit.bmp"
+IDB_PIN                 BITMAP                  "res\\bmp\\pin.bmp"
+IDB_POP_AUTOLOGIN       BITMAP                  "res\\bmp\\popup\\Autologin.bmp"
+IDB_BUTTON_OK           BITMAP                  "res\\bmp\\button\\okbutton.bmp"
+IDB_BUTTON_MODIFY       BITMAP                  "res\\bmp\\button\\modifybutton.bmp"
+IDB_POP_CARDINFO        BITMAP                  "res\\bmp\\popup\\고유번호조회.bmp"
+IDB_POP_CUSTOM          BITMAP                  "res\\bmp\\popup\\고객센터.bmp"
+IDB_POP_THELP           BITMAP                  "res\\bmp\\popup\\도움말.bmp"
+IDB_POP_TCARDINFO       BITMAP                  "res\\bmp\\popup\\카드번호조회.bmp"
+IDB_POP_SECUHELP        BITMAP                  "res\\bmp\\popup\\화면보호.bmp"
+IDB_POP_ANYQINFO        BITMAP                  "res\\bmp\\popup\\AnyQVer.bmp"
+IDB_BUTTON_SAVE         BITMAP                  "res\\bmp\\button\\savebutton.bmp"
+IDB_BUTTON_DISSELECT    BITMAP                  "res\\bmp\\button\\buttoncancel.bmp"
+IDB_POP_AUTOLOGINFALSE  BITMAP                  "res\\bmp\\popup\\Autologin1.bmp"
+IDB_POP_PUBLICGUIDE     BITMAP                  "res\\bmp\\popup\\certiguide.bmp"
+IDB_POP_EVENT           BITMAP                  "res\\bmp\\popup\\popup.bmp"
+IDB_POP_SECUOPTION      BITMAP                  "res\\bmp\\popup\\환경설정.bmp"
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// REGISTRY
+//
+
+IDR_SVMASSANGER         REGISTRY                "SVMassanger.rgs"
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// Menu
+//
+
+IDR_MENU1 MENU 
+BEGIN
+    POPUP "Menu"
+    BEGIN
+        MENUITEM "열기",                        IDD_MENU_OPEN
+        MENUITEM "최소화",                      IDD_MENU_MIN
+        MENUITEM SEPARATOR
+        MENUITEM "종료",                        IDD_MENU_EXIT
+    END
+END
+
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// GIF
+//
+
+IDR_GIF2                GIF                     "res\\gif\\070123_PokoUSBPlusMain-1.gif"
+IDR_GIF3                GIF                     "res\\gif\\070123_PokoUSBPlusMain-2.gif"
+IDR_GIF5                GIF                     "res\\gif\\070123_PokoUSBPlusMain-4.gif"
+IDR_GIF6                GIF                     "res\\gif\\070123_PokoUSBPlusMain-5.gif"
+IDR_GIF1                GIF                     "res\\gif\\070123_PokoUSBPlusMain-6.gif"
+IDR_GIF4                GIF                     "res\\gif\\070123_PokoUSBPlusMain-3.gif"
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// Cursor
+//
+
+IDC_CURSOR1             CURSOR                  "res\\harrow.cur"
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// String Table
+//
+
+STRINGTABLE 
+BEGIN
+    IDS_ABOUTBOX            "SVMassanger 정보(&A)..."
+    IDP_SOCKETS_INIT_FAILED "Windows 소켓 초기화에 실패하였습니다."
+END
+
+#endif    // 한국어 resources
+/////////////////////////////////////////////////////////////////////////////
+
+
+
+#ifndef APSTUDIO_INVOKED
+/////////////////////////////////////////////////////////////////////////////
+//
+// Generated from the TEXTINCLUDE 3 resource.
+//
+#define _AFX_NO_SPLITTER_RESOURCES
+#define _AFX_NO_OLE_RESOURCES
+#define _AFX_NO_TRACKER_RESOURCES
+#define _AFX_NO_PROPERTY_RESOURCES
+
+#if !defined(AFX_RESOURCE_DLL) || defined(AFX_TARG_KOR)
+#ifdef _WIN32
+LANGUAGE 18, 1
+#pragma code_page(949)
+#endif //_WIN32
+#include "res\SVMassanger.rc2"  // non-Microsoft Visual C++ edited resources
+#include "l.kor\afxres.rc"          // Standard components
+#endif
+
+/////////////////////////////////////////////////////////////////////////////
+#endif    // not APSTUDIO_INVOKED
+

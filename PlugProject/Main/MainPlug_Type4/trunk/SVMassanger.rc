@@ -1,0 +1,445 @@
+// Microsoft Visual C++ generated resource script.
+//
+#include "resource.h"
+
+#define APSTUDIO_READONLY_SYMBOLS
+/////////////////////////////////////////////////////////////////////////////
+//
+// Generated from the TEXTINCLUDE 2 resource.
+//
+#include "afxres.h"
+
+/////////////////////////////////////////////////////////////////////////////
+#undef APSTUDIO_READONLY_SYMBOLS
+
+/////////////////////////////////////////////////////////////////////////////
+// 한국어 resources
+
+#if !defined(AFX_RESOURCE_DLL) || defined(AFX_TARG_KOR)
+#ifdef _WIN32
+LANGUAGE LANG_KOREAN, SUBLANG_DEFAULT
+#pragma code_page(949)
+#endif //_WIN32
+
+#ifdef APSTUDIO_INVOKED
+/////////////////////////////////////////////////////////////////////////////
+//
+// TEXTINCLUDE
+//
+
+1 TEXTINCLUDE 
+BEGIN
+    "resource.h\0"
+END
+
+2 TEXTINCLUDE 
+BEGIN
+    "#include ""afxres.h""\r\n"
+    "\0"
+END
+
+3 TEXTINCLUDE 
+BEGIN
+    "#define _AFX_NO_SPLITTER_RESOURCES\r\n"
+    "#define _AFX_NO_OLE_RESOURCES\r\n"
+    "#define _AFX_NO_TRACKER_RESOURCES\r\n"
+    "#define _AFX_NO_PROPERTY_RESOURCES\r\n"
+    "\r\n"
+    "#if !defined(AFX_RESOURCE_DLL) || defined(AFX_TARG_KOR)\r\n"
+    "#ifdef _WIN32\r\n"
+    "LANGUAGE 18, 1\r\n"
+    "#pragma code_page(949)\r\n"
+    "#endif //_WIN32\r\n"
+    "#include ""res\\SVMassanger.rc2""  // non-Microsoft Visual C++ edited resources\r\n"
+    "#include ""l.kor\\afxres.rc""          // Standard components\r\n"
+    "#endif\r\n"
+    "\0"
+END
+
+#endif    // APSTUDIO_INVOKED
+
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// Dialog
+//
+
+IDD_ABOUTBOX DIALOGEX 0, 0, 133, 265
+STYLE DS_SETFONT | DS_SETFOREGROUND | WS_POPUP
+FONT 10, "휴먼둥근헤드라인", 0, 0, 0x0
+BEGIN
+    CONTROL         "",IDC_STATIC_ANYQINFO,"Static",SS_BITMAP,0,0,9,13
+    LTEXT           "Plug ver 1.0.04.10",IDC_STATIC_ABOUTSTRING,19,51,96,11
+    CONTROL         "",IDOK,"Button",BS_OWNERDRAW | WS_TABSTOP,91,243,36,18
+END
+
+IDD_SVMASSANGER_DIALOG DIALOGEX 350, 450, 203, 303
+STYLE DS_ABSALIGN | DS_SETFONT | DS_3DLOOK | WS_POPUP | WS_VISIBLE
+CLASS "MainClass"
+FONT 9, "굴림", 0, 0, 0x1
+BEGIN
+    LISTBOX         IDC_LIST1,13,91,81,173,LBS_OWNERDRAWFIXED | 
+                    LBS_HASSTRINGS | LBS_NOINTEGRALHEIGHT | NOT WS_BORDER | 
+                    WS_VSCROLL | WS_TABSTOP
+    CONTROL         "",IDC_STATIC_LISTMENU,"Static",SS_BLACKRECT,0,0,16,15
+    CONTROL         "",IDC_BUTTON_MIN,"Button",BS_OWNERDRAW,154,303,33,14
+    CONTROL         "",IDC_STATIC_MAINUI,"Static",SS_BITMAP,0,0,13,14
+    PUSHBUTTON      "Cancel",IDCANCEL,100,284,50,14,NOT WS_VISIBLE
+END
+
+IDD_DIALOG_PIN DIALOGEX 0, 0, 143, 101
+STYLE DS_SETFONT | DS_SETFOREGROUND | WS_POPUP | WS_VISIBLE
+FONT 9, "굴림", 0, 0, 0x1
+BEGIN
+    CONTROL         "",IDC_STATIC_PIN,"Static",SS_BITMAP,0,0,13,14
+    EDITTEXT        IDC_EDIT_PIN,65,43,62,12,ES_CENTER | ES_PASSWORD
+    CONTROL         "등록/수정",IDC_BUTTON_MODIFY,"Button",BS_OWNERDRAW | 
+                    WS_TABSTOP,16,69,42,15
+    CONTROL         "OK",IDOK,"Button",BS_OWNERDRAW | WS_TABSTOP,74,69,50,14
+END
+
+IDD_DIALOG_INQUIRY DIALOGEX 0, 0, 119, 138
+STYLE DS_SETFONT | WS_POPUP | WS_BORDER
+FONT 9, "굴림", 0, 0, 0x0
+BEGIN
+    CONTROL         "",IDC_STATIC_INQUIRY,"Static",SS_BITMAP,0,0,13,14
+    LISTBOX         IDC_LIST1,9,31,102,66,LBS_OWNERDRAWFIXED | 
+                    LBS_HASSTRINGS | LBS_NOINTEGRALHEIGHT | 
+                    LBS_WANTKEYBOARDINPUT | NOT WS_BORDER | WS_TABSTOP
+    PUSHBUTTON      "Cancel",IDCANCEL,109,127,6,6,BS_BITMAP | BS_FLAT | NOT 
+                    WS_VISIBLE
+END
+
+IDD_DIALOG_CARD DIALOGEX 0, 0, 119, 140
+STYLE DS_SETFONT | WS_POPUP | WS_BORDER
+FONT 9, "굴림", 0, 0, 0x0
+BEGIN
+    CONTROL         "",IDC_STATIC_CARD,"Static",SS_BITMAP,0,0,13,14
+    PUSHBUTTON      "",IDCANCEL,98,122,6,6,BS_BITMAP | BS_FLAT | NOT 
+                    WS_VISIBLE | NOT WS_TABSTOP
+    LISTBOX         IDC_LIST1,9,31,102,65,LBS_OWNERDRAWFIXED | 
+                    LBS_HASSTRINGS | LBS_NOINTEGRALHEIGHT | 
+                    LBS_WANTKEYBOARDINPUT | NOT WS_BORDER
+END
+
+IDD_DIALOG_POINT DIALOGEX 0, 0, 119, 140
+STYLE DS_SETFONT | WS_POPUP | WS_BORDER
+FONT 9, "굴림", 0, 0, 0x0
+BEGIN
+    CONTROL         "",IDC_STATIC_POINT,"Static",SS_BITMAP,0,0,13,14
+    PUSHBUTTON      "",IDCANCEL,109,94,6,6,BS_BITMAP | BS_FLAT | NOT 
+                    WS_VISIBLE
+    LISTBOX         IDC_LIST1,5,30,101,66,LBS_OWNERDRAWFIXED | 
+                    LBS_HASSTRINGS | LBS_NOINTEGRALHEIGHT | 
+                    LBS_WANTKEYBOARDINPUT | NOT WS_BORDER
+END
+
+IDD_DIALOG_SECURITYDLG DIALOGEX 0, 0, 165, 215
+STYLE DS_SETFONT | DS_SETFOREGROUND | WS_POPUP
+FONT 10, "System", 0, 0, 0x0
+BEGIN
+    CONTROL         "OK",IDOK,"Button",BS_OWNERDRAW | WS_TABSTOP,115,198,40,
+                    9
+    CONTROL         "",IDC_STATIC_SECURITYINFO,"Static",SS_BITMAP,0,0,11,11
+END
+
+IDD_DIALOG_POPSECURITYDLG DIALOGEX 0, 0, 171, 200
+STYLE DS_SETFONT | DS_SETFOREGROUND | WS_POPUP | WS_VISIBLE
+FONT 9, "굴림", 0, 0, 0x0
+BEGIN
+    CONTROL         "",IDC_STATIC_SECURITY,"Static",SS_BITMAP,0,0,13,14
+    CONTROL         "",IDOK,"Button",BS_OWNERDRAW | BS_FLAT | WS_TABSTOP,114,
+                    177,43,16
+    CONTROL         "",IDC_RADIO_OK,"Button",BS_AUTORADIOBUTTON | WS_GROUP,
+                    36,62,8,8
+    CONTROL         "",IDC_RADIO_CANCEL,"Button",BS_AUTORADIOBUTTON,98,61,8,
+                    10
+    PUSHBUTTON      "찾기",IDC_BUTTON_FIND,109,129,38,13
+    EDITTEXT        IDC_EDIT_PATH,54,114,94,12,ES_AUTOHSCROLL | ES_READONLY
+END
+
+IDD_DIALOG_CUSTOMER DIALOGEX 0, 0, 119, 140
+STYLE DS_SETFONT | WS_POPUP | WS_BORDER
+FONT 9, "굴림", 0, 0, 0x0
+BEGIN
+    CONTROL         "",IDC_STATIC_CUSTOMER,"Static",SS_BITMAP,0,0,13,14
+    LISTBOX         IDC_LIST1,8,34,104,47,LBS_OWNERDRAWFIXED | 
+                    LBS_HASSTRINGS | LBS_NOINTEGRALHEIGHT | NOT WS_BORDER | 
+                    WS_TABSTOP
+END
+
+IDD_DIALOG_SCINFO DIALOGEX 0, 0, 200, 200
+STYLE DS_SETFONT | DS_SETFOREGROUND | WS_POPUP
+FONT 9, "굴림체", 0, 0, 0x0
+BEGIN
+    CONTROL         "",IDC_STATIC_SCINFO,"Static",SS_BITMAP,0,0,15,14
+    CONTROL         "OK",IDOK,"Button",BS_OWNERDRAW | BS_FLAT | WS_TABSTOP,
+                    136,178,50,14
+    EDITTEXT        IDC_EDIT_REMAINDER,62,48,77,12,ES_READONLY | NOT 
+                    WS_BORDER
+    EDITTEXT        IDC_EDIT_CARDDIVISION,66,95,77,12,ES_READONLY | NOT 
+                    WS_BORDER
+    EDITTEXT        IDC_EDIT_BUSINESSCODE,68,72,77,12,ES_READONLY | NOT 
+                    WS_BORDER
+    EDITTEXT        IDC_EDIT_CREATECARD,62,116,64,12,ES_READONLY | NOT 
+                    WS_BORDER
+    EDITTEXT        IDC_EDIT_DESTROYCARD,62,142,64,12,ES_READONLY | NOT 
+                    WS_BORDER
+END
+
+IDD_DIALOG_CARDINFO DIALOGEX 0, 0, 171, 200
+STYLE DS_SETFONT | DS_SETFOREGROUND | WS_POPUP
+FONT 9, "굴림", 0, 0, 0x0
+BEGIN
+    CONTROL         "",IDC_STATIC_CARDINFO,"Static",SS_BITMAP,0,0,13,14
+    CONTROL         "OK",IDOK,"Button",BS_OWNERDRAW | WS_TABSTOP,100,133,44,
+                    13
+    EDITTEXT        IDC_EDIT_CARDKIND,68,26,46,12,ES_READONLY | NOT 
+                    WS_BORDER
+    EDITTEXT        IDC_EDIT_COOPERATION,68,44,46,12,ES_READONLY | NOT 
+                    WS_BORDER
+    EDITTEXT        IDC_EDIT_ISSUEYEAR,68,62,46,12,ES_READONLY | NOT 
+                    WS_BORDER
+    EDITTEXT        IDC_EDIT_CHIPNUM,68,96,82,12,ES_READONLY | NOT WS_BORDER
+    EDITTEXT        IDC_EDIT_APPVERSION,68,79,27,12,ES_READONLY | NOT 
+                    WS_BORDER
+END
+
+IDD_DIALOG_TABRESISTDLG DIALOGEX 0, 0, 153, 121
+STYLE DS_SETFONT | DS_MODALFRAME | WS_POPUP | WS_CAPTION | WS_SYSMENU
+CAPTION "비밀번호등록수정"
+FONT 10, "굴림", 0, 0, 0x0
+BEGIN
+    CONTROL         "Tab1",IDC_TAB1,"SysTabControl32",0x0,7,7,139,88
+    PUSHBUTTON      "확인",IDOK,101,97,45,17
+END
+
+IDD_DIALOG_RESIST DIALOGEX 0, 0, 134, 67
+STYLE DS_SETFONT | WS_CHILD | WS_VISIBLE
+EXSTYLE WS_EX_STATICEDGE
+FONT 10, "굴림", 0, 0, 0x1
+BEGIN
+    EDITTEXT        IDC_EDIT_NEWPASS,62,18,65,12,ES_PASSWORD | 
+                    ES_AUTOHSCROLL
+    EDITTEXT        IDC_EDIT_RETRYPASS,62,34,65,12,ES_PASSWORD | 
+                    ES_AUTOHSCROLL
+    LTEXT           "사용할 비밀번호",IDC_STATIC,7,20,49,10
+    LTEXT           "비밀번호 재확인",IDC_STATIC,7,36,49,10
+    PUSHBUTTON      "OK",IDOK,101,56,22,7,NOT WS_VISIBLE
+END
+
+IDD_DIALOG_MODYFY DIALOGEX 0, 0, 134, 67
+STYLE DS_SETFONT | WS_CHILD | WS_VISIBLE
+EXSTYLE WS_EX_STATICEDGE
+FONT 10, "굴림", 0, 0, 0x1
+BEGIN
+    EDITTEXT        IDC_EDIT_NEWPASS,62,29,65,12,ES_PASSWORD | 
+                    ES_AUTOHSCROLL
+    EDITTEXT        IDC_EDIT_RETRYPASS,62,45,65,12,ES_PASSWORD | 
+                    ES_AUTOHSCROLL
+    LTEXT           "사용할 비밀번호",IDC_STATIC,7,31,49,10
+    LTEXT           "비밀번호 재확인",IDC_STATIC,7,47,49,10
+    EDITTEXT        IDC_EDIT_PASSWORD,62,13,65,12,ES_PASSWORD | 
+                    ES_AUTOHSCROLL
+    LTEXT           "현재 비밀번호",IDC_STATIC,10,15,49,10
+    PUSHBUTTON      "OK",IDOK,105,57,22,7,NOT WS_VISIBLE
+END
+
+IDD_DIALOG_CERTIGUIDE DIALOGEX 0, 0, 165, 215
+STYLE DS_SETFONT | DS_SETFOREGROUND | WS_POPUP
+FONT 10, "System", 0, 0, 0x0
+BEGIN
+    CONTROL         "",IDC_STATIC_CERTIGUIDE,"Static",SS_BITMAP,0,0,11,11
+    CONTROL         "OK",IDOK,"Button",BS_OWNERDRAW | WS_TABSTOP,115,198,45,
+                    13
+END
+
+IDD_DIALOG_MEMORY DIALOGEX 0, 0, 166, 94
+STYLE DS_SETFONT | WS_POPUP | WS_BORDER
+FONT 9, "굴림", 400, 0, 0x81
+BEGIN
+    DEFPUSHBUTTON   "확인",IDOK,28,73,50,14
+    PUSHBUTTON      "취소",IDCANCEL,93,73,50,14
+    GROUPBOX        "Memory Boost",IDC_STATIC,7,7,152,31
+    CONTROL         "Nomal",IDC_RADIO_LOW,"Button",BS_AUTORADIOBUTTON | 
+                    WS_GROUP,35,19,43,13
+    CONTROL         "Speed",IDC_RADIO_HIGH,"Button",BS_AUTORADIOBUTTON,101,
+                    20,34,12
+    LTEXT           "* Memory Boost를 활성화 하실경우\n  스마트 카드 이용에 제한이 있을 수\n  있습니다.",
+                    IDC_STATIC,25,44,117,27
+END
+
+IDD_DIALOG_SEUCURITYMAIN DIALOGEX 0, 0, 1023, 769
+STYLE DS_SYSMODAL | DS_SETFONT | WS_POPUP | WS_VISIBLE | WS_BORDER
+EXSTYLE WS_EX_CLIENTEDGE
+FONT 9, "굴림", 0, 0, 0x1
+BEGIN
+END
+
+IDD_DIALOG_SECURITYPASSPIN DIALOGEX 0, 0, 143, 100
+STYLE DS_SYSMODAL | DS_SETFONT | DS_SETFOREGROUND | WS_POPUP
+FONT 9, "굴림", 0, 0, 0x0
+BEGIN
+    CONTROL         "",IDC_STATIC_PASSPIN,"Static",SS_BITMAP,0,0,13,14
+    EDITTEXT        IDC_EDIT_PASS,65,43,61,12,ES_CENTER | ES_PASSWORD | 
+                    ES_AUTOHSCROLL
+    CONTROL         "OK",IDOK,"Button",BS_OWNERDRAW | WS_TABSTOP,46,67,46,13
+END
+
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// Version
+//
+
+VS_VERSION_INFO VERSIONINFO
+ FILEVERSION 1,0,4,10
+ PRODUCTVERSION 1,0,4,10
+ FILEFLAGSMASK 0x3fL
+#ifdef _DEBUG
+ FILEFLAGS 0x1L
+#else
+ FILEFLAGS 0x0L
+#endif
+ FILEOS 0x4L
+ FILETYPE 0x1L
+ FILESUBTYPE 0x0L
+BEGIN
+    BLOCK "StringFileInfo"
+    BEGIN
+        BLOCK "041204b0"
+        BEGIN
+            VALUE "CompanyName", "AnyQuitous"
+            VALUE "FileDescription", "MainPlug 응용 프로그램"
+            VALUE "FileVersion", "1, 0, 4, 10"
+            VALUE "InternalName", "MainPlug"
+            VALUE "LegalCopyright", "Copyright (C) 2008"
+            VALUE "OriginalFilename", "PokoUSB.EXE"
+            VALUE "ProductName", "Plug 응용 프로그램"
+            VALUE "ProductVersion", "1, 0, 4, 10"
+        END
+    END
+    BLOCK "VarFileInfo"
+    BEGIN
+        VALUE "Translation", 0x412, 1200
+    END
+END
+
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// DESIGNINFO
+//
+
+#ifdef APSTUDIO_INVOKED
+GUIDELINES DESIGNINFO 
+BEGIN
+    IDD_SVMASSANGER_DIALOG, DIALOG
+    BEGIN
+        BOTTOMMARGIN, 302
+    END
+
+    IDD_DIALOG_TABRESISTDLG, DIALOG
+    BEGIN
+        LEFTMARGIN, 7
+        RIGHTMARGIN, 146
+        TOPMARGIN, 7
+        BOTTOMMARGIN, 114
+    END
+
+    IDD_DIALOG_RESIST, DIALOG
+    BEGIN
+        LEFTMARGIN, 7
+        RIGHTMARGIN, 127
+        TOPMARGIN, 7
+        BOTTOMMARGIN, 63
+    END
+
+    IDD_DIALOG_MODYFY, DIALOG
+    BEGIN
+        LEFTMARGIN, 7
+        RIGHTMARGIN, 127
+        TOPMARGIN, 7
+        BOTTOMMARGIN, 64
+    END
+
+    IDD_DIALOG_MEMORY, DIALOG
+    BEGIN
+        LEFTMARGIN, 7
+        RIGHTMARGIN, 159
+        TOPMARGIN, 7
+        BOTTOMMARGIN, 87
+    END
+END
+#endif    // APSTUDIO_INVOKED
+
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// REGISTRY
+//
+
+IDR_SVMASSANGER         REGISTRY                "SVMassanger.rgs"
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// Menu
+//
+
+IDR_MENU1 MENU 
+BEGIN
+    POPUP "Menu"
+    BEGIN
+        MENUITEM "열기",                        IDD_MENU_OPEN
+        MENUITEM "최소화",                      IDD_MENU_MIN
+        MENUITEM SEPARATOR
+        MENUITEM "종료",                        IDD_MENU_EXIT
+    END
+END
+
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// Cursor
+//
+
+IDC_CURSOR1             CURSOR                  "res\\harrow.cur"
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// String Table
+//
+
+STRINGTABLE 
+BEGIN
+    IDS_ABOUTBOX            "SVMassanger 정보(&A)..."
+    IDP_SOCKETS_INIT_FAILED "Windows 소켓 초기화에 실패하였습니다."
+END
+
+#endif    // 한국어 resources
+/////////////////////////////////////////////////////////////////////////////
+
+
+
+#ifndef APSTUDIO_INVOKED
+/////////////////////////////////////////////////////////////////////////////
+//
+// Generated from the TEXTINCLUDE 3 resource.
+//
+#define _AFX_NO_SPLITTER_RESOURCES
+#define _AFX_NO_OLE_RESOURCES
+#define _AFX_NO_TRACKER_RESOURCES
+#define _AFX_NO_PROPERTY_RESOURCES
+
+#if !defined(AFX_RESOURCE_DLL) || defined(AFX_TARG_KOR)
+#ifdef _WIN32
+LANGUAGE 18, 1
+#pragma code_page(949)
+#endif //_WIN32
+#include "res\SVMassanger.rc2"  // non-Microsoft Visual C++ edited resources
+#include "l.kor\afxres.rc"          // Standard components
+#endif
+
+/////////////////////////////////////////////////////////////////////////////
+#endif    // not APSTUDIO_INVOKED
+

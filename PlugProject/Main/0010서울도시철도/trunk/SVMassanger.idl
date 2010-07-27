@@ -1,0 +1,19 @@
+
+	// SVMassanger.idl : IDL source for SVMassanger.exe
+//
+// This file will be processed by the MIDL tool to
+// produce the type library (SVMassanger.tlb) and marshalling code.
+import "oaidl.idl";
+import "ocidl.idl";
+[
+	uuid(137E1392-C8B5-47E6-BC1A-9BB89287E0BF),
+	version(1.0),
+	helpstring("SVMassanger 1.0 Type Library")
+]
+library SVMassangerLib
+{
+	importlib("stdole32.tlb");
+	importlib("stdole2.tlb");
+};
+
+	

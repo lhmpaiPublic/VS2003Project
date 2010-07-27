@@ -1,0 +1,58 @@
+#if !defined(AFX_TABRESIST_H__924CEE4C_1D8F_4885_969D_0AAED9278EDF__INCLUDED_)
+#define AFX_TABRESIST_H__924CEE4C_1D8F_4885_969D_0AAED9278EDF__INCLUDED_
+
+#if _MSC_VER > 1000
+#pragma once
+#endif // _MSC_VER > 1000
+
+//
+
+/////////////////////////////////////////////////////////////////////////////
+// CTabResist dialog
+class CXTabCtrl;
+class CTabResist : public CDialog
+{
+// Construction
+public:
+	CTabResist(CWnd* pParent = NULL);   // standard constructor
+	CXTabCtrl* m_pTab;
+	bool ChangePin();
+	BOOL AccessFlag(CString sendpin);
+	BOOL BeforePWSSave(CString pw);
+
+// Dialog Data
+	//{{AFX_DATA(CTabResist)
+	enum { IDD = IDD_DIALOG_RESIST };
+	CString	m_editNewPass;
+	CString	m_editRePass;
+	//}}AFX_DATA
+
+
+// Overrides
+	// ClassWizard generated virtual function overrides
+	//{{AFX_VIRTUAL(CTabResist)
+	public:
+	protected:
+	virtual void DoDataExchange(CDataExchange* pDX);    // DDX/DDV support
+	//}}AFX_VIRTUAL
+
+// Implementation
+protected:
+	// Generated message map functions
+	//{{AFX_MSG(CTabResist)
+	virtual void OnCancel();
+	virtual void OnOK();
+	//}}AFX_MSG
+	DECLARE_MESSAGE_MAP()
+	//패스워드를 사용할수 있는 가를 먼저 검사한다(8자리인가 특수문자를 썻는가 0으로 시작하는 가등등)
+	bool checkSCardPWD(CString oldpass, CString newpass, CString repass);
+	//특수문자가 있는가 검사하는 함수다
+	bool specialletters(CString tex);
+	//Applet 패스워드를 바꾼다
+	BOOL ChangeAppletPWD(CString oldpass, CString newpass);
+};
+
+//{{AFX_INSERT_LOCATION}}
+// Microsoft Visual C++ will insert additional declarations immediately before the previous line.
+
+#endif // !defined(AFX_TABRESIST_H__924CEE4C_1D8F_4885_969D_0AAED9278EDF__INCLUDED_)
