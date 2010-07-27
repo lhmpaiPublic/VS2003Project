@@ -1,0 +1,11 @@
+HKCR
+{
+	NoRemove AppID
+	{
+		{DC51992D-CE5A-4824-BB77-D9E0E96710EB} = s 'PokoUSB'
+		'PokoUSB.EXE.EXE'
+		{
+			val AppID = s {DC51992D-CE5A-4824-BB77-D9E0E96710EB}
+		}
+	}
+}

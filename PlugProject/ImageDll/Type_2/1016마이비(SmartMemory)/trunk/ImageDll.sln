@@ -1,0 +1,21 @@
+Microsoft Visual Studio Solution File, Format Version 8.00
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "ImageDll", "ImageDll.vcproj", "{BB79E9C5-FE6C-4FBD-96BC-7FAAB58F8AFC}"
+	ProjectSection(ProjectDependencies) = postProject
+	EndProjectSection
+EndProject
+Global
+	GlobalSection(SolutionConfiguration) = preSolution
+		Debug = Debug
+		Release = Release
+	EndGlobalSection
+	GlobalSection(ProjectConfiguration) = postSolution
+		{BB79E9C5-FE6C-4FBD-96BC-7FAAB58F8AFC}.Debug.ActiveCfg = Debug|Win32
+		{BB79E9C5-FE6C-4FBD-96BC-7FAAB58F8AFC}.Debug.Build.0 = Debug|Win32
+		{BB79E9C5-FE6C-4FBD-96BC-7FAAB58F8AFC}.Release.ActiveCfg = Release|Win32
+		{BB79E9C5-FE6C-4FBD-96BC-7FAAB58F8AFC}.Release.Build.0 = Release|Win32
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+	EndGlobalSection
+	GlobalSection(ExtensibilityAddIns) = postSolution
+	EndGlobalSection
+EndGlobal

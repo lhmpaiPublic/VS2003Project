@@ -1,0 +1,387 @@
+// Microsoft Visual C++ generated resource script.
+//
+#include "resource.h"
+
+#define APSTUDIO_READONLY_SYMBOLS
+/////////////////////////////////////////////////////////////////////////////
+//
+// Generated from the TEXTINCLUDE 2 resource.
+//
+#include "afxres.h"
+
+/////////////////////////////////////////////////////////////////////////////
+#undef APSTUDIO_READONLY_SYMBOLS
+
+/////////////////////////////////////////////////////////////////////////////
+// 한국어 resources
+
+#if !defined(AFX_RESOURCE_DLL) || defined(AFX_TARG_KOR)
+#ifdef _WIN32
+LANGUAGE LANG_KOREAN, SUBLANG_DEFAULT
+#pragma code_page(949)
+#endif //_WIN32
+
+#ifdef APSTUDIO_INVOKED
+/////////////////////////////////////////////////////////////////////////////
+//
+// TEXTINCLUDE
+//
+
+1 TEXTINCLUDE 
+BEGIN
+    "resource.h\0"
+END
+
+2 TEXTINCLUDE 
+BEGIN
+    "#include ""afxres.h""\r\n"
+    "\0"
+END
+
+3 TEXTINCLUDE 
+BEGIN
+    "\r\n"
+    "\0"
+END
+
+#endif    // APSTUDIO_INVOKED
+
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// Bitmap
+//
+
+IDB_MAINUI              BITMAP                  "res\\bmp\\mainui.bmp"
+IDB_POP_INQUIRY         BITMAP                  "res\\bmp\\popup\\인터넷조회팝업.bmp"
+IDB_POP_CARDRECORD      BITMAP                  "res\\bmp\\popup\\카드등록팝업.bmp"
+IDB_POP_POINT           BITMAP                  "res\\bmp\\popup\\제휴포인트팝업.bmp"
+IDB_BUTTON_EXIT         BITMAP                  "res\\bmp\\button\\Quit.bmp"
+IDB_PIN                 BITMAP                  "res\\bmp\\pin.bmp"
+IDB_POP_AUTOLOGIN       BITMAP                  "res\\bmp\\popup\\Autologin.bmp"
+IDB_BUTTON_OK           BITMAP                  "res\\bmp\\button\\okbutton.bmp"
+IDB_BUTTON_MODIFY       BITMAP                  "res\\bmp\\button\\modifybutton.bmp"
+IDB_POP_CARDINFO        BITMAP                  "res\\bmp\\popup\\고유번호조회.bmp"
+IDB_POP_CUSTOM          BITMAP                  "res\\bmp\\popup\\고객센터.bmp"
+IDB_POP_TCARDINFO       BITMAP                  "res\\bmp\\popup\\카드번호조회.bmp"
+IDB_POP_SECUHELP        BITMAP                  "res\\bmp\\popup\\화면보호.bmp"
+IDB_POP_ANYQINFO        BITMAP                  "res\\bmp\\popup\\AnyQVer.bmp"
+IDB_BUTTON_SAVE         BITMAP                  "res\\bmp\\button\\savebutton.bmp"
+IDB_BUTTON_DISSELECT    BITMAP                  "res\\bmp\\button\\buttoncancel.bmp"
+IDB_POP_AUTOLOGINFALSE  BITMAP                  "res\\bmp\\popup\\Autologin1.bmp"
+IDB_POP_PUBLICGUIDE     BITMAP                  "res\\bmp\\popup\\certiguide.bmp"
+IDB_POP_SECUOPTION      BITMAP                  "res\\bmp\\popup\\환경설정.bmp"
+IDB_SECU_PIN            BITMAP                  "res\\security\\pin_1.bmp"
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// JPG
+//
+
+IDR_JPG_MONITOR         JPG                     "res\\security\\Screensaver.jpg"
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// GIF
+//
+
+IDR_GIF2                GIF                     "res\\gif\\070123_PokoUSBPlusMain-1.gif"
+IDR_GIF3                GIF                     "res\\gif\\070123_PokoUSBPlusMain-2.gif"
+IDR_GIF5                GIF                     "res\\gif\\070123_PokoUSBPlusMain-4.gif"
+IDR_GIF6                GIF                     "res\\gif\\070123_PokoUSBPlusMain-5.gif"
+IDR_GIF1                GIF                     "res\\gif\\070123_PokoUSBPlusMain-6.gif"
+IDR_GIF4                GIF                     "res\\gif\\070123_PokoUSBPlusMain-3.gif"
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// Cursor
+//
+
+IDC_CURSOR1             CURSOR                  "res\\harrow.cur"
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// Icon
+//
+
+// Icon with lowest ID value placed first to ensure application icon
+// remains consistent on all systems.
+IDR_MAINFRAME           ICON                    "res\\Icon\\main.ico"
+IDI_ANY_HOME            ICON                    "res\\icon\\anyqhelp\\home.ico"
+IDI_GEN_SHARE           ICON                    "res\\Icon\\general\\anyshare.ico"
+IDI_GEN_ANYBIZ          ICON                    "res\\Icon\\general\\anybiz.ico"
+IDI_GEN_DEMO            ICON                    "res\\Icon\\general\\anydemo.ico"
+IDI_GEN_FREE            ICON                    "res\\Icon\\general\\anyfree.ico"
+IDI_GEN_TMILEAGE        ICON                    "res\\Icon\\general\\tmileage.ico"
+IDI_GEN_COUSTOM         ICON                    "res\\Icon\\general\\coustom.ico"
+IDI_GEN_AUTOLOG         ICON                    "res\\Icon\\general\\autolog.ico"
+IDI_GEN_CHARGE          ICON                    "res\\Icon\\general\\charge.ico"
+IDI_GEN_GUIDE           ICON                    "res\\Icon\\general\\guide.ico"
+IDI_GEN_CARD            ICON                    "res\\Icon\\general\\card.ico"
+IDI_GEN_RECHARGE        ICON                    "res\\Icon\\general\\recharge.ico"
+IDI_GEN_INQUIRY         ICON                    "res\\Icon\\general\\inquiry.ico"
+IDI_POP_1               ICON                    "res\\Icon\\pop\\1.ico"
+IDI_POP_2               ICON                    "res\\Icon\\pop\\2.ico"
+IDI_POP_3               ICON                    "res\\Icon\\pop\\3.ico"
+IDI_POP_4               ICON                    "res\\Icon\\pop\\4.ico"
+IDI_SEC_LOCK            ICON                    "res\\Icon\\security\\1.ico"
+IDI_SEC_UNLOCK          ICON                    "res\\Icon\\security\\2.ico"
+IDI_ANY_LICEN           ICON                    "res\\Icon\\anyqhelp\\licen.ico"
+IDI_ANY_VISION          ICON                    "res\\Icon\\anyqhelp\\vision.ico"
+IDI_ANY_ANYQINFO        ICON                    "res\\Icon\\anyqhelp\\anyqinfo.ico"
+IDI_ANY_FAQ             ICON                    "res\\Icon\\anyqhelp\\faq.ico"
+IDI_ANY_PLUGHELP        ICON                    "res\\Icon\\anyqhelp\\plughelp.ico"
+IDI_PUB_CERTIFIND       ICON                    "res\\Icon\\public\\1.ico"
+IDI_PUB_CERTIGUIDE      ICON                    "res\\Icon\\public\\2.ico"
+IDI_HOM_1               ICON                    "res\\Icon\\home\\1.ico"
+IDI_HOM_2               ICON                    "res\\Icon\\home\\2.ico"
+IDI_HOM_3               ICON                    "res\\Icon\\home\\3.ico"
+IDI_HOM_4               ICON                    "res\\Icon\\home\\4.ico"
+IDI_HOM_5               ICON                    "res\\Icon\\home\\5.ico"
+IDI_HOM_6               ICON                    "res\\Icon\\home\\6.ico"
+IDI_HOM_7               ICON                    "res\\Icon\\home\\7.ico"
+IDI_HOM_8               ICON                    "res\\Icon\\home\\8.ico"
+IDI_ANY_BOOST           ICON                    "res\\Icon\\anyqhelp\\boost.ico"
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// String Table
+//
+
+STRINGTABLE 
+BEGIN
+    STRING_TRAFFIC_0        "7"
+    STRING_TRAFFIC_1        "My MYbi"
+    STRING_TRAFFIC_2        "마이비서비스"
+    STRING_TRAFFIC_3        "고객센터"
+    STRING_TRAFFIC_4        "Shopping"
+    STRING_TRAFFIC_5        "이벤트"
+    STRING_TRAFFIC_6        "회사소개"
+    STRING_TRAFFIC_7        "홈페이지"
+    STRING_KICA_0           "2"
+    STRING_KICA_1           "조회"
+    STRING_KICA_2           "공인인증서 가이드"
+END
+
+STRINGTABLE 
+BEGIN
+    STRING_PUBLIC_0         "2"
+    STRING_PUBLIC_1         "환경 설정"
+    STRING_PUBLIC_2         "보안 가이드"
+    STRING_ENTERPRISE_0     "8"
+    STRING_ENTERPRISE_1     "천재교육"
+END
+
+STRINGTABLE 
+BEGIN
+    STRING_ENTERPRISE_2     "사업분야"
+    STRING_ENTERPRISE_3     "사이버홍보실"
+    STRING_ENTERPRISE_4     "새소식"
+    STRING_ENTERPRISE_5     "회원정책"
+    STRING_ENTERPRISE_6     "사이트맵"
+    STRING_ENTERPRISE_7     "회사소개"
+    STRING_ENTERPRISE_8     "고객센타"
+    STRING_ANYQ_0           "6"
+    STRING_ANYQ_1           "도움말"
+    STRING_ANYQ_2           "PokoUSB 정보 조회"
+    STRING_ANYQ_3           "신제품정보/구매"
+    STRING_ANYQ_4           "PAQ"
+    STRING_ANYQ_5           "애니큐 정보"
+    STRING_ANYQ_6           "AnyQuitous 홈페이지"
+    STRING_ANYQ_7           "7"
+END
+
+STRINGTABLE 
+BEGIN
+    STRING_POP2_0           "3"
+    STRING_POP2_1           "기본정보"
+    STRING_POP2_2           "충전/결제내역 조회"
+    STRING_POP2_3           "교통카드번호/잔액조회"
+END
+
+STRINGTABLE 
+BEGIN
+    STRING_POP3_0           "3"
+    STRING_POP3_1           "조회"
+    STRING_POP3_2           "전환"
+    STRING_POP3_3           "기부"
+    STRING_POP4_0           "2"
+    STRING_POP4_1           "일반 카드 등록"
+    STRING_POP4_2           "어린이/청소년 카드 등록"
+END
+
+STRINGTABLE 
+BEGIN
+    STRING_POP5_0           "2"
+    STRING_POP5_1           "FA&Q"
+    STRING_POP5_2           "재충전"
+END
+
+STRINGTABLE 
+BEGIN
+    URL_TRAFFIC_1           "http://www.mybi.co.kr/join/user_login.asp?url=http://www.mybi.co.kr/my_mybi/my_info.asp"
+    URL_TRAFFIC_2           "http://www.mybi.co.kr/service_info/info_cards.asp"
+    URL_TRAFFIC_3           "http://www.mybi.co.kr/customer/cst_center.asp"
+    URL_TRAFFIC_4           "http://www.mybi.co.kr/eshop/cards_shopping.asp"
+    URL_TRAFFIC_5           "http://www.mybi.co.kr/event/now_events.asp"
+    URL_TRAFFIC_6           "http://www.mybi.co.kr/company_info/mybi_vision.asp"
+    URL_TRAFFIC_7           "http://www.mybi.co.kr"
+END
+
+STRINGTABLE 
+BEGIN
+    URL_KICA_1              "http://www.signgate.com"
+END
+
+STRINGTABLE 
+BEGIN
+    URL_ENTERPRISE_1        "http://www.chunjae.co.kr"
+    URL_ENTERPRISE_2        "http://www.chunjae.co.kr/company/business/business01.asp"
+    URL_ENTERPRISE_3        "http://www.chunjae.co.kr/company/cyber/cyber01.asp"
+    URL_ENTERPRISE_4        "http://www.chunjae.co.kr/company/news/news01.asp"
+    URL_ENTERPRISE_5        "http://www.chunjae.co.kr/company/customer/customer01.asp"
+    URL_ENTERPRISE_6        "http://www.chunjae.co.kr/Policy/policy/sitemap.asp"
+    URL_ENTERPRISE_7        "http://www.chunjae.co.kr/company/com/com01.asp"
+    URL_ENTERPRISE_8        "http://www.chunjae.co.kr/company/customer/customer01.asp"
+END
+
+STRINGTABLE 
+BEGIN
+    URL_ANYQ_1              "http://www.ianyq.com/new_page.php?code=download_c&l_m=2"
+    URL_ANYQ_2              "http://ianyq.com/goods_list.php?Index=1"
+    URL_ANYQ_3              "http://ianyq.com/board_list.php?boardIndex=10&l_m=4"
+    URL_ANYQ_4              "http://ianyq.com"
+    URL_ANYQ_5              "http://ianyq.com/board_list.php?boardIndex=6&l_m=3"
+    URL_ANYQ_6              "0"
+    URL_POP2_1              "http://t-money.co.kr/jsp/newpub/member/LoginRM.jsp?url=/jsp/newpub/itmoney/mileage/mileageSearchTotal.jsp&lc=sscp.web.newpub.itmoney.mileage.cmd.RetrieveMileageTotalListCmd&lp=/jsp/newpub/itmoney/mileage/mileageSearchTotal.jsp"
+    URL_POP2_2              "http://t-money.co.kr/jsp/newpub/member/LoginRM.jsp?url=/jsp/newpub/itmoney/mileage/mileageTransMain.jsp&lc=&lp="
+    URL_POP2_3              "http://t-money.co.kr/ITmServlet?tc=sscp.web.newpub.itmoney.mileage.cmd.MileageDonationCmd"
+END
+
+STRINGTABLE 
+BEGIN
+    URL_POP3_1              "http://t-money.co.kr/jsp/newpub/member/MemberInfoMM.jsp"
+    URL_POP3_2              "http://t-money.co.kr/jsp/newpub/member/TradeSearchMM.jsp"
+    URL_POP4_1              "http://t-money.co.kr/jsp/newpub/faqBoard/FAQBoardMM.jsp"
+END
+
+STRINGTABLE 
+BEGIN
+    URL_POP4_2              "http://t-money.co.kr/jsp/newpub/itmoney/charge/recharge/rechargeMain.jsp"
+    URL_POP5_1              "http://t-money.co.kr/jsp/newpub/onlineService/CardRegisterMM.jsp"
+    URL_POP5_2              "http://t-money.co.kr/jsp/newpub/register/YouthCardRegist.jsp"
+END
+
+STRINGTABLE 
+BEGIN
+    URL_AUTOLOGIN_0         "1"
+    URL_AUTOLOGIN_1         "http://t-money.co.kr/PubOpenServlet?tc=sscp.web.newpub.common.cmd.RetrieveMemberUSBLoginCmd&param="
+    POIN_MOUSEMOVe_0        "5"
+    POIN_MOUSEMOVe_1        "1,190,330,120,155"
+    POIN_MOUSEMOVe_2        "1,190,330,164,195"
+    POIN_MOUSEMOVe_3        "1,190,330,203,235"
+END
+
+STRINGTABLE 
+BEGIN
+    POIN_MOUSEMOVe_4        "1,190,330,285,315"
+    POIN_MOUSEMOVe_5        "1,190,330,320,355"
+    POINT_SVMASSAGERDLG_0   "1,1"
+    POINT_SVMASSAGERDLG_1   "1,270,422,329,442"
+    POINT_SVMASSAGERDLG_2   "1,12,100,175,140"
+    POINT_SVMASSAGERDLG_3   "0"
+END
+
+STRINGTABLE 
+BEGIN
+    POINT_PINDLG_0          "1,1"
+    POINT_PINDLG_1          "1,28,105,88,25"
+    POINT_PINDLG_2          "1,131,105,88,25"
+    POINT_ABOUTDLG_0        "1,1"
+    POINT_ABOUTDLG_1        "1,229,396,88,25"
+    POINT_ABOUTDLG_2        "1,45,85,236,13"
+END
+
+STRINGTABLE 
+BEGIN
+    POINT_AUTOLOGINDLG_0    "1,1,1,1,1,1"
+    POINT_AUTOLOGINDLG_1    "1,110,263,155,18"
+    POINT_AUTOLOGINDLG_2    "1,110,295,155,18"
+    POINT_AUTOLOGINDLG_3    "1,110,329,155,18"
+    POINT_AUTOLOGINDLG_4    "1,130,397,89,25"
+    POINT_AUTOLOGINDLG_5    "1,130,397,89,25"
+    POINT_AUTOLOGINDLG_6    "1,229,397,89,25"
+    POINT_POPCARDDLG_0      "1"
+    POINT_POPCARDDLG_1      "1,13,45,184,64"
+END
+
+STRINGTABLE 
+BEGIN
+    POINT_POPCARDINFODLG_0  "1,1,1,1,1,1"
+    POINT_POPCARDINFODLG_1  "1,115,72,150,12"
+    POINT_POPCARDINFODLG_2  "1,115,107,150,12"
+    POINT_POPCARDINFODLG_3  "1,115,142,150,12"
+    POINT_POPCARDINFODLG_4  "1,115,177,150,12"
+    POINT_POPCARDINFODLG_5  "1,115,212,150,12"
+    POINT_POPCARDINFODLG_6  "1,199,266,89,25"
+END
+
+STRINGTABLE 
+BEGIN
+    POINT_POPCUSTOMDLD_0    "1"
+    POINT_POPCUSTOMDLD_1    "1,13,45,184,64"
+    POINT_POPINGUIRYDLD_0   "1"
+    POINT_POPINGUIRYDLD_1   "1,13,45,184,96"
+END
+
+STRINGTABLE 
+BEGIN
+    POINT_POPPOINTDLG_0     "1"
+    POINT_POPPOINTDLG_1     "1,13,45,184,96"
+END
+
+STRINGTABLE 
+BEGIN
+    POINT_SCARDINFO_0       "1,1,1,1,1,1"
+    POINT_SCARDINFO_1       "1,105,72,150,12"
+    POINT_SCARDINFO_2       "1,105,108,150,12"
+    POINT_SCARDINFO_3       "1,105,143,150,12"
+    POINT_SCARDINFO_4       "1,105,178,150,12"
+    POINT_SCARDINFO_5       "1,105,213,150,12"
+    POINT_SCARDINFO_6       "1,199,266,89,25"
+    POINT_POPCERTIGUIDE_0   "0"
+    POINT_POPCERTIGUIDE_1   "0"
+END
+
+STRINGTABLE 
+BEGIN
+    POINT_SECURITYGUIDE_0   "0"
+    POINT_SECURITYGUIDE_1   "0"
+    POINT_SECURITYPASSDLG_1 "1,83,104,89,25"
+    POINT_POPSECURITYOPTDLG_0 "0"
+    POINT_POPSECURITYOPTDLG_1 "0"
+END
+
+STRINGTABLE 
+BEGIN
+    POINT_POPSECURITYOPTDLG_2 "0"
+    POINT_POPSECURITYOPTDLG_3 "0"
+    POINT_POPSECURITYOPTDLG_4 "0"
+    POINT_POPSECURITYOPTDLG_5 "0"
+END
+
+#endif    // 한국어 resources
+/////////////////////////////////////////////////////////////////////////////
+
+
+
+#ifndef APSTUDIO_INVOKED
+/////////////////////////////////////////////////////////////////////////////
+//
+// Generated from the TEXTINCLUDE 3 resource.
+//
+
+
+/////////////////////////////////////////////////////////////////////////////
+#endif    // not APSTUDIO_INVOKED
+
