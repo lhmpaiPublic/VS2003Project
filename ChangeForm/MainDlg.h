@@ -7,6 +7,13 @@
 class CMainDlg : public CDialogImpl<CMainDlg>, public CUpdateUI<CMainDlg>,
 		public CMessageFilter, public CIdleHandler
 {
+	CWindow hTopWnd;
+	CWindow hwin;
+	CWindow hEx;
+	CEdit OnlineTime;
+	CEdit CamTime;
+	CEdit OnlineName;
+	CEdit CamName;
 public:
 	enum { IDD = IDD_MAINDLG };
 
@@ -31,6 +38,7 @@ public:
 //	LRESULT MessageHandler(UINT /*uMsg*/, WPARAM /*wParam*/, LPARAM /*lParam*/, BOOL& /*bHandled*/)
 //	LRESULT CommandHandler(WORD /*wNotifyCode*/, WORD /*wID*/, HWND /*hWndCtl*/, BOOL& /*bHandled*/)
 //	LRESULT NotifyHandler(int /*idCtrl*/, LPNMHDR /*pnmh*/, BOOL& /*bHandled*/)
+   BOOL GetWindowHandle(CString AqWinName, CString CamWinName);
 	void OnTimer(UINT_PTR nIDEvent);
 	LRESULT OnInitDialog(UINT /*uMsg*/, WPARAM /*wParam*/, LPARAM /*lParam*/, BOOL& /*bHandled*/);
 	LRESULT OnDestroy(UINT /*uMsg*/, WPARAM /*wParam*/, LPARAM /*lParam*/, BOOL& /*bHandled*/);

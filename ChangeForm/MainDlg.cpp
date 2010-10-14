@@ -6,13 +6,17 @@
 #include "resource.h"
 
 #include "MainDlg.h"
-#include <atlstr.h>
-#include <atltypes.h>
+
 
 #define  MAXTIME_CAM  240000
-#define  MAXTIME_SYSTEMEX  600000
+#define  MAXTIME_ONLINE  600000
 #define  MINTIME_CAM  3000
-#define  MINTIME_SYSTEMEX  6000
+#define  MINTIME_ONLINE  6000
+
+#define  MINTIME_CAMTIME  "3"
+#define  MINTIME_ONLINETIME  "6"
+#define  MINTIME_CAMNAME  "RASplus"
+#define  MINTIME_ONLINENAME  "AQ Online System"
 
 BOOL CMainDlg::PreTranslateMessage(MSG* pMsg)
 {
@@ -23,9 +27,6 @@ BOOL CMainDlg::OnIdle()
 {
 	return FALSE;
 }
-CWindow hTopWnd;
-CWindow hwin;
-CWindow hEx;
 LRESULT CMainDlg::OnInitDialog(UINT /*uMsg*/, WPARAM /*wParam*/, LPARAM /*lParam*/, BOOL& /*bHandled*/)
 {
 	// center the dialog on the screen
@@ -43,13 +44,26 @@ LRESULT CMainDlg::OnInitDialog(UINT /*uMsg*/, WPARAM /*wParam*/, LPARAM /*lParam
 	ATLASSERT(pLoop != NULL);
 	pLoop->AddMessageFilter(this);
 	pLoop->AddIdleHandler(this);
-	OnlineDelayTime=MINTIME_SYSTEMEX;
+	OnlineDelayTime=MINTIME_ONLINE;
 	CamDelayTime=MINTIME_CAM;
 	UIAddChildWindowContainer(m_hWnd);
-	hwin = FindWindow(NULL,"RASplus - Remote Administration System Plus [애니쿼터스]");
+
+	//============================================================================
+	OnlineTime.Attach(GetDlgItem(IDC_ONLINE));
+	OnlineTime.SetWindowText(MINTIME_ONLINETIME);
+	CamTime.Attach(GetDlgItem(IDC_CAMERA));
+	CamTime.SetWindowText(MINTIME_CAMTIME);
+
+	OnlineName.Attach(GetDlgItem(IDC_ONLINENAME));
+	OnlineName.SetWindowText(MINTIME_ONLINENAME);
+	CamName.Attach(GetDlgItem(IDC_CAMERANAME));
+	CamName.SetWindowText(MINTIME_CAMNAME);
+	hTopWnd=NULL;
+	//hwin = FindWindow(NULL,"RASplus - Remote Administration System Plus [애니쿼터스]");
 	//테스트용
 	//hwin = FindWindow(NULL,"VS2003Project");
-	hEx = FindWindow("IEFrame",NULL);
+	//hEx = FindWindow("IEFrame",NULL);
+	GetWindowHandle(MINTIME_ONLINENAME,MINTIME_CAMNAME);
 	CRect rc;
 	GetWindowRect(&rc);
 	int iX  = GetSystemMetrics(SM_CXSCREEN);
@@ -118,7 +132,7 @@ void CMainDlg::SetTopWindow(int Num)
 	{
 	case 1:
 		{
-			if(!hTopWnd.IsWindow())
+/*			if(!hTopWnd.IsWindow())
 				hTopWnd = GetForegroundWindow();
 			CString wintex;
 			hTopWnd.GetWindowText(wintex);
@@ -127,7 +141,7 @@ void CMainDlg::SetTopWindow(int Num)
 				::SetForegroundWindow(hTopWnd);
 				::ShowWindow(hTopWnd, SW_SHOWNORMAL);
 				::SetActiveWindow(hTopWnd);
-			}
+			}*/
 			SetTimer(2,500,NULL);
 		}
 		break;
@@ -163,17 +177,22 @@ LRESULT CMainDlg::OnBnClickedTimeset(WORD /*wNotifyCode*/, WORD /*wID*/, HWND /*
 	CString OnlineText;
 	GetDlgItem(IDC_ONLINE).GetWindowText(OnlineText);
 	CString CamTest;
-	GetDlgItem(IDC_ONLINE).GetWindowText(CamTest);
+	GetDlgItem(IDC_CAMERA).GetWindowText(CamTest);
 	OnlineDelayTime=atoi(OnlineText)*1000;
-	if(OnlineDelayTime<MINTIME_SYSTEMEX)
-		OnlineDelayTime=MINTIME_SYSTEMEX;
-	if(OnlineDelayTime>MAXTIME_SYSTEMEX)
-		OnlineDelayTime=MAXTIME_SYSTEMEX;
+	if(OnlineDelayTime<MINTIME_ONLINE)
+		OnlineDelayTime=MINTIME_ONLINE;
+	if(OnlineDelayTime>MAXTIME_ONLINE)
+		OnlineDelayTime=MAXTIME_ONLINE;
 	CamDelayTime=atoi(CamTest)*1000;
 	if(CamDelayTime<MINTIME_CAM)
 		CamDelayTime=MINTIME_CAM;
 	if(CamDelayTime>MAXTIME_CAM)
 		CamDelayTime=MAXTIME_CAM;
+	CString strOnlineName;
+	CString strCamName;
+	OnlineName.GetWindowText(strOnlineName);
+	CamName.GetWindowText(strCamName);
+	GetWindowHandle(strOnlineName,strCamName);
 	return 0;
 }
 
@@ -182,4 +201,26 @@ LRESULT CMainDlg::OnBnClickedStart(WORD /*wNotifyCode*/, WORD /*wID*/, HWND /*hW
 	// TODO: 여기에 컨트롤 알림 처리기 코드를 추가합니다.
 	SetTimer(1,1000,NULL);
 	return 0;
+}
+
+BOOL CMainDlg::GetWindowHandle(CString AqWinName, CString CamWinName)
+{
+	HWND tmpHwnd = FindWindow(NULL, NULL);
+	while(tmpHwnd!=NULL)
+	{
+		if(::GetParent(tmpHwnd)==NULL) 
+		{
+			CWindow win = tmpHwnd;
+			CString caption;
+			win.GetWindowText(caption);
+			if(AqWinName.CompareNoCase(caption.Left(AqWinName.GetLength()))==0)
+				hwin=tmpHwnd;
+			if(CamWinName.CompareNoCase(caption.Left(CamWinName.GetLength()))==0)
+				hEx=tmpHwnd;
+		}
+		tmpHwnd = ::GetWindow(tmpHwnd, GW_HWNDNEXT);
+		if(hwin.IsWindow()&&hEx.IsWindow())
+			return TRUE;
+	}
+	return FALSE;
 }
