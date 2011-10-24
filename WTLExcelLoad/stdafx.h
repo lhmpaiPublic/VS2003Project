@@ -41,8 +41,9 @@ ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 #define _WTL_NO_CSTRING
 
 #include <atlbase.h>
-#include <atlstr.h>
 #include <atlapp.h>
+#include <atlstr.h>
+
 
 extern CAppModule _Module;
 
