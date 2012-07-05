@@ -1,0 +1,21 @@
+Microsoft Visual Studio Solution File, Format Version 8.00
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "HtmlEvents", "HtmlEvents.vcproj", "{E3CD4062-8FDE-4688-953D-21D65A7F5BA8}"
+	ProjectSection(ProjectDependencies) = postProject
+	EndProjectSection
+EndProject
+Global
+	GlobalSection(SolutionConfiguration) = preSolution
+		Debug = Debug
+		Release = Release
+	EndGlobalSection
+	GlobalSection(ProjectConfiguration) = postSolution
+		{E3CD4062-8FDE-4688-953D-21D65A7F5BA8}.Debug.ActiveCfg = Debug|Win32
+		{E3CD4062-8FDE-4688-953D-21D65A7F5BA8}.Debug.Build.0 = Debug|Win32
+		{E3CD4062-8FDE-4688-953D-21D65A7F5BA8}.Release.ActiveCfg = Release|Win32
+		{E3CD4062-8FDE-4688-953D-21D65A7F5BA8}.Release.Build.0 = Release|Win32
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+	EndGlobalSection
+	GlobalSection(ExtensibilityAddIns) = postSolution
+	EndGlobalSection
+EndGlobal
