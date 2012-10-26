@@ -286,18 +286,18 @@ BOOL CTCPClientDlg::dataLoop()
 	// buf를 정적으로 선언했슴 
 	//동적으로 하려면 위 받은 데이타에서 info.len으로 메모리 할당을 하면 됨
 
-	//실질적인 데이타 받기
-	ZeroMemory(&buf,sizeof(buf));
-	retval= recv(sock, buf, BUFSIZE ,0);
-	if(retval==SOCKET_ERROR)
-	{
-		err_display("recv()"); return FALSE;
-	}
-	else if(retval==0)
-	{
-		FALSE;
-	}
-	DisplayText("[TCP 클라이언트][데이타이름:%s] %d바이트를 받았습니다\r\n",buf, strlen(buf));
+// 	//실질적인 데이타 받기
+// 	ZeroMemory(&buf,sizeof(buf));
+// 	retval= recv(sock, buf, BUFSIZE ,0);
+// 	if(retval==SOCKET_ERROR)
+// 	{
+// 		err_display("recv()"); return FALSE;
+// 	}
+// 	else if(retval==0)
+// 	{
+// 		FALSE;
+// 	}
+// 	DisplayText("[TCP 클라이언트][데이타이름:%s] %d바이트를 받았습니다\r\n",buf, strlen(buf));
 
 //	DisplayText("[받은데이타] %s[받을데이타크기:%d][성공여부:%s]\r\n",buf,info.len,info.len==strlen(buf)?"성공":"실패");
 	hOkButton->EnableWindow(TRUE);
